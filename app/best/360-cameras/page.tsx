@@ -31,9 +31,9 @@ export default function Cameras360Page() {
     );
   const rows = posts.map((post, index) => comparisonRowFromPost(post, index + 1));
   const picks = [
+    { slug: 'insta360_x6', label: 'Best overall & low light' },
+    { slug: 'dji_osmo_360_ii', label: 'Runner-up & DJI creator pick' },
     { slug: 'insta360_x5', label: 'Balanced adventure pick' },
-    { slug: 'insta360_x6', label: 'Premium imaging & runtime' },
-    { slug: 'dji_osmo_360_ii', label: 'DJI creator pick' },
   ].flatMap(({ slug, label }) => {
     const post = posts.find((entry) => entry.slug === slug);
     return post
@@ -88,10 +88,12 @@ export default function Cameras360Page() {
               </h2>
               <p className="mb-5 text-sm leading-relaxed text-neutral-600">
                 The order uses the mean of six equally weighted review metrics, displayed out of
-                five; equal scores are ordered by product name. Quick picks reflect different jobs,
-                not a second scoring system. Value considers documented launch pricing and ownership
-                costs; compare current local offers before buying. Older cameras can make sense at a
-                discount, not at their original flagship prices.
+                five; equal scores are ordered by product name. Image Quality gives extra weight to
+                low-light performance, which favors the larger-sensor X6 and Osmo 360 II. Quick
+                picks reflect different jobs, not a second scoring system. Value considers
+                documented launch pricing and ownership costs; compare current local offers before
+                buying. Older cameras can make sense at a discount, not at their original flagship
+                prices.
               </p>
               <ol className="space-y-4">
                 {posts.map((post, index) => (

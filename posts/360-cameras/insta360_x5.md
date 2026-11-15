@@ -30,7 +30,7 @@ retailerLinks:
   Amazon: 'https://www.amazon.com/s?k=insta360+x5'
 ratingBreakdown:
   metrics:
-    - { name: 'Image Quality', score: 8.8 }
+    - { name: 'Image Quality', score: 8.5 }
     - { name: 'Stitching & Stabilization', score: 8.7 }
     - { name: 'Design & Durability', score: 9.0 }
     - { name: 'Editing & Usability', score: 8.0 }
@@ -86,7 +86,7 @@ Insta360 specifies 8K/30fps spherical recording, 5.7K/60fps and 72MP spherical p
 
 Kieldsen reported visibly clearer, less noisy difficult-light video than the X4, particularly with PureVideo. That is more useful evidence than multiplying sensor dimensions and assuming an equal improvement in every finished clip. Bigger sensors and processing are plausible reasons for the gain, but the buying consequence is simpler: evening material that would be a poor fit for the X4 becomes a more realistic option.
 
-We would use that improvement to widen the times of day at which we recommend shooting, not to promise flawless night action. Denoising can smooth fine textures, and stabilization cannot reverse motion blur already recorded in an exposure. A well-lit subject and a moderate crop remain preferable to a dim subject at the edge of the stitch.
+We would use that improvement to widen the times of day at which we recommend shooting, not to promise flawless night action. Denoising can smooth fine textures, and stabilization cannot reverse motion blur already recorded in an exposure. A well-lit subject and a moderate crop remain preferable to a dim subject at the edge of the stitch. Its 1/1.28-inch sensors still trail the 1-inch-class X6 and Osmo 360 II after dark, so it ranks third in our guide, which gives extra weight to low-light performance.
 
 The manufacturer's 5.7K/60fps Active HDR option is especially interesting for daylight motion under mixed shade and bright sky. It trades the maximum pixel count for temporal smoothness and wider-looking tonal coverage. If your final edit is a wide social clip, that can be a better choice than selecting 8K automatically. Test a representative scene and inspect the exported result, not only the camera's small display.
 

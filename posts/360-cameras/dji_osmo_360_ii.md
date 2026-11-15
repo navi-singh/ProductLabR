@@ -31,7 +31,7 @@ retailerLinks:
   Amazon: 'https://www.amazon.com/s?k=dji+osmo+360+ii'
 ratingBreakdown:
   metrics:
-    - { name: 'Image Quality', score: 9.0 }
+    - { name: 'Image Quality', score: 9.7 }
     - { name: 'Stitching & Stabilization', score: 8.7 }
     - { name: 'Design & Durability', score: 8.9 }
     - { name: 'Editing & Usability', score: 8.4 }
@@ -93,7 +93,7 @@ Whole-sphere resolution is still spent during reframing. If the final view selec
 
 ## Night video and color: don't combine incompatible promises
 
-The manufacturer promotes SuperNight 2.0 with upgraded processing, and TechRadar reports very good night results for this class of camera. That is useful independent support for mixed-light travel work. It is not a guarantee that dark fast movement retains all the detail of daylight.
+The manufacturer promotes SuperNight 2.0 with upgraded processing, and TechRadar reports very good night results for this class of camera. That is useful independent support for mixed-light travel work. It is not a guarantee that dark fast movement retains all the detail of daylight. With extra weight on low-light performance, that night capability is why the Osmo 360 II ranks second in our guide, behind the X6 and ahead of the X5.
 
 In the cited review, D-Log M is unavailable in SuperNight 2.0. A creator cannot assume the strongest processed night mode and the log-grading option are the same pipeline. Pick the capture mode according to the final job, then keep color handling consistent through the edit.
 

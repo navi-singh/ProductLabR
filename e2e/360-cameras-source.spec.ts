@@ -115,6 +115,18 @@ test('all seven reviews share an evidence-based scoring contract and substantive
   }
 });
 
+test('the editorial top three put the X6 first, Osmo 360 II second and X5 third', () => {
+  const ranked = [...getPostsByCategory('360-cameras')]
+    .sort((a, b) => articleScore(b)! - articleScore(a)! || a.title.localeCompare(b.title))
+    .map((post) => post.slug);
+  expect(ranked.slice(0, 3)).toEqual(['insta360_x6', 'dji_osmo_360_ii', 'insta360_x5']);
+  const quick = nodes(Cameras360Page()).find((node) => node.type === QuickPicks)!;
+  const picks = quick.props.picks as Parameters<typeof QuickPicks>[0]['picks'];
+  expect(picks.slice(0, 3).map((pick) => pick.href)).toEqual(
+    ranked.slice(0, 3).map((slug) => `/articles/${slug}`),
+  );
+});
+
 test('guide order and displayed scores derive from reviews without invented live inventory', () => {
   const tree = nodes(Cameras360Page());
   const cards = tree.filter((node) => node.type === RankedProductCard);

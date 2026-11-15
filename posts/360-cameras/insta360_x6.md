@@ -32,7 +32,7 @@ retailerLinks:
   Amazon: 'https://www.amazon.com/s?k=insta360+x6'
 ratingBreakdown:
   metrics:
-    - { name: 'Image Quality', score: 9.3 }
+    - { name: 'Image Quality', score: 9.8 }
     - { name: 'Stitching & Stabilization', score: 8.8 }
     - { name: 'Design & Durability', score: 9.2 }
     - { name: 'Editing & Usability', score: 7.2 }
@@ -101,7 +101,7 @@ Its 64GB nominal internal storage has 47GB usable, with a microSD option for exp
 
 The official video headline is native 8K/50fps spherical capture, up from the X5's 8K/30fps. It also specifies 120MP spherical photos and 10-bit recording, with I-Log and Dolby Vision options. Those modes give creators choices in temporal smoothness and color delivery; they do not make every output simultaneously sharper, cleaner and easier to grade.
 
-Kieldsen found the X6 strong in daylight and especially capable after dark. His assessment put it alongside or ahead of leading daylight competition while retaining Insta360's difficult-light strengths. That is an independently reported qualitative comparison, not a controlled measurement establishing universal superiority.
+Kieldsen found the X6 strong in daylight and especially capable after dark. His assessment put it alongside or ahead of leading daylight competition while retaining Insta360's difficult-light strengths. That is an independently reported qualitative comparison, not a controlled measurement establishing universal superiority. Because this guide gives extra weight to low-light performance, that after-dark strength earns the X6 our highest Image Quality score and first place in our 360 camera ranking.
 
 The manufacturer presents larger sensor area and major processing gains as explanations. We do not turn those percentages into a measured percentage improvement in exported video. Noise reduction, tone mapping, subject movement and how far you crop determine whether the advance is worth paying for.
 

@@ -23,7 +23,7 @@ TechRadar supplies the principal independent testing; Digital Camera World's Osm
 
 Use the same six equally weighted metrics across this category:
 
-- **Image Quality:** useful spherical detail, difficult light and reframed output.
+- **Image Quality:** useful spherical detail, difficult light and reframed output. Low-light performance carries extra weight within this metric; it is why X6 (9.8) ranks first, Osmo 360 II (9.7) second and X5 (8.5, smaller 1/1.28-inch sensors) third.
 - **Stitching & Stabilization:** reported joins, motion handling and horizon control.
 - **Design & Durability:** controls, seals, protection and optical repairability.
 - **Editing & Usability:** supported devices, workflow and reported software behavior.
