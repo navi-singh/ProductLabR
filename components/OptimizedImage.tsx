@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import { withBasePath } from '@/lib/basePath';
+import { Skeleton } from '@/components/ui/skeleton';
 
 interface OptimizedImageProps {
   /** Omit when no licensed photo exists — the component then renders nothing. */
@@ -62,7 +63,7 @@ export const OptimizedImage = ({
       src={imgSrc}
       alt={alt}
       {...(fill ? { fill: true, sizes } : { width: width || 400, height: height || 300 })}
-      className={`${className} ${isLoading ? 'opacity-0' : 'opacity-100'} transition-opacity duration-300`}
+      className={`${className} ${isLoading ? 'opacity-0' : 'opacity-100'} transition-opacity duration-500 ease-out`}
       priority={priority}
       onError={() => setHasError(true)}
       onLoad={() => setIsLoading(false)}
@@ -80,9 +81,7 @@ export const OptimizedImage = ({
 
     return (
       <div className={wrapper}>
-        {isLoading && (
-          <div className="absolute inset-0 bg-gradient-to-br from-primary-lightest to-primary-light/30 animate-pulse rounded" />
-        )}
+        {isLoading && <Skeleton />}
         {img}
       </div>
     );
@@ -91,8 +90,8 @@ export const OptimizedImage = ({
   return (
     <div className="relative">
       {isLoading && (
-        <div
-          className="absolute inset-0 bg-gradient-to-br from-primary-lightest to-primary-light/30 animate-pulse rounded"
+        <Skeleton
+          className="rounded"
           style={{ width: width || 'auto', height: height || 'auto' }}
         />
       )}

@@ -145,12 +145,17 @@ On `< md` breakpoints, the `MobileBottomNav` component renders a fixed bottom ba
 
 ## Motion
 
-Framer Motion is installed but used **sparingly**. The aesthetic is editorial, not playful.
+Motion is editorial, not playful: it reveals content and makes scores feel earned, then gets out of the way.
 
-- **Card hover:** transform + shadow, 150–200ms, ease-out.
-- **Page transitions:** none. Static export + GitHub Pages = no SPA transitions.
-- **Quiz step transitions:** fade + slight slide if added; keep under 250ms.
-- **Reduced motion:** respect `prefers-reduced-motion`. Any new motion needs a `@media (prefers-reduced-motion: reduce)` fallback.
+- **Scroll reveals:** cards, list items and table rows rise or fade in once as they enter the viewport, 60–80ms apart, capped after about 8 items.
+- **Scores:** the review score counts up, stars fill and metric bars grow on first view. Score badges count up. Real values are always in the page text.
+- **Highlights:** the #1 award badge gets a single shine sweep; the sticky buy button pulses once per page view.
+- **Interactive state:** the reviews category highlight slides between pills, cards move into place when filtering, the table-of-contents marker slides to the active section, and calculator results glide between values.
+- **Loading:** images show a shimmer placeholder, then fade in.
+- **Card hover:** transform + shadow, 150–200ms, ease-out. Images zoom slightly.
+- **Timing:** 300–900ms, ease-out. Nothing loops.
+- **Page transitions:** none.
+- **Reduced motion:** with `prefers-reduced-motion`, nothing animates and every value shows immediately. Without JavaScript, all content renders visible.
 
 ## Imagery
 

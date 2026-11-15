@@ -1,6 +1,7 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
+import { prefersReducedMotion } from '@/components/motion';
 import { X, ExternalLink } from 'lucide-react';
 import { isSafeUrl } from '@/lib/utils';
 import { affiliateRel, withAffiliateTag } from '@/lib/affiliate';
@@ -20,6 +21,8 @@ export function StickyBuyBar({
 }: StickyBuyBarProps) {
   const [isVisible, setIsVisible] = useState(false);
   const [isDismissed, setIsDismissed] = useState(false);
+  const [isGlowing, setIsGlowing] = useState(false);
+  const hasPulsed = useRef(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -38,6 +41,19 @@ export function StickyBuyBar({
     return () => window.removeEventListener('scroll', handleScroll);
   }, [isDismissed]);
 
+  // One soft glow on the CTA the first time the bar slides in (once per page view).
+  useEffect(() => {
+    if (!isVisible || hasPulsed.current || prefersReducedMotion()) return;
+    hasPulsed.current = true;
+    const on = window.setTimeout(() => setIsGlowing(true), 450);
+    const off = window.setTimeout(() => setIsGlowing(false), 1050);
+    return () => {
+      window.clearTimeout(on);
+      window.clearTimeout(off);
+      setIsGlowing(false);
+    };
+  }, [isVisible]);
+
   const handleDismiss = () => {
     setIsDismissed(true);
     setIsVisible(false);
@@ -45,10 +61,10 @@ export function StickyBuyBar({
 
   return (
     <div
-      className={`fixed bottom-16 left-0 right-0 z-40 transition-transform duration-300 lg:bottom-0 lg:z-50 ${
+      className={`fixed bottom-16 left-0 right-0 z-40 transition-[transform,opacity] duration-500 ease-out lg:bottom-0 lg:z-50 ${
         isVisible
-          ? 'translate-y-0'
-          : 'pointer-events-none translate-y-[calc(100%+4rem)] md:translate-y-full'
+          ? 'translate-y-0 opacity-100'
+          : 'pointer-events-none translate-y-[calc(100%+4rem)] opacity-0 md:translate-y-full'
       }`}
       aria-hidden={!isVisible}
     >
@@ -80,7 +96,9 @@ export function StickyBuyBar({
             href={isSafeUrl(primaryRetailerUrl) ? withAffiliateTag(primaryRetailerUrl) : '#'}
             target="_blank"
             rel={affiliateRel()}
-            className="inline-flex shrink-0 items-center gap-1.5 rounded-md bg-accent px-4 py-2 text-[13px] font-semibold text-white hover:bg-accent/90 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-neutral-900"
+            className={`inline-flex shrink-0 items-center gap-1.5 rounded-md bg-accent px-4 py-2 text-[13px] font-semibold text-white transition-[background-color,box-shadow,transform] duration-500 ease-out hover:bg-accent/90 ${
+              isGlowing ? 'scale-[1.04] shadow-[0_0_0_6px_hsl(var(--accent)/0.35)]' : ''
+            } focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-neutral-900`}
             aria-label={`Buy ${productName} at ${primaryRetailerName}`}
           >
             <span className="hidden sm:inline">Buy at {primaryRetailerName}</span>

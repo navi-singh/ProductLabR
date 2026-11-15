@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
+import { AnimatePresence, LayoutGroup, motion, useReducedMotion } from 'framer-motion';
 import { PUBLISHED_CATEGORIES } from '@/lib/taxonomy';
 
 export interface ReviewEntry {
@@ -16,6 +17,43 @@ export interface ReviewEntry {
 
 type SortKey = 'rating' | 'newest' | 'title';
 
+const EASE_OUT = [0.22, 1, 0.36, 1] as const;
+
+function CategoryPill({
+  label,
+  isActive,
+  onSelect,
+  reduceMotion,
+}: {
+  label: string;
+  isActive: boolean;
+  onSelect: () => void;
+  reduceMotion: boolean;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onSelect}
+      aria-pressed={isActive}
+      className={`relative rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
+        isActive
+          ? 'border-primary text-white'
+          : 'border-neutral-300 text-neutral-600 hover:border-primary hover:text-primary'
+      }`}
+    >
+      {isActive && (
+        <motion.span
+          layoutId="reviews-active-pill"
+          aria-hidden="true"
+          className="absolute -inset-px rounded-full bg-primary"
+          transition={reduceMotion ? { duration: 0 } : { duration: 0.35, ease: EASE_OUT }}
+        />
+      )}
+      <span className="relative">{label}</span>
+    </button>
+  );
+}
+
 const SORTS: { key: SortKey; label: string }[] = [
   { key: 'rating', label: 'Highest rated' },
   { key: 'newest', label: 'Newest first' },
@@ -26,6 +64,7 @@ export function ReviewsExplorer({ reviews }: { reviews: ReviewEntry[] }) {
   const [query, setQuery] = useState('');
   const [activeCategory, setActiveCategory] = useState<string>('all');
   const [sort, setSort] = useState<SortKey>('rating');
+  const reduceMotion = useReducedMotion() ?? false;
 
   const availableCategories = useMemo(() => {
     const present = new Set(reviews.map((r) => r.categorySlug));
@@ -90,38 +129,25 @@ export function ReviewsExplorer({ reviews }: { reviews: ReviewEntry[] }) {
           </div>
         </div>
 
-        <div className="flex flex-wrap gap-2">
-          <button
-            type="button"
-            onClick={() => setActiveCategory('all')}
-            aria-pressed={activeCategory === 'all'}
-            className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
-              activeCategory === 'all'
-                ? 'border-primary bg-primary text-white'
-                : 'border-neutral-300 text-neutral-600 hover:border-primary hover:text-primary'
-            }`}
-          >
-            All
-          </button>
-          {availableCategories.map((category) => {
-            const isActive = activeCategory === category.slug;
-            return (
-              <button
+        <LayoutGroup id="reviews-category-pills">
+          <div className="flex flex-wrap gap-2">
+            <CategoryPill
+              label="All"
+              isActive={activeCategory === 'all'}
+              onSelect={() => setActiveCategory('all')}
+              reduceMotion={reduceMotion}
+            />
+            {availableCategories.map((category) => (
+              <CategoryPill
                 key={category.slug}
-                type="button"
-                onClick={() => setActiveCategory(category.slug)}
-                aria-pressed={isActive}
-                className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
-                  isActive
-                    ? 'border-primary bg-primary text-white'
-                    : 'border-neutral-300 text-neutral-600 hover:border-primary hover:text-primary'
-                }`}
-              >
-                {category.shortName}
-              </button>
-            );
-          })}
-        </div>
+                label={category.shortName}
+                isActive={activeCategory === category.slug}
+                onSelect={() => setActiveCategory(category.slug)}
+                reduceMotion={reduceMotion}
+              />
+            ))}
+          </div>
+        </LayoutGroup>
       </div>
 
       {visible.length === 0 ? (
@@ -129,32 +155,45 @@ export function ReviewsExplorer({ reviews }: { reviews: ReviewEntry[] }) {
           No reviews match that search. Try a different term or clear the category filter.
         </p>
       ) : (
-        <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {visible.map((review) => (
-            <li key={review.slug}>
-              <Link
-                href={`/articles/${review.slug}`}
-                className="flex h-full flex-col rounded-xl border border-neutral-200 bg-white p-4 transition-shadow hover:border-primary/40 hover:shadow-md"
+        <ul className="relative grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <AnimatePresence initial={false} mode="popLayout">
+            {visible.map((review) => (
+              <motion.li
+                key={review.slug}
+                layout={!reduceMotion}
+                initial={reduceMotion ? false : { opacity: 0, scale: 0.96 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={
+                  reduceMotion
+                    ? { opacity: 0, transition: { duration: 0 } }
+                    : { opacity: 0, scale: 0.96 }
+                }
+                transition={{ duration: 0.35, ease: EASE_OUT }}
               >
-                <span className="text-[11px] font-semibold uppercase tracking-wider text-primary">
-                  {review.categoryName}
-                </span>
-                <span className="mt-1.5 text-sm font-semibold leading-snug text-neutral-800">
-                  {review.title}
-                </span>
-                {review.subtitle && (
-                  <span className="mt-1 line-clamp-2 text-xs text-neutral-500">
-                    {review.subtitle}
+                <Link
+                  href={`/articles/${review.slug}`}
+                  className="flex h-full flex-col rounded-xl border border-neutral-200 bg-white p-4 transition-shadow hover:border-primary/40 hover:shadow-md"
+                >
+                  <span className="text-[11px] font-semibold uppercase tracking-wider text-primary">
+                    {review.categoryName}
                   </span>
-                )}
-                {review.score !== null && (
-                  <span className="mt-auto pt-3 text-xs font-semibold text-primary">
-                    {(review.score / 20).toFixed(1)} / 5
+                  <span className="mt-1.5 text-sm font-semibold leading-snug text-neutral-800">
+                    {review.title}
                   </span>
-                )}
-              </Link>
-            </li>
-          ))}
+                  {review.subtitle && (
+                    <span className="mt-1 line-clamp-2 text-xs text-neutral-500">
+                      {review.subtitle}
+                    </span>
+                  )}
+                  {review.score !== null && (
+                    <span className="mt-auto pt-3 text-xs font-semibold text-primary">
+                      {(review.score / 20).toFixed(1)} / 5
+                    </span>
+                  )}
+                </Link>
+              </motion.li>
+            ))}
+          </AnimatePresence>
         </ul>
       )}
     </div>

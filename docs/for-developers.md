@@ -230,6 +230,12 @@ Additional angle photos of the same product use extra manifest entries with a no
 - **State layers** — `.state-layer` and `.state-layer-light` in `styles/global.css` implement MD3 hover/active interaction. Apply to any interactive card surface. Note: `overflow-hidden` is included — child `box-shadow` and overflow dropdowns will be clipped (see comment in `global.css`).
 - **Article body** has bespoke prose styling in `.article-body` (see `styles/global.css`). Use it on any rendered-markdown container.
 
+- **Motion** — shared primitives live in `components/motion/` (`Reveal`, `CountUp`, `AnimatedBar`, `useInView`, `prefersReducedMotion`). Keep pages as server components and wrap only the animated pieces.
+  - Hidden start states (`[data-reveal]`, `[data-bar]` in `styles/global.css`) apply only under `html.motion`, which an inline script in `app/layout.tsx` adds when JavaScript runs and reduced motion is off. It removes the class after 4s if the motion runtime never loads.
+  - `CountUp` renders the final value in an `sr-only` span and the animated copy as `aria-hidden`; tests that read numbers should read the accessible text.
+  - A global `prefers-reduced-motion` rule shortens every CSS animation and transition; JS tweens must check `prefersReducedMotion()`.
+  - `ReviewsExplorer` is the only Framer Motion user (layout animation and the sliding pill).
+
 Designers' deeper take: [for-designers.md](./for-designers.md).
 
 ## Conventions

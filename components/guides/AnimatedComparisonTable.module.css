@@ -1,0 +1,35 @@
+.sticky {
+  transition: box-shadow 250ms ease-out;
+}
+
+.scroller[data-scrolled='true'] .sticky {
+  box-shadow: 8px 0 12px -8px rgb(15 23 42 / 0.18);
+}
+
+.row .highlight {
+  background-color: hsl(var(--primary-lightest));
+}
+
+.row .best {
+  background-color: hsl(var(--accent) / 0.1);
+}
+
+.row[data-revealed='true'] .highlight {
+  animation: vh-row-highlight 900ms ease-out 200ms both;
+}
+
+.row[data-revealed='true'] .best {
+  animation: vh-best-highlight 900ms ease-out 300ms both;
+}
+
+@keyframes vh-row-highlight {
+  from {
+    background-color: rgb(255 255 255);
+  }
+}
+
+@keyframes vh-best-highlight {
+  from {
+    background-color: transparent;
+  }
+}

@@ -1,3 +1,12 @@
+import { Reveal } from '@/components/motion';
+import { PopIcon } from './pros-cons-motion';
+
+const ITEM_STAGGER_MS = 60;
+const MAX_STAGGER_STEPS = 8;
+const ICON_POP_OFFSET_MS = 120;
+
+const itemDelay = (index: number) => Math.min(index, MAX_STAGGER_STEPS) * ITEM_STAGGER_MS;
+
 interface ProsConsProps {
   pros?: string[];
   cons?: string[];
@@ -15,12 +24,20 @@ export function ProsCons({ pros, cons }: ProsConsProps) {
           </h4>
           <ul className="space-y-2">
             {pros.map((pro, i) => (
-              <li key={i} className="flex gap-2 text-[13px] leading-relaxed text-neutral-700">
-                <span className="font-bold text-success" aria-hidden="true">
+              <Reveal
+                as="li"
+                key={i}
+                delay={itemDelay(i)}
+                className="flex gap-2 text-[13px] leading-relaxed text-neutral-700"
+              >
+                <PopIcon
+                  className="font-bold text-success"
+                  delay={itemDelay(i) + ICON_POP_OFFSET_MS}
+                >
                   ✓
-                </span>
+                </PopIcon>
                 <span>{pro}</span>
-              </li>
+              </Reveal>
             ))}
           </ul>
         </div>
@@ -32,12 +49,17 @@ export function ProsCons({ pros, cons }: ProsConsProps) {
           </h4>
           <ul className="space-y-2">
             {cons.map((con, i) => (
-              <li key={i} className="flex gap-2 text-[13px] leading-relaxed text-neutral-700">
-                <span className="font-bold text-error" aria-hidden="true">
+              <Reveal
+                as="li"
+                key={i}
+                delay={itemDelay(i)}
+                className="flex gap-2 text-[13px] leading-relaxed text-neutral-700"
+              >
+                <PopIcon className="font-bold text-error" delay={itemDelay(i) + ICON_POP_OFFSET_MS}>
                   ×
-                </span>
+                </PopIcon>
                 <span>{con}</span>
-              </li>
+              </Reveal>
             ))}
           </ul>
         </div>

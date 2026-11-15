@@ -1,0 +1,33 @@
+.shimmer {
+  position: relative;
+  display: inline-flex;
+  overflow: hidden;
+  border-radius: 0.25rem;
+}
+
+.shimmer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    transparent 20%,
+    rgb(255 255 255 / 0.55) 50%,
+    transparent 80%
+  );
+  transform: translateX(-120%);
+}
+
+.host[data-revealed='true'] .shimmer::after {
+  animation: vh-shimmer-sweep 900ms cubic-bezier(0.22, 1, 0.36, 1) 450ms 1 both;
+}
+
+@keyframes vh-shimmer-sweep {
+  from {
+    transform: translateX(-120%);
+  }
+  to {
+    transform: translateX(120%);
+  }
+}

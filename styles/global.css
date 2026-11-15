@@ -366,3 +366,46 @@ h2 {
     background-color: white;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Motion primitives (components/motion). Hidden start states apply only when the
+   inline layout script adds `.motion` (JS on, no reduced-motion preference); the
+   script removes it again if the motion runtime has not loaded within 4s.
+   --------------------------------------------------------------------------- */
+[data-reveal] {
+  transition:
+    opacity 500ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.motion [data-reveal]:not([data-revealed='true']) {
+  opacity: 0;
+}
+
+.motion [data-reveal='rise']:not([data-revealed='true']) {
+  transform: translateY(14px);
+}
+
+.motion [data-reveal='scale']:not([data-revealed='true']) {
+  transform: scale(0.96);
+}
+
+[data-bar] {
+  transform-origin: left center;
+  transition: transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.motion [data-bar]:not([data-revealed='true']) {
+  transform: scaleX(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

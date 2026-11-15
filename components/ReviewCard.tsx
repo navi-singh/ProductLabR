@@ -28,13 +28,15 @@ export function ReviewCard({ post }: ReviewCardProps) {
     >
       {image && (
         <div className="relative aspect-[3/2] w-full overflow-hidden bg-gradient-to-br from-primary-lightest to-primary-light/30">
-          <OptimizedImage
-            src={image}
-            alt={post.title}
-            fill
-            sizes="(max-width: 640px) 50vw, 33vw"
-            className="object-cover"
-          />
+          <div className="absolute inset-0 transition-transform duration-500 ease-out motion-safe:group-hover:scale-[1.04]">
+            <OptimizedImage
+              src={image}
+              alt={post.title}
+              fill
+              sizes="(max-width: 640px) 50vw, 33vw"
+              className="object-cover"
+            />
+          </div>
           {score !== null && (
             <div className="absolute right-2 top-2">
               <ScoreBadge score={score} size="sm" />

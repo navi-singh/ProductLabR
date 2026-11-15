@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Reveal } from '@/components/motion';
 import { getTrendingPosts } from '@/lib/trending';
 
 export function TrendingReviews({ limit = 5 }: { limit?: number }) {
@@ -15,7 +16,12 @@ export function TrendingReviews({ limit = 5 }: { limit?: number }) {
       </h3>
       <ol className="space-y-0">
         {trending.map((entry, i) => (
-          <li key={entry.slug} className="flex gap-2 border-b border-primary/10 py-2 last:border-0">
+          <Reveal
+            as="li"
+            key={entry.slug}
+            delay={Math.min(i, 7) * 70}
+            className="flex gap-2 border-b border-primary/10 py-2 last:border-0"
+          >
             <span className="text-sm font-bold text-accent">{i + 1}</span>
             <Link
               href={`/articles/${entry.slug}`}
@@ -23,7 +29,7 @@ export function TrendingReviews({ limit = 5 }: { limit?: number }) {
             >
               {entry.post.title}
             </Link>
-          </li>
+          </Reveal>
         ))}
       </ol>
     </div>

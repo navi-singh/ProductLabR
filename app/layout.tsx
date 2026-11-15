@@ -47,8 +47,15 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className={`${inter.variable} ${newsreader.variable}`}>
+    <html lang="en" className={`${inter.variable} ${newsreader.variable}`} suppressHydrationWarning>
       <head>
+        <script
+          // Enables entrance animations only with JS and without a reduced-motion preference.
+          dangerouslySetInnerHTML={{
+            __html:
+              "if(!window.matchMedia||!matchMedia('(prefers-reduced-motion: reduce)').matches){var d=document.documentElement;d.classList.add('motion');setTimeout(function(){if(!window.__vhMotionReady)d.classList.remove('motion')},4000)}",
+          }}
+        />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />

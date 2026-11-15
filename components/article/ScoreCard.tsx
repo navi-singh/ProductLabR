@@ -1,9 +1,9 @@
 import React from 'react';
 import { cn } from '@/lib/utils';
-import { StarIcon } from '../../lib/icons';
+import { AnimatedBar, CountUp } from '@/components/motion';
+import { AnimatedStarRow } from './score-motion';
 
 const SCORE_SCALE = 10;
-const STAR_SCALE = 5;
 const SCORE_DECIMAL_PLACES = 1;
 
 export interface ScoreMetric {
@@ -19,9 +19,10 @@ export interface ScoreCardProps {
 // Both the overall score and each metric bar display on a 5-point scale so the
 // single rating shown here doesn't conflict with a separate 10-point figure
 // elsewhere on the page.
-const formatStarScore = (score: number): string =>
-  (score / (SCORE_SCALE * 2)).toFixed(SCORE_DECIMAL_PLACES);
-const metricStarScore = (score: number): string => (score / 2).toFixed(SCORE_DECIMAL_PLACES);
+const starScore = (score: number): number => score / (SCORE_SCALE * 2);
+const metricStarScore = (score: number): number => score / 2;
+const METRIC_STAGGER_MS = 80;
+const MAX_STAGGER_STEPS = 8;
 const metricWidth = (score: number): number => Math.max(0, Math.min(100, score * 10));
 
 const normalizedScore = (score: number): number => score / SCORE_SCALE;
@@ -87,36 +88,8 @@ const scoreTone = (score: number) => {
   };
 };
 
-const StarRow = ({
-  rating,
-  filledClass,
-  emptyClass,
-}: {
-  rating: number;
-  filledClass: string;
-  emptyClass: string;
-}) => (
-  <div className="flex items-center gap-0.5" aria-hidden="true">
-    {Array.from({ length: STAR_SCALE }).map((_, i) => {
-      const fillPercentage = Math.max(0, Math.min(100, (rating - i) * 100));
-      return (
-        <div key={i} className="relative h-4 w-4">
-          <StarIcon className={cn('absolute inset-0 h-full w-full', emptyClass)} />
-          <div
-            className="absolute inset-0 overflow-hidden"
-            style={{
-              clipPath: `polygon(0 0, ${fillPercentage}% 0, ${fillPercentage}% 100%, 0 100%)`,
-            }}
-          >
-            <StarIcon className={cn('h-full w-full', filledClass)} />
-          </div>
-        </div>
-      );
-    })}
-  </div>
-);
-
-const MetricBar = ({ metric }: { metric: ScoreMetric }) => {
+const MetricBar = ({ metric, index }: { metric: ScoreMetric; index: number }) => {
+  const delay = Math.min(index, MAX_STAGGER_STEPS) * METRIC_STAGGER_MS;
   const tone = scoreTone(metric.score);
 
   return (
@@ -124,15 +97,18 @@ const MetricBar = ({ metric }: { metric: ScoreMetric }) => {
       <div className="text-[11px] font-bold uppercase tracking-[0.06em] text-neutral-500">
         {metric.name}
       </div>
-      <div className="h-2 overflow-hidden rounded-full bg-neutral-200" aria-hidden="true">
-        <div
-          className={cn('h-full rounded-full', tone.bar)}
-          style={{ width: `${metricWidth(metric.score)}%` }}
-        />
-      </div>
-      <div className={cn('text-right text-sm font-extrabold tabular-nums', tone.valueText)}>
-        {metricStarScore(metric.score)}
-      </div>
+      <AnimatedBar
+        percent={metricWidth(metric.score)}
+        delay={delay}
+        trackClassName="h-2 bg-neutral-200"
+        className={tone.bar}
+      />
+      <CountUp
+        value={metricStarScore(metric.score)}
+        decimals={SCORE_DECIMAL_PLACES}
+        delay={delay}
+        className={cn('block text-right text-sm font-extrabold', tone.valueText)}
+      />
     </div>
   );
 };
@@ -154,17 +130,18 @@ const ScoreCard: React.FC<ScoreCardProps> = ({ calculatedOverallScore, metrics }
           <span className={cn('text-[11px] font-bold uppercase tracking-[0.1em]', tone.labelText)}>
             Verdict Hound Rating
           </span>
-          <span
-            className={cn(
-              'mt-1 text-5xl font-extrabold tabular-nums leading-none',
-              tone.scoreText,
-            )}
-          >
-            {formatStarScore(calculatedOverallScore)}
-          </span>
+          <CountUp
+            value={starScore(calculatedOverallScore)}
+            decimals={SCORE_DECIMAL_PLACES}
+            className={cn('mt-1 text-5xl font-extrabold leading-none', tone.scoreText)}
+          />
           <span className={cn('mt-1 text-xs font-semibold', tone.labelText)}>out of 5</span>
           <div className="mt-2">
-            <StarRow rating={starRating} filledClass={tone.starFilled} emptyClass={tone.starEmpty} />
+            <AnimatedStarRow
+              rating={starRating}
+              filledClass={tone.starFilled}
+              emptyClass={tone.starEmpty}
+            />
           </div>
           <span
             className={cn(
@@ -185,8 +162,8 @@ const ScoreCard: React.FC<ScoreCardProps> = ({ calculatedOverallScore, metrics }
         </div>
 
         <div className="space-y-1.5">
-          {metrics.map((metric) => (
-            <MetricBar key={metric.name} metric={metric} />
+          {metrics.map((metric, index) => (
+            <MetricBar key={metric.name} metric={metric} index={index} />
           ))}
         </div>
       </div>

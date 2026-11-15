@@ -1,3 +1,4 @@
+import { CountUp } from '@/components/motion';
 import { cn } from '@/lib/utils';
 
 interface ScoreBadgeProps {
@@ -23,7 +24,7 @@ function getScoreBgClass(score: number): string {
 
 export function ScoreBadge({ score, size = 'sm', showLabel = false, className }: ScoreBadgeProps) {
   const bgClass = getScoreBgClass(score);
-  const displayScore = (score / 2).toFixed(1);
+  const displayScore = <CountUp value={score / 2} decimals={1} duration={800} />;
 
   const sizeClasses = {
     sm: 'px-2 py-0.5 text-xs',

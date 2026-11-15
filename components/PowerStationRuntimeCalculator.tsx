@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
+import { RuntimeEstimate, formatRuntime } from '@/components/calculator/RuntimeEstimate';
 
 export interface RuntimeStation {
   slug: string;
@@ -34,6 +35,7 @@ export function PowerStationRuntimeCalculator({ stations }: PowerStationRuntimeC
   const [selectedAppliance, setSelectedAppliance] = useState(APPLIANCES[0].name);
   const [wattInput, setWattInput] = useState(String(APPLIANCES[0].watts));
   const [customLoad, setCustomLoad] = useState(false);
+  const [interacted, setInteracted] = useState(false);
   const watts = Number(wattInput);
   const validWatts = Number.isFinite(watts) && watts >= 1 && watts <= 5000;
 
@@ -60,6 +62,7 @@ export function PowerStationRuntimeCalculator({ stations }: PowerStationRuntimeC
     setSelectedAppliance(appliance.name);
     setWattInput(String(appliance.watts));
     setCustomLoad(false);
+    setInteracted(true);
   }
 
   return (
@@ -115,6 +118,7 @@ export function PowerStationRuntimeCalculator({ stations }: PowerStationRuntimeC
             onChange={(event) => {
               setWattInput(event.target.value);
               setCustomLoad(true);
+              setInteracted(true);
             }}
             className="mt-1 block w-40 rounded-md border border-neutral-300 px-3 py-2 text-base font-normal text-neutral-900 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 disabled:cursor-wait disabled:opacity-60"
             aria-describedby="runtime-load-help"
@@ -135,32 +139,40 @@ export function PowerStationRuntimeCalculator({ stations }: PowerStationRuntimeC
             Enter a load between 1W and 5,000W to see estimates.
           </p>
         ) : results.length > 0 ? (
-          <ul className="mt-3 divide-y divide-neutral-100">
-            {results.map((station) => (
-              <li
-                key={station.slug}
-                className="flex flex-col gap-1 py-3 sm:flex-row sm:items-center sm:justify-between"
-              >
-                <Link
-                  href={`/articles/${station.slug}`}
-                  className="font-semibold text-primary underline-offset-2 hover:underline"
+          <>
+            <ul className="mt-3 divide-y divide-neutral-100">
+              {results.map((station) => (
+                <li
+                  key={station.slug}
+                  className={`flex flex-col gap-1 py-3 sm:flex-row sm:items-center sm:justify-between ${
+                    interacted ? 'duration-300 animate-in fade-in slide-in-from-top-1' : ''
+                  }`}
                 >
-                  {station.name}
-                </Link>
-                <span className="text-sm text-neutral-700">
-                  About{' '}
-                  {station.runtimeHours < 1
-                    ? `${Math.max(1, Math.round(station.runtimeHours * 60))} minutes`
-                    : `${station.runtimeHours.toFixed(1)} hours`}
-                  <span className="text-neutral-500">
-                    {' '}
-                    · {station.capacityWh.toLocaleString()}Wh · {station.outputW?.toLocaleString()}W
-                    listed output
+                  <Link
+                    href={`/articles/${station.slug}`}
+                    className="font-semibold text-primary underline-offset-2 hover:underline"
+                  >
+                    {station.name}
+                  </Link>
+                  <span className="flex flex-wrap items-center gap-x-1 text-sm text-neutral-700">
+                    <RuntimeEstimate runtimeHours={station.runtimeHours} />
+                    <span className="text-neutral-500">
+                      · {station.capacityWh.toLocaleString()}Wh ·{' '}
+                      {station.outputW?.toLocaleString()}W listed output
+                    </span>
                   </span>
-                </span>
-              </li>
-            ))}
-          </ul>
+                </li>
+              ))}
+            </ul>
+            <p className="text-xs text-neutral-500">
+              Battery bars compare each estimate with a 24-hour day.
+            </p>
+            <p className="sr-only" role="status">
+              {results
+                .map((station) => `${station.name}: about ${formatRuntime(station.runtimeHours)}`)
+                .join('; ')}
+            </p>
+          </>
         ) : (
           <p className="mt-3 rounded-lg bg-neutral-50 p-3 text-sm text-neutral-600" role="status">
             No reviewed model has both a listed battery capacity and continuous AC output at this

@@ -67,7 +67,15 @@ test('runtime estimator applies the selected load and rejects invalid input', as
   await expect(calculator.getByLabel('Your load (watts)')).toHaveValue('750');
   const results = calculator.locator('li');
   await expect(results.first()).toBeVisible();
-  for (const text of await results.allTextContents()) {
+  // Read the accessible text; aria-hidden copies show the in-progress tween.
+  const accessibleTexts = await results.evaluateAll((items) =>
+    items.map((item) => {
+      const clone = item.cloneNode(true) as HTMLElement;
+      clone.querySelectorAll('[aria-hidden="true"]').forEach((node) => node.remove());
+      return clone.textContent ?? '';
+    }),
+  );
+  for (const text of accessibleTexts) {
     const match = text.match(
       /About\s+([\d.]+)\s+(hours|minutes)\s*·\s*([\d,]+)Wh\s*·\s*([\d,]+)W\s+listed output/,
     );
