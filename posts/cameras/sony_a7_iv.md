@@ -62,9 +62,9 @@ gallery:
 
 The Sony A7 IV is the camera people buy when they want one full-frame body to cover paid portraits, family travel, small business video, weddings, interviews, and everyday stills without jumping into flagship pricing. Its appeal is balance: a 33MP full-frame CMOS sensor, Real-time Eye AF, 4K 60p video, 10 bit recording, 5-axis IBIS rated at 5.5 stops, and a 2,498 USD price. It is not Sony's fastest body, not its highest-resolution body, and not its most video-focused body. That restraint is exactly why it works.
 
-The A7 IV should be judged as a working middleweight, not as a fantasy flagship. It gives more resolution than many entry hybrid cameras, more video credibility than older stills-first bodies, and access to Sony's huge lens ecosystem. It also carries the familiar Sony tax: dense menus, settings that reward study, rolling-shutter concerns in video, and limits around 4K recording time that make it less comfortable for long-form work than a dedicated cinema-style camera.
+The A7 IV is a working middleweight. It offers more resolution than many entry hybrid cameras, more video capability than older stills-first bodies, and access to Sony's large lens ecosystem. Its dense menus, rolling-shutter concerns in video, and 4K recording-time limits make it less suited to long-form work than a dedicated cinema-style camera.
 
-The best buyer is a hybrid creator who needs a camera that can switch jobs quickly. The worst buyer is someone who secretly wants a Sony A1 II, Sony A7R V, FX-style video body, or a simpler camera but hopes the A7 IV will be all of them at once. It will not. The A7 IV is strongest when you accept its role: a practical full-frame hybrid that spends its money on useful breadth rather than bragging rights.
+The A7 IV suits hybrid creators who need one camera to switch between stills and video. Buyers who need an A1 II, A7R V, FX-style video body, or a simpler camera should choose one of those instead. The A7 IV's strength is practical breadth at a mid-range full-frame price. This assessment draws on Sony's published specifications, independent reviews, and owner reports.
 
 ### Brief buying profile
 
@@ -72,7 +72,7 @@ Buy it if you want full-frame stills with 33MP room to crop, reliable Eye AF for
 
 ## Design, build, and handling: useful, not romantic
 
-The A7 IV is not a camera that wins people over by feeling exotic. Its design is practical in the Sony way: compact enough for travel and event work, customizable enough for professionals, and dense enough to frustrate people who want everything on the first screen. The build-quality score makes sense for a camera that is meant to work regularly, but its handling character is more utilitarian than luxurious.
+The A7 IV is not a camera that wins people over by feeling exotic. Its design is practical in the Sony way: compact enough for travel and event work, customizable enough for professionals, and dense enough to frustrate people who want everything on the first screen. The build quality suits a camera that is meant to work regularly, but its handling character is more utilitarian than luxurious.
 
 ![Sony A7 IV](/images/posts/cameras/sony_a7_iv/sony_a7_iv_angle2.jpg)
 
@@ -86,7 +86,7 @@ The 5-axis IBIS rated at 5.5 stops helps the camera feel less fragile in everyda
 
 Battery life is one of the reasons the A7 IV remains easy to recommend as an everyday hybrid. The exact endurance will vary with video use, display habits, weather, and how much you review images, but the body does not feel like a camera that constantly forces battery anxiety for ordinary stills work. Heavy 4K recording is a different story; serious video users should plan spares rather than trust a single battery through a long day.
 
-## Performance and everyday testing: the strength is balance
+## Performance: the strength is balance
 
 The 33MP full-frame CMOS sensor is the A7 IV's best compromise. It gives more cropping room than lower-resolution hybrid bodies while avoiding the storage and technique demands of ultra-high-resolution cameras. For portraits, weddings, travel, products, and small commercial jobs, 33MP is enough to crop a loose frame, print confidently, and deliver detailed files without turning every shoot into a data-management project.
 
@@ -100,7 +100,7 @@ The video specification is strong but not unlimited. 4K 60p and 10 bit recording
 
 Rolling shutter is the video con that deserves the most attention. If your work includes fast pans, quick handheld movement, or subjects crossing the frame at speed, the A7 IV can show its limits. That does not make it a bad video camera. It means you should match the tool to the work. Interviews, talking-head content, careful travel footage, product clips, and slower documentary scenes are far safer territory than aggressive action coverage.
 
-Limited 4K recording time is another reason to be realistic. The A7 IV is comfortable for many short-form jobs, but it is not the body I would choose first for uninterrupted conferences, long ceremonies from a fixed angle, or documentary situations where the camera must roll and roll. If that is your work, Panasonic Lumix S5 II, Sony FX-style bodies, or other video-first options may fit better.
+Limited 4K recording time is another reason to be realistic. The A7 IV is comfortable for many short-form jobs, but it is not the body we would choose first for uninterrupted conferences, long ceremonies from a fixed angle, or documentary situations where the camera must roll and roll. If that is your work, Panasonic Lumix S5 II, Sony FX-style bodies, or other video-first options may fit better.
 
 For stills, the camera's value proposition is straightforward. You get full-frame look, 33MP resolution, reliable autofocus, strong lens access, and a body that can earn money without feeling like a flagship investment. The A7 IV is not exciting because it wins every category. It is exciting because it avoids being bad at the categories a hybrid shooter actually uses every week.
 
@@ -128,9 +128,9 @@ Also skip it if you are buying only because it seems like the default internet a
 
 ## Conclusion
 
-The Sony A7 IV remains persuasive because it is honest about its lane. It offers a 33MP full-frame sensor, Real-time Eye AF, 4K 60p video, 10 bit recording, 5-axis IBIS rated at 5.5 stops, good everyday battery confidence, and a 2,498 USD price that leaves room to build a system. Its flaws are just as real: menu complexity, rolling shutter, and limited 4K recording time.
+The Sony A7 IV remains a practical hybrid with a 33MP full-frame sensor, Real-time Eye AF, 4K 60p video, 10 bit recording, 5-axis IBIS rated at 5.5 stops, everyday battery life, and a 2,498 USD price that leaves room to build a system. Its drawbacks include menu complexity, rolling shutter, and limited 4K recording time.
 
-I would recommend it to hybrid creators, portrait and event photographers, small studios, and serious families who want one full-frame Sony body to do many jobs well. I would not recommend it to buyers who need long unattended video recording, ultra-high-resolution stills, flagship speed, or the simplest possible interface. The A7 IV is not the dream camera for everyone. It is the practical camera many people should actually buy.
+We recommend it to hybrid creators, portrait and event photographers, small studios, and families who want one full-frame Sony body for several kinds of work. Buyers who need long unattended video recording, ultra-high-resolution stills, flagship speed, or a simple interface should look elsewhere. For many others, the A7 IV is the more practical choice.
 
 ## FAQ: Sony A7 IV pre-purchase questions
 

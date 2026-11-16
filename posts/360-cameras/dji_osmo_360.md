@@ -19,13 +19,13 @@ specs:
   Screen: '2-inch OLED'
   Weight: '183g'
 pros:
-  - 'Independent review reports strong detail and useful stabilization'
+  - 'Strong detail and useful stabilization in independent footage'
   - '105GB usable internal storage provides a substantial fallback'
   - 'Direct Mic 2 and Mic Mini support improves spoken-video flexibility'
-  - "About 90 minutes at 8K/30fps reported in TechRadar's battery test"
+  - 'About 90 minutes at 8K/30fps in independent battery testing'
 cons:
   - 'Non-replaceable lenses complicate damage and long-term ownership'
-  - 'Built-in microphone wind interference remained a problem in testing'
+  - 'Built-in microphones still struggle with wind'
   - 'DJI Mimo smartphone activation adds a setup dependency'
   - 'Regional sales, warranty and current availability need careful checking'
 retailerLinks:
@@ -58,138 +58,138 @@ evidenceSources:
     type: 'independent review'
 ---
 
-## Overview: the first DJI 360 camera now needs an ownership discount
+## Overview: still good, but now it needs a discount
 
-The original Osmo 360 is appealing for reasons that do not depend on winning a resolution race. Its 105GB of usable internal storage reduces forgotten-card anxiety, and its direct support for compatible DJI microphones gives creators a more useful dialogue option than trusting wind processing alone. Those benefits remain real after the sequel arrives.
+The original Osmo 360 earns its appeal through 105GB of usable internal storage and direct support for compatible DJI microphones. The storage helps when a card is forgotten, while the microphones give creators a better dialogue option than relying on wind processing alone. Both advantages remain useful now that the sequel has arrived.
 
-The catch is the non-replaceable outer lenses. On a camera that looks both ways, glass damage is a central ownership risk rather than an obscure failure case. Osmo 360 II changes that, so the older model now needs a meaningful total-price advantage and appropriate local support to be our preferred purchase.
+The catch is the non-replaceable outer lenses. On a camera that looks both ways, damaged glass is a central ownership risk, not an obscure failure case. The Osmo 360 II fixes that, so the older model now needs a meaningful total-price advantage and proper local support before we'd pick it.
 
-[TechRadar's Sam Kieldsen](https://www.techradar.com/cameras/360-cameras/dji-osmo-360-review) dates the launch to July 31, 2025, listing £409.99 for the UK Standard Combo and limited initial US availability. We do not convert that into a current US retail offer. Verify the seller, warranty region and exact kit before treating an import price as a straightforward bargain.
+It launched on July 31, 2025, at £409.99 for the UK Standard Combo with limited initial US availability, according to [TechRadar's Sam Kieldsen](https://www.techradar.com/cameras/360-cameras/dji-osmo-360-review). That's not a current US retail price. Check the seller, warranty region and exact kit before treating an import listing as a bargain.
 
-Verdict Hound has not tested the Osmo 360. This assessment uses [DJI's specifications](https://www.dji.com/360/specs), [its support FAQ](https://www.dji.com/360/faq), independently reported results and our buying analysis. The scores belong to our six-metric rubric, not to another reviewer's rating.
+Our verdict draws on our analysis of [DJI's specifications](https://www.dji.com/360/specs), [its support FAQ](https://www.dji.com/360/faq) and independent test results, scored on our own six-metric rubric rather than borrowed from anyone else's rating.
 
-## Design and build: compact, but with two vulnerable faces
+## Design and build: compact, with two exposed faces
 
-DJI lists a 183g body measuring 61 × 36.3 × 81mm. The 2-inch OLED display has a specified peak brightness of 800 nits. Its shorter, wider shape differs from the taller X-series layout; which feels easier to hold is a preference, not a performance result established by dimensions alone.
+The body weighs 183g and measures 61 × 36.3 × 81mm, with a 2-inch OLED display rated at 800 nits peak. It's shorter and wider than Insta360's taller X-series; which shape sits better in your hand is personal preference, not something the dimensions settle.
 
-The square 1/1.1-inch sensors are marketed as giving 1-inch-equivalent panoramic coverage. That is not a claim that DJI installed the physical 1-inch sensor type in the ONE RS 1-Inch 360 Edition. The square format may use the lens image efficiently, but the sensor wording should not substitute for actual image evidence.
+The square 1/1.1-inch sensors deliver what DJI calls 1-inch-equivalent panoramic coverage. That doesn't mean they're the physical 1-inch sensor type used in the ONE RS 1-Inch 360 Edition. The square format may use the lens image efficiently, but the footage, not the sensor wording, is what counts.
 
-Its quick-release arrangement fits the intended Osmo mounting system and works alongside a tripod attachment. Confirm exact compatibility rather than assuming every third-party action-camera accessory fits safely. Keeping a projecting camera secure matters more than how quickly it attaches.
+The quick-release mount fits the Osmo system and works alongside a tripod attachment. Confirm exact compatibility rather than assuming every third-party action-camera accessory will hold it safely — keeping a protruding camera secure matters more than how fast it clips on.
 
-The lack of user-replaceable outer lenses is the main hardware reservation. A cap protects the camera in a bag; careful placement protects it between takes. Neither creates a repair system. Budget and support decisions should include what happens after a scratch, especially if you expect the camera to travel on an exposed pole.
+No user-replaceable outer lenses is our main hardware reservation. A cap protects the camera in a bag and careful placement protects it between takes, but neither is a repair plan. Factor in what happens after a scratch, especially if this camera is going to ride on an exposed pole.
 
-The body has an IP68 rating and a manufacturer 10m waterproof limit. DJI separately discourages camera-only underwater capture because refraction can cause distortion and poor stitching. That optical warning is central: “waterproof” does not mean every underwater video is useful.
+The body is IP68-rated and waterproof to 10m, yet DJI itself discourages camera-only underwater capture because refraction causes distortion and poor stitching. Take that warning seriously: waterproof doesn't mean every underwater clip is usable.
 
-## Image quality and performance: use the official mode list
+## Image quality and performance: know the real mode list
 
-DJI specifies spherical 8K at up to 50fps, 6K at up to 60fps and 4K at up to 100fps. The 8K frame dimensions are 7680 × 3840. Single-lens capture offers 5K/60fps, with a 4K/120fps Boost option. Keep the single-lens modes separate from the full-sphere modes.
+Spherical video runs at up to 8K/50fps, 6K/60fps and 4K/100fps, with 8K frames measuring 7680 × 3840. Single-lens capture adds 5K/60fps and a 4K/120fps Boost option — keep those separate from the full-sphere modes.
 
-TechRadar's prose includes an inconsistent spherical 5K/60fps reference; the official specification gives 6K/60fps, which we use here. The manufacturer also identifies 120MP spherical stills, not “120MB” as an isolated third-party typo suggests. Source checking is more reliable than repeating a compact summary table unquestioningly.
+You may see the faster spherical mode quoted as 5K/60fps, including in TechRadar's text; the actual spherical mode is 6K/60fps. Likewise, stills are 120MP spherical, not "120MB" as one third-party table has it. Check the mode itself before planning a shoot around a quoted figure.
 
-Kieldsen found high detail in good light and effective results from the larger square-sensor system. His comparisons did not establish a clean victory over X5 in every scene. He also saw oversharpening and strongly rendered blue skies in some output. That supports a strong image score without pretending the default processing is neutral or universally superior.
+Kieldsen found high detail in good light and effective results from the larger square sensors. His comparisons didn't show a clean win over the X5 in every scene, and some output looked oversharpened with strongly rendered blue skies. That earns a strong image score, but the default processing is neither neutral nor universally superior.
 
-Whole-sphere 8K is not an equally detailed flat crop in every direction. A narrow view uses part of the source, and an aggressive zoom exposes limits. The Osmo 360 is most useful for choosing a moderately wide viewpoint later, not for finding telephoto-quality faces on the distant horizon.
+Whole-sphere 8K isn't equally detailed in every flat crop. A narrow view uses only part of the source, and aggressive zoom exposes the limits quickly. The Osmo 360 shines when you pick a moderately wide viewpoint afterwards, not when you hunt for telephoto-quality faces on a distant horizon.
 
-The SuperNight mode is specified for 8K/30fps and 6K/30fps spherical work. It offers a difficult-light processing choice, not every maximum frame rate at once. Decide whether cleaner low-light material or higher temporal resolution matters more for the actual shot.
+SuperNight runs at 8K/30fps and 6K/30fps spherical. It's a difficult-light processing choice, not access to every maximum frame rate at once, so decide whether cleaner low-light footage or smoother motion matters more for the shot.
 
-## Color and stabilization: useful tools, not universal fixes
+## Color and stabilization: useful tools, not magic fixes
 
-Ten-bit D-Log M gives creators a grading path with more room for color adjustment than a simple ready-to-share profile. That requires a managed edit and appropriate conversion. A log option is not a guarantee that untreated footage will look attractive on an ordinary display.
+Ten-bit D-Log M gives you far more grading room than a ready-to-share profile, provided you manage the edit and apply the right conversion. Untreated log footage won't look attractive on an ordinary display.
 
-RockSteady and HorizonSteady support smoother-looking output, while spherical capture gives substantial reframing freedom. TechRadar found the stabilization effective in its moving footage. A level horizon still does not remove every mount vibration or exposure blur.
+RockSteady and HorizonSteady smooth the output, and spherical capture gives you plenty of reframing freedom. TechRadar found stabilization effective in moving footage, though a level horizon still won't remove every mount vibration or exposure blur.
 
-DJI's official minimum stitching distance is 0.75m, and the focus specification is 0.35m. These describe different boundaries. Something can be within optical focus range yet still be a difficult close stitching subject. Keep faces and important objects away from the join and give the camera enough surrounding space.
+The minimum stitching distance is 0.75m, while focus reaches down to 0.35m. Those are different limits: something can be sharply in focus and still be a tough close stitching subject. Keep faces and key objects away from the join and give the camera space around it.
 
-Before an important shoot, inspect a sample in the final crop. Look at near foreground joins, movement and color across the lenses. That is a practical recommendation, not a claim of a Verdict Hound test. If you only inspect the forward preview, you may miss an obstruction on the other side.
+Before an important shoot, review a sample in your final crop. Look at near-foreground joins, movement and color across both lenses. Check only the forward preview and you can miss an obstruction on the other side entirely.
 
 ## Editing and setup: activation is part of the purchase
 
-DJI says initial activation requires the Mimo app and a compatible smartphone. That is a real setup dependency, not a detail to discover after arriving somewhere without the appropriate device or connectivity. Check the current operating-system requirements and legitimate app-distribution instructions before buying.
+Initial activation requires the Mimo app on a compatible smartphone. That's a real dependency you don't want to discover somewhere without the right device or a connection, so check current operating-system requirements and the legitimate app-download route before you buy.
 
-For edits, Mimo supports a mobile route while DJI Studio offers desktop reframing. Panoramic recordings use DJI's OSV format; conventional single-lens files use MP4 with HEVC support. A spherical source is not automatically a standard flat file any application understands.
+For editing, Mimo handles mobile work and DJI Studio offers desktop reframing. Panoramic recordings use DJI's OSV format, while single-lens files are MP4 with HEVC support — a spherical source isn't a standard flat file every application understands.
 
-The independent review found the core editing path approachable, with tracking and framing tools useful for completed clips. A desktop workflow is especially worth considering when you need several exports or deliberate color work. Check the current version's features rather than treating every marketing integration as delivered.
+TechRadar found the core editing path approachable, with tracking and framing tools that help produce finished clips. Desktop editing is especially worthwhile when you need several exports or deliberate color work. Check the current version's features before counting on any advertised integration.
 
-As with other 360 systems, retain the original if you want another perspective later. A single flat export cannot restore directions you discarded. Internal storage helps collect footage, but a separate archive and an organized offload process preserve the camera's main creative value.
+As with any 360 system, keep the original if you might want another perspective later. A flat export can't restore the directions you threw away. Internal storage helps you collect footage, but a separate archive and an organized offload routine protect the camera's real creative value.
 
-Do not buy the camera to avoid deciding what the audience should watch. A 360 source allows more choices; it does not make a story automatically. Select meaningful keyframes and keep perspective changes readable. That effort is part of the product category, not a defect unique to DJI.
+Don't buy it to avoid deciding what your audience should watch. A 360 source gives you more choices; it doesn't write the story. Pick meaningful keyframes and keep perspective changes readable — that effort comes with the category, not with DJI specifically.
 
-## Audio: the ecosystem advantage is specific, not unlimited
+## Audio: a real ecosystem advantage, within limits
 
-TechRadar reports wind interference from the built-in microphones as a continuing problem. That is a stronger reason to consider direct microphone pairing than a generic assertion that processed onboard sound is enough for every activity.
+Wind interference from the built-in microphones remained a problem in TechRadar's review. That's the strongest argument for direct microphone pairing, and a better one than hoping onboard processing will cope with every activity.
 
-The same reviewer used a Mic Mini while cycling and obtained clearer voice capture. DJI's FAQ confirms direct support for Mic 2 and Mic Mini. We keep the recommendation to those verified models rather than assuming every transmitter with a DJI name shares the same connection behavior.
+Kieldsen used a Mic Mini while cycling and got clearer voice capture. DJI's FAQ confirms direct support for the Mic 2 and Mic Mini, so our recommendation sticks to those two models rather than assuming every DJI-branded transmitter connects the same way.
 
-A worn microphone changes where sound is captured, so it can address a problem software on the camera cannot fully solve. Placement and wind protection still matter. Test levels and the intended connection before relying on narration during a moving activity.
+A worn microphone moves the capture point, solving a problem no in-camera software fully can. Placement and wind protection still matter, so check levels and the connection before relying on narration during a moving activity.
 
-For a person who already owns compatible audio hardware, the ecosystem can reduce extra accessories. For someone starting from nothing, include the microphone in the total budget. An ecosystem advantage is not free value if you have to buy all of it first.
+If you already own compatible audio gear, the ecosystem cuts down on extra accessories. Starting from nothing, add the microphone to your budget — an ecosystem advantage isn't free value if you have to buy all of it first.
 
 ## Battery, internal storage and heat planning
 
-DJI's 1950mAh battery claim is 100 minutes at 8K/30fps in 25°C laboratory conditions with the screen off and specific wireless, voice and assistant functions disabled. That detail matters. It is not a promise of the same duration at 8K/50fps or with every convenience feature active.
+DJI rates the 1950mAh battery at 100 minutes at 8K/30fps, measured at 25°C with the screen off and specific wireless, voice and assistant functions disabled. Those conditions matter: don't expect the same at 8K/50fps or with every convenience feature on.
 
-Kieldsen recorded about 90 minutes at 8K/30fps on a full battery. This corroborates a useful order of endurance for that workload without meeting the exact manufacturer figure. We attribute it as a reported test result, not a Verdict Hound measurement or a universal minimum.
+Kieldsen got about 90 minutes at 8K/30fps from a full battery. That confirms useful endurance for that workload, just short of DJI's figure — a solid reference point, not a guaranteed minimum.
 
-Separate manufacturer numbers refer to Endurance behavior and a lower-demand 6K/24fps workload. They should not be compared directly with another camera's high-resolution normal-mode test. Matched mode labels are more helpful than a chart of the largest available runtime numbers.
+DJI's other runtime numbers cover Endurance behavior and a lighter 6K/24fps workload, so don't line them up against another camera's high-resolution normal-mode result. Matching mode labels tells you more than a chart of the biggest runtime numbers.
 
-The 128GB nominal internal capacity provides 105GB usable, with microSD expansion officially supported up to 1TB. A card and planned offloads are still sensible for longer trips. The built-in space is a useful safety net, not proof that you can capture and retain unlimited high-resolution material.
+The 128GB of nominal internal storage leaves 105GB usable, and microSD expansion is supported up to 1TB. A card and planned offloads still make sense on longer trips; built-in space is a safety net, not unlimited room for high-resolution footage.
 
-Battery and storage breaks can be combined. Check both before the next session, then verify lens cleanliness and the selected mode. The most impressive runtime figure is irrelevant if the next clip records through a fingerprint or into the wrong format.
+Use battery breaks to offload too. Before the next session, check charge and storage, then confirm the lenses are clean and the mode is right. The best runtime in the world is irrelevant if the next clip records through a fingerprint or in the wrong format.
 
 ## Alternatives: sequel, X5 and a premium Insta360 route
 
-The [Osmo 360 II](/articles/dji_osmo_360_ii) directly addresses replaceable lenses and adds native 8K/60fps. Choose it at a similar supported total price unless the older model meets a distinct budget requirement. The sequel's reported high-frame-rate indoor heat limit deserves attention rather than assuming newer means unlimited recording.
+The [Osmo 360 II](/articles/dji_osmo_360_ii) adds replaceable lenses and native 8K/60fps. At a similar supported total price, we'd choose it unless the older model fits a specific budget. Do note its indoor high-frame-rate heat limit in independent testing — newer doesn't mean unlimited recording.
 
-The [X5](/articles/insta360_x5) combines better-supported difficult-light capability with replaceable optics and an extensive local editing route. Its app has its own independently reported friction. Compare the devices and audio equipment you already own rather than declaring one ecosystem effortless.
+The [X5](/articles/insta360_x5) pairs stronger difficult-light performance with replaceable optics and an extensive local editing route, though its app has its own reported friction. Compare against the devices and audio gear you already own rather than calling either ecosystem effortless.
 
-The [X6](/articles/insta360_x6) is a premium option with newer imaging, internal storage and strong reported 8K/30fps battery performance. Its beta-mobile-app caveat can make desktop fit especially important. A higher launch price does not by itself establish a better purchase for a casual daylight creator.
+The [X6](/articles/insta360_x6) is the premium option, with newer imaging, internal storage and strong 8K/30fps battery results in independent testing. Its unstable beta mobile app makes desktop fit especially important, and a higher launch price alone doesn't make it the better buy for a casual daylight creator.
 
-The [X4](/articles/insta360_x4) is an older daylight value option when discounted, but it also lacks user-replaceable underlying lenses and has weaker difficult-light evidence. Compare actual local pricing and warranty instead of using currency conversion to invent a neat global ranking.
+The [X4](/articles/insta360_x4) is an older daylight value pick when discounted, but it also lacks user-replaceable underlying lenses and has weaker difficult-light evidence. Compare real local pricing and warranty rather than using currency conversion to invent a neat global ranking.
 
-Our moderate value and durability scores reflect that ownership context. Imaging, stabilization and recording perform strongly enough to recommend the original for a suitable discounted supported kit; lens repair and regional uncertainty prevent a blanket recommendation.
+Our moderate value and durability scores reflect the ownership trade-offs. Imaging, stabilization and recording support a recommendation when the kit is discounted and properly supported. Lens repair and regional uncertainty make it a conditional choice.
 
 ## Who should buy it, and who should skip it
 
-Buy the original Osmo 360 for a meaningful supported discount, especially if compatible DJI microphones and a checked editing device are already part of your kit. Its internal storage and reported 8K/30fps endurance are tangible conveniences.
+Buy the original Osmo 360 at a meaningful supported discount, especially if compatible DJI microphones and a suitable editing device are already in your kit. Internal storage and roughly 90 minutes at 8K/30fps in independent testing are tangible conveniences.
 
-Skip it if easy outer-lens replacement is essential or if the sequel costs only a little more with the same warranty and accessories. Also skip any listing that leaves activation, local service or the exact kit unclear. A low import price is not automatically a low-risk purchase.
+Skip it if easy outer-lens replacement is essential, or if the sequel costs only a little more with the same warranty and accessories. Skip any listing that leaves activation, local service or exact kit contents unclear, too — a low import price isn't automatically a low-risk purchase.
 
 ## Verdict
 
-DJI's first 360 camera has a defensible identity: strong spherical capture, useful internal memory and practical audio connections. The sequel exposes the older model's most consequential weakness, which is what happens when its glass is damaged.
+DJI's first 360 camera has a clear identity: strong spherical capture, useful internal memory and practical audio connections. The sequel exposes its most consequential weakness, which is what happens when the glass gets damaged.
 
-Choose it on total value and support, not on the highest headline alone. Its best current buyer is someone who can use the ecosystem benefits and obtain a real discount without trading away service clarity.
+Buy it on total value and support, not on the headline spec. Its ideal owner can use the ecosystem benefits and land a real discount without giving up service clarity.
 
 ## FAQ
 
 ### Does Osmo 360 have physical 1-inch sensors?
 
-The official sensors are dual 1/1.1-inch square CMOS, described in 1-inch-equivalent panoramic terms. That differs from a physical 1-inch sensor designation.
+No. It uses dual 1/1.1-inch square CMOS sensors, described in 1-inch-equivalent panoramic terms — not a physical 1-inch sensor designation.
 
 ### Is its faster spherical mode 5K/60fps?
 
-The official mode is 6K/60fps. Single-lens 5K/60fps is separate. We use the official specification rather than an inconsistent third-party shorthand.
+No, it's 6K/60fps. The 5K/60fps mode is single-lens capture, which is separate.
 
 ### Can its lenses be replaced like Osmo 360 II's?
 
-Not through the sequel's user-replaceable outer-lens system. Check service options for underlying damage and protect the glass during storage and use.
+No, it lacks the sequel's user-replaceable outer-lens system. Check service options for damage and keep the glass protected in storage and use.
 
 ### Can I activate it without a smartphone?
 
-DJI's FAQ requires Mimo on a compatible smartphone for initial activation. Verify current device requirements before purchasing or traveling with an unactivated camera.
+No. Initial activation requires Mimo on a compatible smartphone, so verify current device requirements before buying or traveling with an unactivated camera.
 
 ### Does internal storage eliminate cards?
 
-It provides 105GB usable and can save a forgotten-card session. Whether that is enough depends on your footage volume and modes. Expansion and offloads remain useful.
+Not entirely. The 105GB usable can rescue a forgotten-card session, but whether it's enough depends on your modes and footage volume. Expansion and offloads remain useful.
 
-### Which DJI microphones are verified here?
+### Which DJI microphones are confirmed to work?
 
-Mic 2 and Mic Mini direct support is confirmed by the original camera's FAQ. Do not assume compatibility with every later microphone from the same brand.
+The Mic 2 and Mic Mini, both confirmed for direct support in DJI's FAQ for this camera. Don't assume every later microphone from the brand will connect the same way.
 
-### Is the 100-minute figure measured by Verdict Hound?
+### Will I really get 100 minutes of battery life?
 
-No. It is a manufacturer claim under stated laboratory conditions. TechRadar reports about 90 minutes at 8K/30fps in its own battery test.
+Probably not quite. 100 minutes is DJI's rating under stated laboratory conditions; TechRadar got about 90 minutes at 8K/30fps.
 
 ### Does 10m waterproofing mean good underwater stitching?
 
-No. DJI explicitly discourages camera-only underwater capture because refraction can create distortion and stitching problems. Read the current accessory guidance for your intended underwater setup.
+No. DJI discourages camera-only underwater capture because refraction causes distortion and stitching problems. Read the current accessory guidance for your underwater setup.

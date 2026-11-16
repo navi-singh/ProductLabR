@@ -68,23 +68,23 @@ gallery:
 
 ## Overview: why this camera exists
 
-Medium format used to mean slow, deliberate, tripod-bound work — a different pace from full frame, chosen for image quality alone. The Fujifilm GFX100 II is Fujifilm's attempt to keep that image quality while narrowing the gap in speed and usability, and it mostly succeeds. Its 102-megapixel sensor is physically larger than a full-frame chip, gathering light and rendering tonal transitions in a way full frame can't quite match, and it now sits behind faster autofocus, better burst shooting, and 8K video. At $7,499 for the body, it's aimed at photographers who need the best possible file and are willing to build a system around getting it.
+Medium format has traditionally favored deliberate, often tripod-based work, with image quality taking priority over speed. The Fujifilm GFX100 II adds faster autofocus, improved burst shooting, and 8K video while retaining its larger 102-megapixel sensor. That sensor gathers light and renders tonal transitions in a way full frame cannot quite match. At $7,499 for the body, it suits photographers who need very detailed files and are ready to build a system around them.
 
 ![Fujifilm GFX100 II](/images/posts/cameras/fujifilm_gfx100_ii/fujifilm_gfx100_ii_angle3.jpg)
 
 *昼落ち / Wikimedia Commons (CC BY 4.0)*
 
-I want to be clear up front about who that is and isn't, because this is an expensive, specific tool. If you're a commercial, fashion, landscape, or fine-art photographer who prints large or sells detail, the GFX100 II is a joy. If you're a generalist looking for one camera to do everything, the format's realities — lens speed, file size, and cost — will fight you at every turn.
+Commercial, fashion, landscape, and fine-art photographers who print large or sell detailed images are the clearest audience for the GFX100 II. Generalists may find the lens speeds, file sizes, and cost difficult to justify. This assessment draws on Fujifilm's published specifications, independent lab and field measurements, and owner reports.
 
 ## The sensor and the files
 
-The 102MP medium-format sensor is the entire reason to consider this camera. The larger sensor area means each detail is captured with more information, giving files that hold up under extreme enlargement and heavy retouching. Skin tones, subtle color gradations, and the rolloff from highlight to shadow have a quality that photographers describe as depth or dimensionality — hard to quantify, obvious in a large print. Fujifilm's color science, honed over years of film-simulation profiles, gives you pleasing output straight out of camera on top of raw files with enormous editing latitude.
+The 102MP medium-format sensor is the main reason to consider this camera. Its larger area records detailed files that hold up to enlargement and heavy retouching. Skin tones, subtle color gradations, and transitions from highlights to shadows can give large prints a sense of depth or dimensionality, as photographers often describe it. Fujifilm's years of work on film-simulation profiles provide appealing out-of-camera color, while raw files offer substantial editing latitude.
 
 ![Fujifilm GFX100 II](/images/posts/cameras/fujifilm_gfx100_ii/fujifilm_gfx100_ii_angle4.jpg)
 
 *昼落ち / Wikimedia Commons (CC BY 4.0)*
 
-Then there's the practical weight of all that data. A single 102MP raw is roughly 200MB, and a pixel-shift multi-shot composite — which combines several exposures for even higher resolution on static subjects — balloons far beyond that. This changes everything downstream: you need fast cards, capacious drives, a serious backup regime, and a computer that won't choke retouching those files. The cost of the GFX100 II doesn't end at the body; a proper storage and processing pipeline is part of the purchase.
+The files also bring a practical cost. A single 102MP raw is roughly 200MB, and a pixel-shift multi-shot composite, which combines several exposures for higher resolution on static subjects, is much larger. Plan for fast cards, ample drive space, reliable backups, and a computer that can handle retouching those files. Storage and processing are part of the system's cost.
 
 ## Design and handling a big camera
 
@@ -106,7 +106,7 @@ Judge the GFX100 II's autofocus against full-frame flagships and it will disappo
 
 ## The lens question, which is the real question
 
-Here is where prospective buyers must be honest with themselves. The Fujifilm G-mount lens lineup is good and growing, with excellent primes and zooms optimized for the huge sensor, but it is small compared with full-frame ecosystems, and — critically — most G-mount lenses are relatively slow in maximum aperture. There's no wall of fast f/1.2 primes or cheap third-party glass here. The optics that exist are superb and sharp enough to resolve 102 megapixels, which is the point, but you're choosing from a curated shelf, not a warehouse, and you'll pay premium prices for it. If your work depends on very fast apertures for extreme shallow depth of field or low light, medium format's lens realities may frustrate you.
+The G-mount lens lineup is good and growing, with primes and zooms designed for the large sensor, but it is smaller than full-frame systems. Most G-mount lenses also have relatively slow maximum apertures; there is no broad choice of fast f/1.2 primes or inexpensive third-party glass. The available optics are sharp enough to resolve 102 megapixels, but they are premium-priced. Photographers who depend on very fast apertures for shallow depth of field or low light may find the selection limiting.
 
 ## Video worth taking seriously
 
@@ -114,25 +114,25 @@ Unusually for a high-resolution medium-format body, the GFX100 II records 8K30 a
 
 ## Cards, storage, and total cost of ownership
 
-The GFX100 II uses a CFexpress Type B slot alongside an SD UHS-II slot. The Type B card is effectively required for high-bitrate video and for keeping up with sustained bursts of those enormous raws; SD alone will bottleneck the camera. Beyond cards, plan realistically for storage — with roughly 200MB files, a busy shoot fills terabytes quickly, and pixel-shift composites accelerate that further. Battery life is respectable for the class, but the sensor, EVF, and video ambitions mean you should carry spares for a full session. Treat the body price as the entry fee to a system, not the total.
+The GFX100 II uses a CFexpress Type B slot alongside an SD UHS-II slot. The Type B card is effectively required for high-bitrate video and for keeping up with sustained bursts of those enormous raws; SD alone will bottleneck the camera. Beyond cards, plan realistically for storage. With roughly 200MB files, a busy shoot fills terabytes quickly, and pixel-shift composites accelerate that further. Battery life is respectable for the class, but the sensor, EVF, and video ambitions mean you should carry spares for a full session. Treat the body price as the entry fee to a system, not the total.
 
 ## How it compares
 
-The natural rival is the **Hasselblad X2D 100C**, which uses a sensor of the same 100MP class in a smaller, more minimalist body with Hasselblad's celebrated color and a beautifully simple interface. The X2D is the more elegant object and arguably the more refined photographic experience, but the GFX100 II counters with far faster autofocus, better burst speed, 8K video, and a larger lens ecosystem — it's the more versatile working tool, while the Hasselblad is the more contemplative one.
+The natural rival is the **Hasselblad X2D 100C**, which uses a sensor of the same 100MP class in a smaller, more minimalist body with Hasselblad's celebrated color and a beautifully simple interface. The X2D is the more elegant object and arguably the more refined photographic experience, but the GFX100 II counters with far faster autofocus, better burst speed, 8K video, and a larger lens ecosystem. That makes it the more versatile working tool, while the Hasselblad is the more contemplative one.
 
 At the high end, **Phase One** systems out-resolve and out-price everything here, serving a rarefied studio and technical-camera market where budgets run into five figures for the body alone; the GFX100 II delivers a large share of that image quality for a fraction of the cost, which is exactly its market position. And from below, high-resolution full-frame bodies like the **Sony A7R V** at 61MP increasingly crowd the GFX's territory, offering much of the resolution with faster autofocus, faster lenses, deeper lens catalogs, and far lower prices. That full-frame pressure is the GFX100 II's most serious competition: you buy medium format specifically for the sensor size and rendering that full frame can't replicate, and you must value those enough to accept the tradeoffs.
 
 ## Who should buy it
 
-Buy the GFX100 II if you're a commercial, fashion, product, landscape, or fine-art photographer whose work is sold, printed large, or scrutinized at the pixel level, and who wants the tonal quality and resolution only a larger sensor delivers. It's also the right pick for the studio shooter who has been eyeing medium format but wanted autofocus and speed that don't feel like a step back a decade — this is the GFX that finally handles like a modern camera.
+Buy the GFX100 II if you're a commercial, fashion, product, landscape, or fine-art photographer whose work is sold, printed large, or scrutinized at the pixel level, and who wants the tonal quality and resolution only a larger sensor delivers. It's also the right pick for the studio shooter who has been eyeing medium format but wanted autofocus and speed that don't feel like a step back a decade. This is the GFX that finally handles like a modern camera.
 
 ## Who should skip it
 
-Skip it if you want one do-everything camera; the format's file sizes, lens speeds, and cost make it a poor generalist. Skip it if you shoot sports, wildlife, or fast action, where full-frame autofocus and fast telephotos are simply better tools. Skip it if you need fast apertures and a broad, affordable lens selection, because G-mount doesn't offer that. And skip it if you can't support 200MB files with proper storage and a capable computer — the workflow burden is real and unglamorous.
+Skip it if you want one do-everything camera; the format's file sizes, lens speeds, and cost make it a poor generalist. Skip it if you shoot sports, wildlife, or fast action, where full-frame autofocus and fast telephotos are simply better tools. Skip it if you need fast apertures and a broad, affordable lens selection, because G-mount doesn't offer that. And skip it if you can't support 200MB files with proper storage and a capable computer. The workflow burden is real and unglamorous.
 
 ## Verdict
 
-The GFX100 II is the most usable medium-format camera Fujifilm has made, pairing an extraordinary 102MP sensor with autofocus, burst speed, and video that finally feel modern. For the photographer who genuinely needs the biggest, most detailed files and the tonal rendering only a larger sensor provides, it's the best value in medium format and a pleasure to shoot. But it demands a specific commitment — to its curated, mostly slow lenses, to its heavy files, and to its $7,499 price — and it rewards only the buyer whose work justifies all three. Know exactly why you want medium format before you buy, and the GFX100 II will deliver. Buy it on aspiration alone and a high-resolution full-frame body would have made you happier for less.
+The GFX100 II is Fujifilm's most usable medium-format camera, pairing a 102MP sensor with autofocus, burst speed, and modern video features. For photographers who need highly detailed files and the tonal rendering of a larger sensor, it is the best value in medium format and a deeply rewarding tool. The system still requires a commitment to its premium, mostly slow lenses, large files, and $7,499 body price. Buyers whose work depends on those strengths can make good use of it; others may be better served by a high-resolution full-frame body.
 
 ## FAQ
 
@@ -149,10 +149,10 @@ You'll want CFexpress Type B for high-bitrate video and sustained bursts of thos
 For most people, no. Its file sizes, large slow lenses, and cost make it a specialist rather than a generalist. If you want one camera for travel, family, action, and everything else, a full-frame body is far more practical. The GFX100 II is a deliberate tool for detail-driven work.
 
 **How limited is the lens selection?**
-The G-mount lineup is high quality but relatively small, and most lenses have modest maximum apertures — there's no deep bench of fast primes or cheap third-party glass. The available optics are sharp enough for 102MP, which is the priority, but you're choosing from a curated, premium-priced shelf. Confirm the specific lenses you need exist before buying.
+The G-mount lineup is high quality but relatively small, and most lenses have modest maximum apertures. There is no deep bench of fast primes or cheap third-party glass. The available optics are sharp enough for 102MP, which is the priority, but you're choosing from a curated, premium-priced shelf. Confirm the specific lenses you need exist before buying.
 
 **Is the autofocus good enough for portraits and weddings?**
-For controlled portraits and the posed, deliberate parts of a wedding, yes — the phase-detection system with subject detection is the best any GFX has had. For fast candid action and low-light chaos, it trails full-frame cameras and the slow lenses don't help. Many wedding shooters pair it with a full-frame body for the fast-moving moments.
+For controlled portraits and the posed, deliberate parts of a wedding, yes. The phase-detection system with subject detection is the best any GFX has had. For fast candid action and low-light chaos, it trails full-frame cameras and the slow lenses don't help. Many wedding shooters pair it with a full-frame body for the fast-moving moments.
 
 **How does it compare to the Hasselblad X2D 100C?**
 Both use 100MP-class sensors and deliver superb image quality. The Hasselblad offers a smaller body, renowned color, and a simpler, more contemplative experience; the Fujifilm counters with faster autofocus, better burst speed, 8K video, and a larger lens range. Choose the X2D for the experience and rendering, the GFX100 II for versatility and value.

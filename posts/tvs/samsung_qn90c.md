@@ -90,90 +90,89 @@ gallery:
     license: "Manufacturer product image"
 ---
 
-## Introduction
+## Introduction: built for the rooms where OLED struggles
 
-Samsung's Neo QLED line has always represented the premium tier of what LCD technology can achieve. With the QN90C — the flagship consumer Neo QLED model for 2023 — Samsung delivers a television that excels in precisely the circumstances where OLED struggles: bright, sunlit rooms. At its 65-inch configuration with Quantum Matrix Technology Pro backlight control and independent testing showing peak brightness of approximately 2,000 nits, this TV wins the ambient-light game decisively.
+The QN90C, Samsung's flagship consumer Neo QLED for 2023, is built for the bright, sunlit rooms where OLED struggles. Its 65-inch model combines Quantum Matrix Technology Pro backlight control with independently measured peak brightness of about 2,000 nits, giving it a clear advantage against ambient light.
 
-Across light-controlled screening-room use and south-facing living rooms with afternoon sun exposure, the QN65QN90CAFXZA's strengths are striking — though for very different reasons.
+Our verdict draws on Samsung's published specifications for the QN65QN90CAFXZA and independent lab measurements. The TV's strengths vary by setting, from a light-controlled screening space to a south-facing living room with afternoon sun.
 
-The QN90C is Samsung's answer to the OLED question: instead of perfect blacks, offer blinding whites. Instead of one-size-fits-all contrast, offer a high-performance Mini LED backlight with 792 individual local dimming zones capable of surgical brightness control. The approach is different; in many real-world scenarios, it is equally compelling.
+The QN90C takes a different approach from OLED. It pairs a high-performance Mini LED backlight with 792 individual local dimming zones for precise brightness control, trading OLED's perfect blacks for a brighter image that can be compelling in many rooms.
 
 ---
 
-## Picture Quality
+## Picture quality: 2,000 nits that OLED can't touch
 
-The headline specification is real: reviewers have measured approximately 2,000 nits of peak HDR brightness on a 10% white window in Cinema or Dynamic mode. Across larger portions of the screen, the television can sustain around 1,400 nits before thermal management begins gently rolling back output. These are numbers that simply do not exist on OLED panels.
+The headline number holds up: measured peak HDR brightness reaches about 2,000 nits on a 10% white window in Cinema or Dynamic mode. Across larger areas of the screen, it sustains around 1,400 nits before thermal management gently rolls output back. Those numbers simply don't exist on OLED panels.
 
 ![Samsung QN90C Neo QLED](/images/posts/tvs/samsung_qn90c/samsung_qn90c_angle2.webp)
 
 *Samsung Electronics / Samsung.com (AE region) (Manufacturer product image)*
 
-What does that mean on screen? In a bright room, HDR content on the QN90C genuinely pops in a way that OLED cannot replicate. Specular highlights — sunlight glinting off water, lightning flashes, lens flares — have a physical intensity that pulls you into the content. Samsung's HDR10+ processing dynamically adjusts tone mapping per scene, and while it lacks the near-universal Dolby Vision compatibility of LG's C4, HDR10+ content (Amazon Prime Video, Samsung TV Plus) looks exceptional.
+That brightness helps HDR stand out in a bright room, where OLED cannot match its output. Specular highlights such as sunlight glinting off water, lightning flashes and lens flares retain their intensity. Samsung's HDR10+ processing adjusts tone mapping per scene. It lacks the near-universal Dolby Vision compatibility of LG's C4, but HDR10+ content on Amazon Prime Video and Samsung TV Plus looks exceptional.
 
-Quantum Matrix Technology Pro provides fine-grained backlight control through 792 local dimming zones on the 65-inch panel. By Mini LED standards, this is very good. But the physics of LCD mean that some haloing — a faint halo of light around bright objects set against dark backgrounds — remains visible in carefully chosen test content. In real viewing conditions, it is rarely distracting.
+Quantum Matrix Technology Pro drives 792 local dimming zones on the 65-inch panel, which is very good by Mini LED standards. LCD physics still leaves some haloing, a faint glow around bright objects on dark backgrounds, visible in carefully chosen test content. In real viewing, it's rarely distracting.
 
-Color performance is strong. Samsung's Quantum Dot filter covers 100% of the DCI-P3 color space and reaches approximately 87% of Rec. 2020. The Neo Quantum Processor 4K's upscaling engine brings respectable 1080p and 720p content up to near-4K quality, aided by a Neural Quantum Processor that has been trained on diverse content types.
+Color is strong. The quantum dot filter covers 100% of DCI-P3 and about 87% of Rec. 2020. The Neo Quantum Processor 4K, aided by a Neural Quantum Processor trained on diverse content types, upscales 1080p and 720p content to near-4K quality respectably.
 
-One genuine weakness: viewing angles. The QN90C uses a VA (Vertical Alignment) panel, which sacrifices off-angle performance for deeper blacks. Direct viewing is stunning, but at 30+ degrees from center the image shifts noticeably. Households where multiple viewers sit at wide angles may find an IPS or QLED IPS panel more forgiving.
+Viewing angles are a genuine weakness. The VA (Vertical Alignment) panel trades off-angle performance for deeper blacks: stunning straight on, noticeably shifted at 30+ degrees from center. If several people in your household sit at wide angles, an IPS or QLED IPS panel may be more forgiving.
 
 ---
 
-## Gaming Features
+## Gaming features: strong suite, short on HDMI 2.1 ports
 
-Samsung has built a comprehensive gaming suite into the QN90C that competes directly with LG's Game Optimizer. The Game Bar overlay — accessible with a button press during gameplay — provides a heads-up display for input lag mode, VRR status, refresh rate, and black equalizer.
+Samsung's gaming suite competes directly with LG's Game Optimizer. The Game Bar, called up with a button press mid-game, shows input lag mode, VRR status, refresh rate and black equalizer in a heads-up overlay.
 
 ![Samsung QN90C Neo QLED](/images/posts/tvs/samsung_qn90c/samsung_qn90c_angle3.webp)
 
 *Samsung Electronics / Samsung.com (AE region) (Manufacturer product image)*
 
-AMD FreeSync Premium Pro support is certified and functional, with a VRR range spanning 48 to 144Hz. At 144Hz (on the two HDMI 2.1 ports), the QN90C is one of the few TVs to support this higher ceiling for PC gamers with capable GPUs. Reviewers measure input lag at 4K/120Hz at approximately 4 milliseconds — not OLED-class, but firmly below the threshold of perceptibility for the vast majority of players.
+AMD FreeSync Premium Pro is certified and functional across a 48 to 144Hz VRR range. At 144Hz on its two HDMI 2.1 ports, the QN90C is one of the few TVs offering that higher ceiling to PC gamers with capable GPUs. Measured input lag at 4K/120Hz is about 4 milliseconds, not OLED-class but firmly below what the vast majority of players can perceive.
 
-The key caveat: only two of the four HDMI ports are full-bandwidth HDMI 2.1. The other two ports max out at HDMI 2.0 (18Gbps), which limits connected devices to 4K/60Hz. With multiple modern consoles and a gaming PC to connect, you may find yourself juggling ports. This is a meaningful shortcoming that LG has solved by providing four full HDMI 2.1 ports on the C4.
+The key caveat: only two of the four HDMI ports are full-bandwidth HDMI 2.1. The other two top out at HDMI 2.0 (18Gbps), limiting devices to 4K/60Hz. With multiple modern consoles and a gaming PC, you may end up juggling ports, a meaningful shortcoming LG solved with four full HDMI 2.1 ports on the C4.
 
-Auto Game Mode (ALLM) is supported and works reliably across PlayStation, Xbox, and PC. The Black Equalizer feature brightens dark shadow areas specifically for gaming — useful for competitive shooters where hiding in shadows is a gameplay mechanic.
+Auto Game Mode (ALLM) works reliably across PlayStation, Xbox and PC. Black Equalizer brightens dark shadow areas specifically for gaming, which helps in competitive shooters where hiding in shadows is a gameplay mechanic.
 
 ---
 
-## Smart TV
+## Smart TV: Tizen at its most polished
 
-Tizen 7.0 is arguably the most polished smart TV platform available. The home screen layout is clean and customizable, the Universal Guide aggregates content across streaming services intelligently, and performance is snappy — the Neo Quantum Processor handles UI animations without stutter. Samsung's ambient mode, which displays artwork or information on the screen when not in active use, is a genuinely useful feature that sets it apart from the competition.
+Tizen 7.0 is one of the most polished smart TV platforms available. Its home screen is customizable, the Universal Guide aggregates content across streaming services, and the Neo Quantum Processor keeps UI animations smooth. Ambient mode shows artwork or information when you're not actively watching.
 
 ![Samsung QN90C Neo QLED](/images/posts/tvs/samsung_qn90c/samsung_qn90c_angle5.webp)
 
 *Samsung Electronics / Samsung.com (AE region) (Manufacturer product image)*
 
-Voice assistant integration covers Bixby (native), Amazon Alexa, and Google Assistant. SmartThings integration allows the QN90C to serve as a hub for Samsung ecosystem devices — Galaxy phones, SmartThings sensors, compatible appliances. AirPlay 2 and Tap View for Android devices are both present.
+Voice control covers Bixby (native), Amazon Alexa and Google Assistant. SmartThings lets the QN90C act as a hub for Samsung ecosystem devices, including Galaxy phones, SmartThings sensors and compatible appliances. AirPlay 2 and Tap View for Android are both included.
 
-The app library is comprehensive: Netflix, Disney+, Apple TV+, Prime Video, HBO Max, Peacock, Hulu, YouTube are all available. Samsung's proprietary Samsung TV Plus provides free ad-supported content. The main criticism mirrors LG's: Samsung's home screen serves promotional content that some users find cluttered.
+The app library is comprehensive: Netflix, Disney+, Apple TV+, Prime Video, HBO Max, Peacock, Hulu and YouTube are all there, plus Samsung TV Plus for free ad-supported content. Our main criticism mirrors LG's: the home screen serves promotional content that some users find cluttered.
 
 ---
 
-## Audio
+## Audio: the best built-in sound at this price
 
-The QN90C's 60W, 4.2.2-channel Object Tracking Sound+ system is a genuine step above the category average. The speaker array is distributed behind the panel to physically track and localize sound to whatever is happening on screen — explosions sound like they come from where you see them, dialog tracks with moving characters. Dolby Atmos decoding is handled natively, and vertical channel simulation from the up-firing elements creates a modest but real sense of ceiling-height audio.
+The 60W, 4.2.2-channel Object Tracking Sound+ system is a genuine step above the category average. Speakers distributed behind the panel track and localize sound to the action on screen, so explosions come from where you see them and dialogue follows moving characters. Dolby Atmos is decoded natively, and the up-firing elements create a modest but real sense of ceiling-height audio.
 
 ![Samsung QN90C Neo QLED](/images/posts/tvs/samsung_qn90c/samsung_qn90c_angle4.webp)
 
 *Samsung Electronics / Samsung.com (AE region) (Manufacturer product image)*
 
-It is still not a substitute for a dedicated soundbar or surround sound system in a large room, but it is the best built-in audio arrangement on any television in this price range. The eARC-enabled port (HDMI 3) allows lossless audio passthrough to compatible soundbars and receivers.
+It still won't replace a dedicated soundbar or surround system in a large room, but we rate it the best built-in audio on any TV in this price range. The eARC port (HDMI 3) passes lossless audio to compatible soundbars and receivers.
 
 ---
 
-## Who Should Buy It?
+## Who should buy it?
 
-The Samsung QN90C is the right choice in several specific scenarios where the OLED competition falls short:
+We'd pick the QN90C in several specific scenarios where OLED falls short:
 
-- **Bright room viewers** who deal with windows, overhead lighting, or sunlight — 2,000 nits laughs at ambient light that would wash out any OLED
+- **Bright room viewers** who deal with windows, overhead lighting or sunlight. Its 2,000 nits can handle ambient light that would wash out any OLED.
 - **PC gamers with AMD graphics** who want 4K/144Hz with FreeSync Premium Pro certification and top-tier brightness
 - **Samsung ecosystem users** who benefit from SmartThings integration, Tap View, and Bixby continuity
 - **Buyers who want usable built-in audio** without committing to a soundbar purchase
 
-The QN90C is a harder sell for dedicated dark-room home theater setups, households with wide-angle seating arrangements, or gamers who want to connect three or more HDMI 2.1 devices simultaneously.
+It's a harder sell for dedicated dark-room home theaters, households with wide-angle seating, or gamers who want three or more HDMI 2.1 devices connected at once.
 
 ---
 
-## Verdict
+## Verdict: maybe not the best TV, but possibly the best for your living room
 
-The Samsung QN90C Neo QLED is not the best TV you can buy — but it may well be the best TV for your living room. Its brightness performance is class-leading, its Tizen platform is excellent, and its gaming credentials are strong. The HDMI 2.1 port limitation and lack of Dolby Vision are real compromises at this price, but the QN90C's real-world performance in challenging viewing environments is something no current OLED can match.
-
+The Samsung QN90C may be the best TV for a bright living room, even if it is not the best choice for every buyer. Its brightness is class-leading, Tizen is excellent, and its gaming credentials are strong. The HDMI 2.1 port limit and missing Dolby Vision are real compromises at this price, but no current OLED can match its performance in challenging viewing environments.

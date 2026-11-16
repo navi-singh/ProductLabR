@@ -85,9 +85,9 @@ gallery:
     license: "Manufacturer product image"
 ---
 
-## Introduction
+## Overview: real 240V backup at a portable-station price
 
-Most portable power stations that call themselves "home backup" quietly mean 120V backup:
+Most portable power stations marketed for "home backup" provide 120V backup:
 they will keep your fridge, your router and your outlets alive, but the split-phase 240V
 loads that define an actual house — a well pump, a central furnace blower, a dryer, an EV
 charger — are beyond them. Jackery's HomePower 3600 Pro Max is built specifically to cross
@@ -95,23 +95,22 @@ that line. It produces true split-phase 240V from a single chassis, carries UL 9
 certification, and asks $2,099 to do it. That combination is unusual, and it reframes what
 the unit is competing against.
 
-The pitch Jackery makes is essentially financial. Wire the 3600 Pro Max to your panel
-through a manual transfer switch, the company argues, and you get automatic-style backup of
-whole 240V circuits at a fraction of the cost of a permanently installed automatic transfer
-switch and battery. On the input side, a Time-of-Use mode is meant to charge the pack when
-electricity is cheap and discharge it when rates spike, which Jackery claims can save up to
-$4,238 a year. That saving figure is a best-case marketing number rather than a
-specification, and it should be read as one; the hardware underneath it, however, is
-genuinely capable.
+The financial case is straightforward. Wire the 3600 Pro Max to your panel through a
+manual transfer switch and you get automatic-style backup of whole 240V circuits at a
+fraction of the cost of a permanently installed automatic transfer switch and battery. On
+the input side, a Time-of-Use mode charges the pack when electricity is cheap and
+discharges it when rates spike; Jackery puts the saving at up to $4,238 a year. Read that
+as a best case, not a specification — but the hardware underneath it is genuinely capable.
 
-What makes this review harder to write than it should be is that Jackery is strangely
-reticent about some basic facts. The product page headlines a 4,000W-at-240V output while
-the store catalogue badge lists the same unit at 3,600W, and nowhere on the page could we
-find a stated weight, a set of dimensions, or a maximum solar input in watts. For a
-several-thousand-dollar home fixture, those are exactly the numbers a buyer needs, and
-their absence is a fair criticism in its own right.
+Our verdict draws on Jackery's published specifications and listings, compared with its
+closest rivals. Jackery leaves some basic facts unclear: the product page headlines a
+4,000W-at-240V output while the store catalogue badge shows the same unit at 3,600W, and
+there is no stated weight, set of dimensions, or maximum solar input in watts. For a
+several-thousand-dollar home fixture,
+those are exactly the numbers you need, and their absence is a fair criticism in its own
+right.
 
-## Design and Build
+## Design and build: certified for the wall, silent on the scale
 
 The HomePower 3600 Pro Max is built around EV-grade lithium iron phosphate cells, the same
 chemistry family used in electric vehicles, and Jackery rates the pack for 6,000 charge
@@ -142,24 +141,24 @@ alongside a NEMA 5-20R outlet, plus USB-C and USB-A ports for devices. In operat
 rates the unit at under 30dB, quiet enough to sit in a utility room or hallway closet without
 becoming a nuisance.
 
-Here the build assessment hits its wall. Jackery does not publish a weight or a set of
+Jackery does not publish a weight or a set of
 dimensions for the HomePower 3600 Pro Max on its product page, and the retail listing carries
 a placeholder weight. This is emphatically not a unit anyone should expect to carry; between
 the 3,584Wh pack, the split-phase inverter and the expansion hardware, it belongs to the
 class of heavy, fixed-location home batteries. But a buyer planning where to put it, or
-whether one person can reposition it at all, is left without the figures to decide, and we
-will not invent them.
+whether one person can reposition it at all, is left without the figures to decide — and
+we won't guess at them.
 
-## Performance and Home Integration
+## Performance and home integration: split-phase is the point
 
-The defining capability is split-phase output. Jackery says a single HomePower 3600 Pro Max
-delivers 4,000W at 240V or 2,000W at 120V, and can run 240V and 120V appliances
+The defining capability is split-phase output. Jackery rates a single HomePower 3600 Pro Max
+at 4,000W at 240V or 2,000W at 120V, and can run 240V and 120V appliances
 simultaneously. That is the feature that lets it back up a well pump or a dryer circuit
 rather than just a wall of outlets, and it is the reason the unit competes with permanently
-installed home batteries rather than with camp-and-outage portables. The one frustration is
-that Jackery's own numbers do not fully agree: the marketing headlines 4,000W while the
-catalogue badge lists the unit at 3,600W output, and there is no single clean continuous-output
-specification table to reconcile them. Buyers who need to size a specific circuit should
+installed home batteries rather than with camp-and-outage portables. Jackery's own numbers
+do not fully agree: the headline says 4,000W while the
+catalogue badge shows the unit at 3,600W output, and there is no single clean continuous-output
+specification table to reconcile them. If you need to size a specific circuit,
 confirm the exact continuous rating with Jackery before committing.
 
 ![Jackery HomePower 3600 Pro Max](/images/posts/portable-power-stations/jackery_homepower_3600_pro_max/jackery_homepower_3600_pro_max_angle5.webp)
@@ -171,10 +170,9 @@ confirm the exact continuous rating with Jackery before committing.
 *Jackery (Manufacturer product image)*
 
 Capacity scales aggressively. The 3,584Wh base can grow to 21.5kWh within a single unit
-through add-on batteries, and to 43kWh across units wired in parallel. That expansion path is
-the strategic opposite of Jackery's fixed-capacity HomePower 3000, and it is what turns the
-3600 Pro Max from a large backup box into the foundation of a home-energy system that can be
-built out over time as budget allows.
+through add-on batteries, and to 43kWh across units wired in parallel. That expansion path
+differs from Jackery's fixed-capacity HomePower 3000 and lets the 3600 Pro Max serve as the
+foundation of a home-energy system that can be built out over time as budget allows.
 
 As an uninterruptible supply the unit is specified at a sub-10ms switchover, which is fast
 enough that computers and appliances continue through a grid cut without rebooting. That is
@@ -187,11 +185,11 @@ Recharging is flexible, with Jackery citing eight methods including compatibilit
 generator — a useful "backup for your backup" during a multi-day outage when neither the grid
 nor the sun is available. Solar is one of those paths, through two DC8020 input ports, but
 here again Jackery declines to publish a maximum solar input figure in watts on the product
-page, which makes it impossible to state how quickly the pack can be refilled from panels.
-For a unit whose whole premise is riding out extended outages, that is a meaningful omission,
-and it is one buyers should press the company on.
+page, so nobody can tell you how quickly the pack refills from panels. For a unit whose
+whole premise is riding out extended outages, that is a meaningful omission, and one worth
+pressing Jackery on.
 
-## Competitive Comparison
+## How it compares: the cheapest route to certified 240V
 
 **vs. EcoFlow DELTA Pro Ultra ($4,199, 6,144Wh).** The DELTA Pro Ultra is the natural
 benchmark: it is the unit certified to both UL 1973 and UL 9540, produces 7.2kW to 21.6kW of
@@ -219,7 +217,7 @@ rated for 4,000 cycles, and switches in about 20ms. The Pro Max adds 240V, expan
 21.5kWh, a 6,000-cycle pack, ~10ms transfer and UL 9540. The gap between them is far larger
 than the $600 price difference suggests.
 
-## Who It's For
+## Who it's for: households with real 240V loads
 
 Buy the HomePower 3600 Pro Max if your backup requirement genuinely includes 240V loads and
 you want a permitted, expandable system without the four-figure premium of the biggest home
@@ -240,7 +238,7 @@ weight, dimensions and maximum solar input makes it a harder unit to plan an ins
 around than it should be. Buyers who want the fastest possible transfer should also note that
 the sub-10ms rating, while good, is not the 0ms online mode found on the Explorer 5000 Plus.
 
-## Final Verdict
+## Verdict: strong hardware, thin paperwork
 
 The HomePower 3600 Pro Max is one of the more interesting home-backup products at its price,
 because it delivers two things that are usually reserved for far more expensive systems: true
@@ -249,15 +247,15 @@ expands to 21.5kWh, a 6,000-cycle EV-grade pack rated for sixteen-plus years, a 
 transfer and under-30dB operation, and the $2,099 asking price starts to look like a genuine
 value against $4,000-plus rivals.
 
-The reservations are real, and several of them are about information Jackery simply does not
-provide. The product page does not publish the unit's weight, its dimensions, or its maximum
+Several reservations concern information Jackery does not provide. The product page does
+not publish the unit's weight, its dimensions, or its maximum
 solar input in watts, and it headlines a 4,000W-at-240V output that the store catalogue
-contradicts with a 3,600W badge. The $4,238 annual utility saving is a marketing best case,
+contradicts with a 3,600W badge. The $4,238 annual utility saving is a best case,
 and extracting the 240V value at all requires a manual transfer switch and an electrician. None
 of these undercut the underlying hardware, but together they make the unit harder to evaluate
 and to plan for than a product this capable should be.
 
-Judged on capability per dollar, the HomePower 3600 Pro Max is a strong buy for the specific
+For capability per dollar, we rate the HomePower 3600 Pro Max a strong buy for the specific
 household that needs certified, expandable 240V backup without a five-figure budget. Judged on
 transparency, Jackery leaves too many basic questions unanswered. Confirm the weight, the
 dimensions, the continuous output rating and the solar input directly with the company before
@@ -286,8 +284,8 @@ main structural advantage over Jackery's fixed-capacity HomePower 3000.
 **How much does it weigh, and how big is it?**
 Jackery does not publish a weight or set of dimensions for the HomePower 3600 Pro Max on its
 product page, and the retail listing shows a placeholder weight. It is unambiguously a heavy,
-fixed-location home unit rather than something to carry, but the exact figures are not
-available, so confirm them with Jackery before planning an install location.
+fixed-location home unit rather than something to carry; confirm the exact figures with
+Jackery before planning an install location.
 
 **How fast does it switch over during an outage?**
 Jackery rates the switchover at under 10 milliseconds, fast enough that computers and
@@ -297,12 +295,12 @@ online UPS like the one on the Explorer 5000 Plus.
 
 **How much solar can it accept?**
 Solar charging is supported through two DC8020 input ports, but Jackery does not publish a
-maximum solar input wattage on the product page. Because of that omission, it is not possible
-to state how quickly the pack can be refilled from panels alone — a figure worth requesting
-from Jackery directly given the unit's outage-focused purpose.
+maximum solar input wattage. Without it, there's no way to say how quickly the pack refills
+from panels alone — a figure worth requesting from Jackery directly given the unit's
+outage-focused purpose.
 
 **Is the $4,238 annual saving realistic?**
-Treat it as a best-case marketing figure rather than a specification. The saving comes from the
+No — treat it as a best case rather than a specification. The saving comes from the
 Time-of-Use peak-shaving mode, which charges the unit when electricity rates are low and
 discharges it when they are high. Actual savings depend entirely on your utility's rate
 structure and your usage, and will typically be well below the headline number.
@@ -316,7 +314,7 @@ not use the split-phase capability that justifies the price.
 **How does it compare to buying an automatic transfer switch system?**
 Jackery's argument is cost: pairing the 3600 Pro Max with a manual transfer switch provides
 automatic-style backup of 240V circuits for far less than a permanently installed automatic
-transfer switch and battery, which the company frames as a saving of up to $3,000. The
+transfer switch and battery, which Jackery frames as a saving of up to $3,000. The
 trade-off is that a manual transfer switch requires you to be present to operate it, whereas a
 true automatic transfer switch cuts over on its own.
 

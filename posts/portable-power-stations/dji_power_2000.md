@@ -80,32 +80,30 @@ gallery:
     license: "Manufacturer product image"
 ---
 
-## First Look
+## First Look: a drone hub first, a power station second
 
-DJI knows drones. Whether it knows power stations is the question the Power 2000
-has to answer, and the honest verdict is that it half does. This is a 2,048Wh
-lithium iron phosphate battery that behaves, in most respects, like a competent
-mid-size unit — 3,000W of AC output, a fast wall recharge, generous USB-C — but
-it carries one feature no rival can match and a couple of documentation gaps no
-serious rival would leave open.
+DJI's Power 2000 combines a 2,048Wh lithium iron phosphate battery with 3,000W of
+AC output, fast wall charging, and generous USB-C provision. Its two SDC ports
+offer a feature no rival can match for DJI drone owners, but the documentation
+leaves important questions about surge and solar capability unanswered.
 
 ![DJI Power 2000](/images/posts/portable-power-stations/dji_power_2000/dji_power_2000_angle4.jpg)
 
 *DJI (Manufacturer product image)*
 
-The feature is the pair of SDC ports on the front panel. These are DJI's
-proprietary fast-charging connectors, and they exist to pour power straight into
-DJI drone batteries far faster than an ordinary AC charger would manage. For a
-pilot heading into the field with a Mavic or an Air, the Power 2000 stops being
-a generic battery and becomes part of the drone kit. For everyone else, those
-two ports are dead weight — literally, given the unit tips the scale at 48.5
-pounds.
+The front panel's pair of SDC ports are DJI's proprietary fast-charging
+connectors. They send power directly to DJI drone batteries much faster than an
+ordinary AC charger. For a pilot taking a Mavic or an Air into the field, the
+Power 2000 becomes part of the drone kit. Other buyers carry the two ports without
+getting the same benefit, on a unit that weighs 48.5 pounds.
 
-At $1,299, the Power 2000 asks a price premium that only makes sense if the DJI
-ecosystem is why you are buying. Strip away the SDC ports and you are left with a
-capable but heavy 2kWh station competing against cheaper, lighter and
-better-documented rivals. So the whole review turns on a single question: do you
-fly DJI?
+At $1,299, the Power 2000's price is easiest to justify for buyers invested in
+the DJI ecosystem. Without the SDC ports, it is a capable but heavy 2kWh station
+competing against cheaper, lighter, and better-documented rivals. Whether you fly
+DJI is central to the decision.
+
+Our verdict draws on our analysis of DJI's published specifications and FAQ, set
+against the published specs of the rivals below.
 
 ## Design and Hardware
 
@@ -136,8 +134,8 @@ practice.
 
 The SDC ports are the headline. There are two of them, each rated for 9 to 28
 volts at up to 12 amps. DJI does not print a watt maximum for them in the spec
-table, and it does not publish per-drone charging wattages, so we will not invent
-either. What is documented is the purpose: these are DJI's fast-charge
+table, and it does not publish per-drone charging wattages either. What is clear is
+the purpose: these are DJI's fast-charge
 connectors for its own drone batteries. On the smaller DJI Power 500, the
 equivalent SDC Lite port supports fast charging for Mavic 3, Air 3 and 3S,
 Inspire 3 and Matrice 30-series batteries using separately sold accessories, which
@@ -148,20 +146,17 @@ those drones, this is the feature you are paying for.
 
 The inverter is rated at 3,000W continuous, which is enough to run the bulk of
 household appliances: a microwave, a coffee maker, a full-size refrigerator, a
-1,500W space heater. Here, though, is the first real criticism. DJI does not
-publish a surge rating. Almost every competitor states a peak figure — typically
-one and a half to two times continuous — because motor-driven appliances draw a
-brief spike far above their running wattage at start-up. DJI's silence on this
-point is a documentation failure, not a design one; the unit surely has a surge
-ceiling, but a buyer trying to confirm it can start a well pump or a power saw is
-left without the number they need. For a company this large, that omission is
-hard to excuse.
+1,500W space heater. DJI does not publish a surge rating. Almost every competitor states a peak figure,
+typically one and a half to two times continuous, because motor-driven appliances
+draw a brief spike far above their running wattage at start-up. The unit has a
+surge ceiling, but buyers cannot confirm from the specifications whether it will
+start a well pump or a power saw. That documentation gap is difficult to excuse.
 
 ![DJI Power 2000](/images/posts/portable-power-stations/dji_power_2000/dji_power_2000_angle3.jpg)
 
 *DJI (Manufacturer product image)*
 
-Charging is a bright spot. DJI specifies a 0-80% AC recharge in about 55 minutes
+Charging is a strength. DJI specifies a 0-80% AC recharge in about 55 minutes
 on US 120V power, which is a genuinely fast top-up for a 2,048Wh pack. The company
 does not publish a full 0-100% time — the last stretch of a lithium charge always
 slows — so plan around the 80% figure rather than assuming a linear extrapolation.
@@ -179,9 +174,8 @@ and the LFP chemistry supports the claim. DJI also backs the unit with a 5-year
 warranty by default, which is longer than several competitors provide without an
 upsell.
 
-Solar, like the surge figure, is undocumented. The spec table gives an SDC input
-voltage and current range but no explicit maximum solar wattage, so we will not
-state one. That is the second planning gap: a buyer who wants to build a solar
+Solar input is also undocumented. The spec table gives an SDC input
+voltage and current range but no explicit maximum solar wattage. This leaves buyers who want to build a solar
 recharge setup cannot size an array to a published ceiling, and has to work from
 the raw voltage and current limits instead. It is another sign of a spec sheet
 written by a company still adjusting to power-station buyers, who expect a clean
@@ -274,10 +268,10 @@ Jackery Explorer 2000 v2. The 55-minute 0-80% recharge, the 10ms switchover and
 the 5-year warranty are all genuinely good, but they are things competitors also
 offer.
 
-So the recommendation is conditional in a way few power stations are. If you own
-DJI drones, buy it and enjoy a feature nobody else sells. If you do not, the Power
-2000 is a capable unit asking you to pay for ports you will never plug into — and
-the field is full of cheaper, lighter answers.
+Our recommendation depends on whether you own DJI drones. For pilots, the Power
+2000 offers a charging feature no other power station provides. Without compatible
+aircraft, the price buys ports you are unlikely to use, while cheaper and lighter
+options offer comparable capacity.
 
 ## Frequently Asked Questions
 

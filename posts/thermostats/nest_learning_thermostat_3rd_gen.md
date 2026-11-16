@@ -66,33 +66,32 @@ author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."
 ---
 
-## Introduction
+## Overview: still the benchmark, now end-of-life
 
 Ten years is an unreasonable amount of time for a piece of consumer electronics to
 stay at the top of its category. The third-generation Nest Learning Thermostat
 arrived in September 2015, and it is still the product every other smart thermostat
 gets measured against — including the ones that have since overtaken it on paper.
 
-That endurance is not nostalgia. It comes down to one idea that Nest executed better
-than anyone before or since: the thermostat should build its own schedule. Auto-Schedule
+Its endurance comes down to one idea that Nest executed better than anyone before or
+since: the thermostat should build its own schedule. Auto-Schedule
 watches what you do for roughly a week, notices that you nudge the dial down at eleven
 at night and back up at six in the morning, and quietly writes that into a programme.
 Most competitors have since added scheduling assistants. Very few have made the
 programming step genuinely optional.
 
-There is now a large complication, and it deserves to sit at the top of this review
-rather than buried near the end. **Google has discontinued this model.** The product
+There is now a large complication, and you should weigh it before anything else.
+**Google has discontinued this model.** The product
 page at `store.google.com` no longer resolves to the 3rd gen; it redirects to the
 4th-generation Nest Learning Thermostat, and the original specification page redirects
 to the Google Store homepage entirely. The 3rd gen is still widely stocked by
-third-party retailers at around $239, but you are buying end-of-life hardware, and the
-figures below are drawn from Nest's original technical documentation and from
-independent outlets rather than from a live manufacturer spec sheet.
+third-party retailers at around $239, but you are buying end-of-life hardware. Our
+verdict draws on our analysis of Nest's original technical documentation and
+independent reviews, since no live manufacturer spec sheet remains.
 
-Whether that matters depends entirely on what you want from a thermostat, and this
-review is largely an argument about that question.
+How much that matters depends on what you want from a thermostat.
 
-## Design and Build
+## Design and build: the ring nobody has bettered
 
 The 3rd gen is a 3.3-inch disc that stands 1.2 inches off the wall, and virtually all
 of its visual identity comes from the fact that the entire outer body rotates. You turn
@@ -109,9 +108,9 @@ newer.
 Behind the Gorilla Glass sits a circular colour LCD measuring 2.08 inches and running
 at 480 by 480 pixels. That is a modest panel by 2026 standards, but circular displays on the wall are
 read at three metres, not thirty centimetres, and the pixel density is comfortably
-sufficient for a two-digit temperature and a status ring. PCMag, which reviewed both
-this model and its successor, describes the 3rd gen display as 2.1 inches at 480 by 480
-and notes the 4th gen went larger and thinner rather than sharper.
+sufficient for a two-digit temperature and a status ring. PCMag rounds the 3rd gen
+display to 2.1 inches at 480 by 480, and its successor went larger and thinner rather
+than sharper.
 
 The stainless ring is available in a genuinely wide set of finishes — Mirror Black,
 White, Polished Steel, Copper, Brass and Matte Black across the T3016–T3032 SKU range —
@@ -131,12 +130,11 @@ with.
 Installation is a roughly thirty-minute job for most people. The base includes a bubble
 level and wall anchors, and the unit walks you through wiring on-screen. Most homes
 will not need a C-wire: the thermostat charges an internal battery by drawing small
-amounts of power through the existing heating and cooling wires. Google's own guidance
-is explicit that heating-only, cooling-only, zone-controlled and some heat pump systems
-are the exceptions, and those need either a C-wire or the separately sold Nest Power
+amounts of power through the existing heating and cooling wires. The exceptions are heating-only, cooling-only, zone-controlled and some heat pump
+systems, which need either a C-wire or the separately sold Nest Power
 Connector at around $14.99.
 
-## Performance in Everyday Use
+## Performance: the thermostat you stop thinking about
 
 The measure of a learning thermostat is whether you stop thinking about it, and the
 3rd gen passes that test faster than anything else in the category. Auto-Schedule takes
@@ -156,8 +154,7 @@ where it still beats products released years later. It handles 24V systems with 
 three stages of heating and two of cooling, heat pumps including auxiliary and emergency
 heat, dual-fuel and hybrid setups, forced air and radiant delivery, and oil, gas or
 electric heat sources. Three-stage heating is the standout: the cheaper 2020 Nest
-Thermostat tops out at two stages, a limitation PCMag calls out directly in its
-coverage. If you own a multi-stage furnace, that difference alone can decide the
+Thermostat tops out at two stages, a limitation PCMag also flags. If you own a multi-stage furnace, that difference alone can decide the
 purchase.
 
 Multi-room balancing is handled by Nest Temperature Sensors. Up to six can be paired to
@@ -174,16 +171,15 @@ Energy History gives you a rolling ten-day record in the Nest app. That ten-day 
 is genuinely short — ecobee and Honeywell both retain considerably more — and it is the
 weakest part of an otherwise strong software package.
 
-One widely repeated claim needs handling carefully. Nest marketed savings of 10–12% on
-heating and 15% on cooling, citing independent studies by Ecofys, E3 and Opinion
-Dynamics conducted for utility efficiency programmes. Those figures were published on
-Google's own product pages, but those pages are now offline, so the primary source
-cannot currently be checked. For a grounded expectation, the Department of Energy's
-ENERGY STAR programme estimates a smart thermostat saves roughly 8%, or about $50 a
-year, as cited by Tom's Guide. Treat that as the floor and the Nest figures as an
+Be careful with the savings numbers. Nest marketed savings of 10–12% on heating and
+15% on cooling, citing independent studies by Ecofys, E3 and Opinion Dynamics
+conducted for utility efficiency programmes. Google's pages carrying those figures are
+now offline, so they can no longer be checked at source. For a grounded expectation,
+the Department of Energy's ENERGY STAR programme estimates a smart thermostat saves
+roughly 8%, or about $50 a year (a figure Tom's Guide also uses). Treat that as the floor and the Nest figures as an
 unverifiable ceiling.
 
-## Competitive Comparison
+## Competitive comparison: best automation, weakest future
 
 The most awkward comparison is with Google's own catalogue. The **Google Nest
 Thermostat** (2020) costs about $129.99 and undercuts the Learning model by a hundred
@@ -219,7 +215,7 @@ dominates in five years. Google Assistant, Alexa and IFTTT all work today. That 
 real trade: the best automation in the category, locked to an ecosystem that Google has
 now moved on from.
 
-## Who Should Buy It
+## Who should buy it: set-and-forget owners and multi-stage furnaces
 
 Buy the 3rd gen if you want a thermostat you set up once and stop touching, and if you
 value that above platform longevity. If nobody in the house wants to write a heating
@@ -245,7 +241,7 @@ absence of Matter means this device cannot follow the industry forward. Buying i
 2026 is buying a decade-old design at close to its original price because the software
 behaviour is still best in class.
 
-## Final Verdict
+## Verdict: a great thermostat in an awkward position
 
 The third-generation Nest Learning Thermostat is a genuinely great product in an
 awkward position. The hardware is beautifully resolved — the rotating ring, the
@@ -261,7 +257,7 @@ starting to be a nuisance. Its energy history window is ten days when rivals off
 months, and Google no longer publishes a current weight or warranty figure for it,
 which is its own kind of answer about the product's status.
 
-The recommendation is narrow but sincere. If Auto-Schedule and three-stage heat are the
+Our recommendation is narrow but sincere. If Auto-Schedule and three-stage heat are the
 things you are buying, nothing else does both, and this remains an excellent thermostat
 that will serve for years. If you are buying a smart thermostat in general, the ecobee
 Smart Thermostat Enhanced is the better purchase in 2026, and the 4th-generation Nest is
@@ -277,9 +273,8 @@ Google directly.
 
 **Do I need a C-wire to install it?**
 Usually not. The thermostat charges an internal battery by drawing small amounts of
-power through your existing heating and cooling wires. Google's guidance names
-heating-only, cooling-only, zone-controlled and some heat pump systems as the
-exceptions, and those need either a C-wire or the separately sold Nest Power Connector,
+power through your existing heating and cooling wires. Heating-only, cooling-only,
+zone-controlled and some heat pump systems are the exceptions, and those need either a C-wire or the separately sold Nest Power Connector,
 priced around $14.99.
 
 **Does it work with Apple HomeKit?**
@@ -317,8 +312,8 @@ ENERGY STAR programme estimates roughly 8%, or about $50 a year, for smart therm
 generally — a more conservative number to plan against.
 
 **Which app does it use, the Nest app or Google Home?**
-The Nest app. The 4th-generation model moved to the Google Home app, and CNET's review
-of that transition notes the older Nest app was the simpler of the two. For the 3rd
+The Nest app. The 4th-generation model moved to the Google Home app, and the older
+Nest app is the simpler of the two, as CNET points out. For the 3rd
 gen, the Nest app is where scheduling, energy history and sensor priority live.
 
 **What is the difference between this and the cheaper Google Nest Thermostat?**

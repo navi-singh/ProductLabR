@@ -88,65 +88,65 @@ gallery:
     license: "Manufacturer product image"
 ---
 
-## Introduction
+## Introduction: the benchmark, meaningfully improved
 
-Year after year, LG's C-series OLED resets the benchmark for what a mainstream premium television can be. The 2024 LG C4 OLED continues that tradition — but this is no incremental refresh. The jump from the Gen6 to the new Alpha9 AI Processor Gen7 is tangible, the gaming credentials have become essentially untouchable, and Dolby Vision IQ has matured into one of the most reliable HDR processing systems on the market.
+LG's C-series OLED has long set the benchmark for mainstream premium TVs. The 2024 C4 builds on that position with a tangible jump from Gen6 to the Alpha9 AI Processor Gen7, strong gaming credentials and a mature Dolby Vision IQ implementation.
 
-Across the dedicated-theater and bright-living-room use cases the 55-inch OLED55C4PUA is built to cover, the conclusion is straightforward: the C4 is still the television most people with $1,200–$1,400 to spend should buy. Here is a full breakdown of why.
+Our verdict draws on LG's published specifications for the 55-inch OLED55C4PUA and independent lab measurements. For buyers with $1,200 to $1,400 to spend, the C4 remains our pick for a dedicated theater or a bright living room.
 
-The C4 slots into LG's 2024 lineup between the entry-level B4 and the flagship G4 Gallery Series. At $1,299 for 55 inches, it occupies the sweet spot of aspirational but not absurd. It ships with the Magic Remote, a slim cable management design, and LG's QuadStand for tabletop placement.
+The C4 sits in LG's 2024 lineup between the entry-level B4 and the flagship G4 Gallery Series. At $1,299 for 55 inches, it hits the sweet spot of aspirational but not absurd. It ships with the Magic Remote, slim cable management and LG's QuadStand for tabletop placement.
 
 ---
 
-## Picture Quality & HDR
+## Picture quality & HDR: infinite contrast, finite brightness
 
-The WOLED evo panel is the heart of this television. Unlike traditional LCD/LED displays that rely on a backlight shining through liquid crystals, every pixel in the C4 generates its own light — and more importantly, can switch off completely. The result is a contrast ratio that is, for practical purposes, infinite. Blacks in dark scenes are not dark gray; they are black. Shadow detail in films like *Blade Runner 2049* or *Dune* is preserved with a precision no LED backlight can match.
+The WOLED evo panel is the heart of this TV. Instead of shining a backlight through liquid crystals, every pixel generates its own light and switches off completely. Contrast is effectively infinite. Blacks in dark scenes aren't dark gray; they're black. Shadow detail in films like *Blade Runner 2049* or *Dune* holds up with a precision no LED backlight can match.
 
 ![LG C4 OLED](/images/posts/tvs/lg_c4_oled/lg_c4_oled_angle2.avif)
 
 *LG Electronics / LG.com (Manufacturer product image)*
 
-HDR performance is where the C4 story gets nuanced. The peak HDR brightness sits at approximately 1,000 nits on a small 10% window — meaningfully higher than the C3's ~800 nits and sufficient to make specular highlights in Dolby Vision content genuinely pop. However, when brightness is sustained across a large portion of the screen — a bright outdoor scene, say — the panel dims to around 160 nits to manage heat. This is an inherent OLED trade-off, and in a typical darkened viewing environment it is rarely an issue. In a sunlit room, a high-end Mini-LED competitor will outshine the C4.
+HDR is where it gets nuanced. Peak brightness reaches about 1,000 nits on a small 10% window, up from the C3's ~800 nits and enough to make specular highlights in Dolby Vision content genuinely pop. Sustain brightness across much of the screen, as in a bright outdoor scene, and the panel dims to around 160 nits to manage heat. That's an inherent OLED trade-off and rarely an issue in a darkened room. In a sunlit room, a high-end Mini-LED rival will outshine the C4.
 
-Dolby Vision IQ uses the built-in ambient light sensor to dynamically adjust tone mapping curves. In practice, this means the picture looks correct whether you are watching at noon with the blinds open or at midnight in total darkness. It is one of the most useful smart HDR implementations available, and paired with the Alpha9 Gen7's upgraded AI upscaling engine, even 1080p content looks remarkably clean.
+Dolby Vision IQ uses the built-in ambient light sensor to adjust tone mapping dynamically, so the picture looks right at noon with the blinds open or at midnight in total darkness. We rate it among the most useful smart HDR implementations available, and with the Alpha9 Gen7's upgraded AI upscaling, even 1080p content looks remarkably clean.
 
-Color accuracy is class-leading. The C4 covers 99% of the DCI-P3 color space and approximately 83% of the wider Rec. 2020 gamut. Reviewers report notably tight factory calibration — Delta-E values under 2.0 in Filmmaker Mode straight out of the box.
+Color accuracy is class-leading. The C4 covers 99% of DCI-P3 and about 83% of the wider Rec. 2020 gamut, and factory calibration is notably tight in independent measurements, with Delta-E under 2.0 in Filmmaker Mode straight out of the box.
 
 ---
 
-## Gaming Performance
+## Gaming performance: as good as TV gaming gets
 
-This is where the LG C4 does not merely compete — it dominates. Reviewers have measured input lag at approximately 1.2 milliseconds at 4K/120Hz in Game Optimizer mode, a figure so low it essentially cannot be felt. For context, human reaction times are measured in hundreds of milliseconds; the C4's lag is perceptually zero.
+Gaming is one of the C4's strongest features. Input lag measures about 1.2 milliseconds at 4K/120Hz in Game Optimizer mode, so low it essentially can't be felt. Human reaction times are measured in hundreds of milliseconds, making the C4's lag imperceptible.
 
 ![LG C4 OLED](/images/posts/tvs/lg_c4_oled/lg_c4_oled_angle3.avif)
 
 *LG Electronics / LG.com (Manufacturer product image)*
 
-All four HDMI ports are full-bandwidth 2.1, supporting 48 Gbps bandwidth. This means PS5, Xbox Series X, and a gaming PC can all be connected simultaneously at 4K/120Hz with no compromise or port-hunting. Many competing TVs — even expensive ones — restrict full HDMI 2.1 bandwidth to only two ports.
+All four HDMI ports are full-bandwidth 2.1 at 48 Gbps. A PS5, Xbox Series X and gaming PC can all stay connected at 4K/120Hz with no compromise or port-hunting, unlike many competing TVs that limit full HDMI 2.1 bandwidth to two ports.
 
-The VRR implementation is the most comprehensive available. The C4 simultaneously supports HDMI Forum VRR, NVIDIA G-Sync Compatible, and AMD FreeSync Premium. The range spans 40 to 120Hz. Whether you are on a PlayStation, a GeForce RTX card, or a Radeon GPU, adaptive sync just works. Auto Low Latency Mode (ALLM) automatically switches to Game Optimizer when a console handshake is detected — you never need to remember to enable it manually.
+VRR support covers HDMI Forum VRR, NVIDIA G-Sync Compatible and AMD FreeSync Premium across 40 to 120Hz. Adaptive sync works with PlayStation, GeForce RTX and Radeon systems. ALLM switches to Game Optimizer automatically when it detects a console handshake.
 
-For competitive gaming on PC, the C4 also supports 4K/144Hz via DisplayPort-over-HDMI on compatible graphics cards, a feature that arrived via firmware update and pushes the ceiling even higher.
+For competitive PC gaming, the C4 also supports 4K/144Hz via DisplayPort-over-HDMI on compatible graphics cards. This firmware-update addition raises the ceiling even higher.
 
 ---
 
-## Smart TV & Interface
+## Smart TV & interface: webOS grows up, ads and all
 
-webOS 24 is a significant evolution of LG's platform. The home screen has been reorganized around content cards rather than app rows, and the AI recommendation engine has grown genuinely useful — suggesting content across connected streaming services based on what you actually watch, not what LG is paid to promote. The Magic Remote remains the most intuitive TV remote on the market, combining a point-and-click cursor with voice control via both Google Assistant and Amazon Alexa.
+webOS 24 is a significant evolution. The home screen is now organized around content cards rather than app rows, and the AI recommendation engine has become genuinely useful, suggesting content across your streaming services based on what you actually watch rather than what LG is paid to promote. The Magic Remote is still the most intuitive TV remote around, pairing a point-and-click cursor with voice control through both Google Assistant and Amazon Alexa.
 
 ![LG C4 OLED](/images/posts/tvs/lg_c4_oled/lg_c4_oled_angle4.avif)
 
 *LG Electronics / LG.com (Manufacturer product image)*
 
-The ThinQ AI integration allows app pairing with your phone and basic smart home control. Screen Share via AirPlay 2 and Miracast is reliable and low-latency. The app library covers all major streaming services — Netflix, Disney+, Apple TV+, HBO Max, Paramount+, Peacock, Hulu — though a handful of niche services are still absent.
+ThinQ AI handles phone app pairing and basic smart home control. Screen Share via AirPlay 2 and Miracast is reliable and low-latency. The app library covers every major service, including Netflix, Disney+, Apple TV+, HBO Max, Paramount+, Peacock and Hulu, though a handful of niche services are still missing.
 
-One genuine concern: LG has moved toward a more ad-forward home screen in recent years, serving promotional content alongside your apps. It can be pared back in settings, but the default experience feels commercial.
+Our real concern is LG's shift toward an ad-forward home screen that serves promotions alongside your apps. You can pare it back in settings, but the default experience feels commercial.
 
 ---
 
-## Audio
+## Audio: the one weak link
 
-The C4's built-in 40W, 2.2-channel audio system is the weakest component of an otherwise excellent package. LG's AI Sound Pro processing does a creditable job of simulating spatial audio from streaming services' Dolby Atmos tracks, and dialog clarity is good. But bass extension is limited, and the system lacks the power and driver excursion to fill a large room. The WiSA-compatible speaker outputs and eARC-enabled HDMI port (port 2) make pairing with a soundbar or AV receiver clean and simple. Plan to spend another $300–$500 on audio if this is your primary TV.
+The 40W, 2.2-channel system is the weakest part of an otherwise excellent package. AI Sound Pro does a creditable job of virtualizing Dolby Atmos tracks from streaming services, and dialogue is clear. But bass extension is limited, and the speakers lack the power and driver excursion to fill a large room. WiSA-compatible speaker outputs and the eARC HDMI port (port 2) make pairing a soundbar or AV receiver clean and simple. If this is your primary TV, budget another $300 to $500 for audio.
 
 ![LG C4 OLED](/images/posts/tvs/lg_c4_oled/lg_c4_oled_angle5.avif)
 
@@ -154,19 +154,18 @@ The C4's built-in 40W, 2.2-channel audio system is the weakest component of an o
 
 ---
 
-## Who Should Buy It?
+## Who should buy it?
 
-The LG C4 OLED is the right television for the vast majority of enthusiasts who want the best image quality available without going to the extremes of the G4 Gallery or stepping into MicroLED territory. It is an excellent choice for:
+The C4 is the right TV for the vast majority of enthusiasts who want the best image quality available without jumping to the G4 Gallery or into MicroLED territory. We'd recommend it for:
 
 - **Home theater enthusiasts** who primarily watch movies in a controlled-light room and want the absolute best in contrast and color accuracy
 - **Console and PC gamers** who need the lowest input lag, 4K/120Hz, and universal VRR support across platforms
 - **Anyone upgrading from a 1080p or older 4K TV** who wants the upgrade to feel transformational
 
-It is less ideal for households where the TV lives in a very bright room with large windows — a high-brightness Mini-LED like the Samsung QN90C may prove a better fit — or for people who watch a lot of static-heavy content like cable news, where burn-in risk is real over years of use.
+We'd look elsewhere if your TV lives in a very bright room with large windows, where a high-brightness Mini-LED like the Samsung QN90C may suit you better. The same applies if you watch a lot of static-heavy content like cable news, where burn-in risk is real over years of use.
 
 ---
 
-## Verdict
+## Verdict: the 2024 TV to beat
 
-The LG C4 OLED is the 2024 benchmark against which every other television must justify itself. Its picture quality in a properly darkened room is unmatched at its price. Its gaming specifications are the most complete in the industry. webOS 24 is mature, fast, and capable. The 40W speakers and the absence of Wi-Fi 6 are legitimate criticisms, but neither undermines what is otherwise a near-perfect television purchase.
-
+The LG C4 is the 2024 benchmark other TVs have to justify themselves against. In a properly darkened room, its picture is unmatched at the price. Its gaming specifications are among the most complete in the industry, and webOS 24 is mature, fast and capable. The 40W speakers and missing Wi-Fi 6 are legitimate criticisms, but neither undermines an otherwise excellent purchase.

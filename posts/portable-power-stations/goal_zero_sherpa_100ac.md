@@ -70,15 +70,17 @@ gallery:
     license: "Manufacturer product image"
 ---
 
-## Introduction
+## Overview: a premium travel charger, not a power station
 
-The Sherpa 100AC asks $299 for 94.7 watt-hours of battery. Sit that number next to almost anything else with a lithium cell inside and the sticker gets hard to defend. What you are paying for is not capacity. It is a small, carefully built travel charger: a 2.0-pound aluminum slab with a pure sine wave AC outlet, USB-C Power Delivery, a couple of USB-A ports, and a wireless charging pad molded into the top.
+The Sherpa 100AC costs $299 for 94.7 watt-hours of capacity, a steep price beside most lithium-powered devices. The premium buys a compact travel charger: a 2.0-pound aluminum unit with a pure sine wave AC outlet, USB-C Power Delivery, USB-A ports, and a wireless charging pad on top.
 
-Call it what it is and it makes sense. Call it a "power solution" and you will be disappointed within a day. The Sherpa 100AC will not run a fridge. It will not keep the lights on during an outage. Its 100-watt inverter cannot even spin up a compressor, because the surge draw of a fridge motor is several times that ceiling. This is a charger for phones, tablets, cameras, and thin-and-light laptops — nothing with a heating element or a motor.
+The Sherpa 100AC is a travel charger, not a general-purpose power station. It cannot run a fridge or keep lights on during an outage. Its 100-watt inverter cannot start a compressor because a fridge motor's surge draw is several times that ceiling. It is suited to phones, tablets, cameras, and thin-and-light laptops, not devices with a heating element or motor.
 
-There is one genuinely useful thing the marketing around this unit tends to bury: at 94.7Wh it slips under the 100Wh limit that airlines set for lithium batteries in carry-on luggage. That single fact is the strongest reason to consider it. If you fly often and want mains-quality AC power in a departure lounge or an airplane seat, that matters. If you never fly, most of the premium here simply evaporates, and cheaper packs do the same job.
+There is one genuinely useful fact that's easy to overlook: at 94.7Wh it slips under the 100Wh limit that airlines set for lithium batteries in carry-on luggage. That single fact is the strongest reason to consider it. If you fly often and want mains-quality AC power in a departure lounge or an airplane seat, that matters. If you never fly, most of the premium here simply evaporates, and cheaper packs do the same job.
 
-## Design and Build
+Our verdict draws on Goal Zero's published specifications and the battery arithmetic below, not our own testing.
+
+## Design and build: beautifully made, not generous
 
 Goal Zero builds solid hardware, and the Sherpa 100AC is no exception. The chassis is anodized aluminum over a soft-touch base, and at 2.0 pounds it drops into a jacket pocket or the top pouch of a daypack without weighing you down. The front carries a small monochrome display that reports charge percentage and live input and output wattage — more feedback than the pile-of-cables approach most travelers default to.
 
@@ -90,9 +92,9 @@ The port layout is the entire reason to buy this thing. You get one AC outlet fe
 
 The tradeoff is density. Anker and EcoFlow have shifted to lithium iron phosphate cells and stronger inverters in packs this size, and they simply get more done per dollar. The Sherpa's older lithium-ion chemistry and 100-watt cap mean you are paying for fit, finish, and brand rather than headroom. Nothing here feels cheap; it just does not feel generous, either.
 
-## What It Actually Powers
+## Performance: what 94.7Wh actually powers
 
-Here is the honest arithmetic, because the number on the box is the whole story with a pack this small. Start with 94.7Wh. Push it through an inverter that runs at roughly 85 percent efficiency and you are left with about 80Wh at the AC outlet. That figure is the ceiling on everything below it.
+The capacity sets a firm limit on what the Sherpa can power. Its 94.7Wh battery, converted through an inverter running at roughly 85 percent efficiency, leaves about 80Wh at the AC outlet.
 
 ![Goal Zero Sherpa 100AC](/images/posts/portable-power-stations/goal_zero_sherpa_100ac/goal_zero_sherpa_100ac_angle3.webp)
 
@@ -106,9 +108,9 @@ Camera work: a mirrorless battery holds around 16Wh, so a photographer can expec
 
 What it flatly cannot do is anything with a motor or a heating element. No kettle, no hair dryer, no coffee maker, no refrigerator, no space heater. The 100-watt limit stops all of those before they start, and no setting or firmware update changes that.
 
-## Charging and Living With It
+## Charging and living with it: a bag companion that disappears
 
-The Sherpa refills from a standard wall outlet in a few hours, and it accepts solar and 12-volt car input through Goal Zero's accessories if you want to top it up off-grid. Pass-through works, so you can charge the unit and a phone at the same time from one wall socket, which is handy on a nightstand or a hotel desk. The display makes it easy to see whether your wall charger is delivering fast input or merely trickling in a few watts. From a standard wall outlet, a full refill takes a few hours; from a compatible solar panel it depends entirely on sun and panel size, so treat solar as a slow top-up rather than a primary source.
+The Sherpa refills from a standard wall outlet in a few hours. Goal Zero's accessories also support solar and 12-volt car input for off-grid charging. Pass-through lets you charge the unit and a phone at the same time from one wall socket, which can be useful on a nightstand or hotel desk. The display shows whether the wall charger is delivering fast input or only a few watts. Solar time depends on sun and panel size, so it is best treated as a slow top-up rather than a primary source.
 
 ![Goal Zero Sherpa 100AC](/images/posts/portable-power-stations/goal_zero_sherpa_100ac/goal_zero_sherpa_100ac_angle4.webp)
 
@@ -116,7 +118,7 @@ The Sherpa refills from a standard wall outlet in a few hours, and it accepts so
 
 In daily use, the appeal is that it disappears into a bag and then quietly does its job. The Qi pad is convenient for a nightly phone charge without hunting for a cable. The 2.0-pound weight is noticeable in a jacket but trivial in a backpack. This is a companion object, not a piece of gear you plan a trip around. It rides in the same bag as your laptop and does not change how you pack. Noise is a non-issue, since a 100-watt inverter runs cool enough to skip a fan under most loads. And because the whole pack weighs just 2.0 pounds, you are never deciding whether it is worth bringing.
 
-## How It Stacks Up
+## How it stacks up: losing on watt-hours, winning on flight legality
 
 At $299, the Sherpa 100AC competes with things that are either cheaper, larger, or both. EcoFlow's River 2 offers far more capacity and a much stronger inverter for roughly the same money, but it is heavier and will not clear the 100Wh airline limit. Jackery's smallest Explorer models undercut the Sherpa on price while matching or beating its capacity, again at the cost of flight legality. Anker's own USB power banks handle the phone-and-laptop job for a fraction of the price, with the obvious catch that none of them include an AC outlet.
 
@@ -124,17 +126,17 @@ At $299, the Sherpa 100AC competes with things that are either cheaper, larger, 
 
 *Goal Zero (Manufacturer product image)*
 
-That is the real competitive frame. The Sherpa is not winning on watt-hours per dollar, where it loses badly to every name above. It wins, if at all, on a narrow overlap: pure sine wave AC, wireless charging, premium build, and under-100Wh capacity in one small object. If you specifically need mains AC on a plane, the list of true rivals is short. If you don't, the Sherpa becomes one of the most expensive ways to charge a phone on the market.
+The Sherpa offers little value by watt-hours per dollar. Its appeal is the combination of pure sine wave AC, wireless charging, premium build, and under-100Wh capacity in one unit. Buyers who need mains AC on a plane have few alternatives. Those who do not can find less expensive ways to charge a phone.
 
-## Who Should Buy It — and Who Should Skip
+## Who should buy it — and who should skip
 
 Buy the Sherpa 100AC if you are a frequent flyer, a traveling photographer, or someone who lives out of a carry-on and occasionally needs a real wall outlet for a device that refuses to charge over USB. The flight-legal 94.7Wh capacity, the clean AC waveform, and the pocketable 2.0-pound weight form a coherent package for that specific person.
 
 Skip it if you want backup power for your home, if you camp with anything more demanding than phones and a laptop, or if you simply want the most charging capacity for your $299. In each of those cases a larger station or a plain USB power bank serves you far better. Anyone picturing this unit keeping a fridge cold or running gear through a blackout is shopping in the wrong aisle.
 
-## Verdict
+## Verdict: buy it for the airplane and the camera bag
 
-The Sherpa 100AC is a well-made, honestly small charger wearing a price tag that only makes sense for one kind of buyer. Its 100-watt AC outlet and pure sine wave inverter are genuinely useful for laptops and camera gear, and its sub-100Wh capacity is the rare spec that helps rather than hurts, because it keeps the pack in your carry-on. But 94.7Wh for $299 is a steep price per watt-hour, and the instant your needs grow past personal electronics, this becomes the wrong tool. Buy it for the airplane and the camera bag. Buy something larger for everything else.
+The Sherpa 100AC is a well-made charger for a narrow group of buyers. Its 100-watt AC outlet and pure sine wave inverter suit laptops and camera gear, while its sub-100Wh capacity keeps it within the usual carry-on limit. But 94.7Wh for $299 is expensive, and the unit is not suited to needs beyond personal electronics. Choose it for air travel and camera gear; buy something larger for other uses.
 
 ## Frequently Asked Questions
 

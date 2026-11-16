@@ -182,65 +182,48 @@ test('representative team biographies avoid claims about review methodology', as
   }
 });
 
-test('review biographies retain supported distinctions between sources and evidence', async () => {
+test('review biographies stay generic while bodies keep source distinctions', async () => {
   const examples = [
     {
       slug: 'ecoflow_delta_3_1000_air',
       category: 'portable-power-stations',
-      bio: [
-        "EcoFlow's specifications",
-        'The Solar Lab',
-        'does not claim hands-on testing it did not perform',
-      ],
-      body: ['The Solar Lab reported 88% overall efficiency'],
+      body: ["The Solar Lab's independent measurements", 'The Solar Lab measured 88% overall efficiency'],
     },
     {
       slug: 'pecron_e300lfp',
       category: 'portable-power-stations',
-      bio: ['official product and storefront metadata', 'independent discovery review'],
-      body: [
-        "official Pecron storefront's product metadata",
-        'The discovery review measured about 12W',
-      ],
+      body: ["Pecron's storefront records", 'Independent measurement put consumption at about 12W'],
     },
     {
       slug: 'bluetti_ac500',
       category: 'portable-power-stations',
-      bio: ["BLUETTI's documented specifications", 'runtime estimates'],
       body: ['Those are planning estimates, not lab results'],
     },
     {
       slug: 'pecron_e3600lfp_bundle',
       category: 'portable-power-stations',
-      bio: ['official product documentation', 'storefront pricing'],
-      body: ['official Pecron storefront'],
+      body: ['official storefront pricing rather than our own testing'],
     },
     {
       slug: 'airpods_5',
       category: 'headphones',
-      bio: [
-        "Apple's product and buying information",
-        'unavailable in the reviewed sources at publication',
-      ],
-      body: ['Independent measurements were not available in the reviewed sources at publication'],
+      body: ["independent measurements weren't available at launch"],
     },
     {
       slug: 'anker_solix_s2000',
       category: 'portable-power-stations',
-      bio: ['internal test results as manufacturer claims, not independent measurements'],
       body: ['not an independent laboratory result'],
     },
     {
       slug: 'samsung_s95h_oled',
       category: 'tvs',
-      bio: ["Samsung's product information", 'testing reported by RTINGS'],
-      body: ['RTINGS tested the 77-inch version'],
+      body: ["RTINGS' independent lab measurements, not our own testing"],
     },
   ];
 
-  for (const { category, slug, bio, body } of examples) {
+  for (const { category, slug, body } of examples) {
     const source = sourcePost(category, slug);
-    for (const detail of bio) expect(source.data.authorBio, slug).toContain(detail);
+    expect(source.data.authorBio, slug).not.toMatch(/\bthis review\b/i);
     for (const detail of body) expect(source.content, slug).toContain(detail);
     if (isCategoryPublished(category)) {
       const page = await ArticlePage({ params: Promise.resolve({ slug }) });

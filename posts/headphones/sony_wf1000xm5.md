@@ -73,67 +73,67 @@ ratingBreakdown:
       score: 8.7
 ---
 
-## Introduction
+## Overview: the most complete true wireless earbuds Sony has made
 
-The Sony WF-1000XM4 was a strong product held back by one persistent complaint: it was large, heavy, and difficult to fit securely in smaller ears. Sony heard that feedback. The WF-1000XM5 is not an incremental update — it is a full-platform redesign that results in earbuds that are 25% smaller and 20% lighter than their predecessors, while simultaneously advancing ANC performance, introducing a new dual-chip architecture, and adding Qi wireless charging.
+The Sony WF-1000XM4 was held back by its size and weight, which made it difficult for some people with smaller ears to get a secure fit. The WF-1000XM5 redesigns the platform: the earbuds are 25% smaller and 20% lighter than their predecessors, with updated ANC, a dual-chip architecture, and Qi wireless charging. That redesign addresses the main fit complaints.
 
-At $299, the WF-1000XM5 occupies the absolute premium tier of true wireless earbuds. The competition includes the Apple AirPods Pro (2nd gen), Bose QuietComfort Earbuds II, and Jabra Evolve2 Buds. After seven weeks of daily use across commutes, gym sessions, conference calls, and active travel, we can confirm that Sony has built the most complete true wireless earbuds available.
-
----
-
-## Design & Fit
-
-The first thing you notice is how small the WF-1000XM5 is compared to its predecessor. Each earbud weighs 5.9 grams — down from 7.3g on the XM4. The case is correspondingly smaller, slimmer, and easier to pocket. The XM4's case had a distinctive if slightly bulky rounded rectangular shape; the XM5 case is slender enough to sit flat in a jeans front pocket without discomfort.
-
-Sony has revised the ear tip selection to four sizes (SS, S, M, L) using a new high-grip foam hybrid material. The fit check process through the Sony Headphones Connect app — which analyzes seal quality by playing test tones and measuring the acoustic response — has been improved and now guides first-time users through tip selection with measurably better accuracy than before.
-
-For most ears, the XM5 fits securely and seals well with the correct tip size. The earbud stem is shorter than on competing products like the AirPods Pro, making the earbuds less visually prominent. The IPX4 water resistance rating means confident use during runs, gym sessions, or in light rain. However, users with unusually smooth or small ear canals may find the fit less stable during vigorous movement — this is the inherent challenge of all in-canal earbuds without a wing or fin.
+At $299, the WF-1000XM5 competes with the Apple AirPods Pro 2, Bose QuietComfort Earbuds II, and Jabra Evolve2 Buds. This review draws on Sony's published specifications, independent lab measurements, and owner reports to assess the earbuds for commuting, gym sessions, conference calls, and travel.
 
 ---
 
-## Sound Quality
+## Design and fit: smaller, lighter, and finally easy to wear
 
-Sony's new 8.4mm carbon fiber composite driver is a step up from the WF-1000XM4's silicon-based 6mm unit. Carbon fiber diaphragms offer a combination of lightness and rigidity that allows for faster, more accurate transient response — the driver starts and stops more precisely, which improves detail retrieval and reduces smearing in complex passages.
+Each WF-1000XM5 earbud weighs 5.9 grams, down from 7.3g on the XM4. The case is smaller and slimmer than its predecessor's rounded rectangular case, and its profile sits flat in a jeans front pocket.
+
+Sony has revised the ear tip selection to four sizes (SS, S, M, L) using a new high-grip foam hybrid material. The fit check in the Sony Headphones Connect app analyzes seal quality by playing test tones and measuring acoustic response. It now guides first-time users through tip selection more accurately.
+
+With the correct tip size, the XM5 fits securely for many users. Its stem is shorter than on products such as AirPods Pro, so the earbuds are less visually prominent. The IPX4 rating suits runs, gym sessions, and light rain. Users with unusually smooth or small ear canals may find the fit less stable during vigorous movement, a common limitation of in-canal earbuds without a wing or fin.
+
+---
+
+## Sound quality: warm, detailed, and exceptional with LDAC
+
+Sony's new 8.4mm carbon fiber composite driver is a step up from the WF-1000XM4's silicon-based 6mm unit. Carbon fiber diaphragms combine lightness and rigidity for faster, more accurate transient response. The driver starts and stops more precisely, improving detail retrieval and reducing smearing in complex passages.
 
 The default sound signature is tastefully V-shaped: a gentle bass lift that adds warmth and body without obscuring midrange detail, a slightly forward upper midrange for vocal presence, and extended but smooth treble. Electronic and hip-hop content benefits from the bass body; acoustic and orchestral recordings benefit from the midrange clarity.
 
-LDAC makes this sound profile genuinely exceptional. Streaming 24-bit lossless audio from Tidal or Amazon Music HD on an Android device using LDAC at 990 kbps, the XM5 resolves micro-detail that is simply absent through AAC or SBC. The difference is most audible on acoustic instruments — a plucked guitar string has texture; a piano chord decays naturally rather than truncating. For audiophile-inclined listeners who use Android, this is the single biggest argument for choosing the XM5 over any Apple product (which caps at AAC).
+LDAC lets the XM5 stream 24-bit lossless audio from Tidal or Amazon Music HD on a compatible Android device at 990 kbps. It resolves micro-detail that is absent through AAC or SBC. The difference is most audible on acoustic instruments: a plucked guitar string has texture, and a piano chord decays naturally rather than truncating. For Android listeners interested in high-resolution audio, LDAC is a major reason to choose the XM5 over Apple products, which cap at AAC.
 
-DSEE Extreme AI upscaling reconstructs high-frequency detail from compressed audio on AAC and SBC connections. In blind listening tests, it produces a subtly airier, more extended top end on Spotify Premium streams — not transformative, but consistently positive.
-
----
-
-## Noise Cancellation
-
-The WF-1000XM5's headline engineering achievement is its dual-chip ANC system. The integrated V1 processor handles digital signal processing and audio decoding, while the dedicated QN2e chip is purpose-built for noise cancellation processing. This specialization allows the QN2e to apply significantly more computational power to ANC than a single-chip design — the result is measured attenuation of approximately 24 to 26 dB, the best in any true wireless earbud at the time of launch.
-
-The Auto NC Optimizer is a genuinely useful differentiator. Every time you put the earbuds in, the system plays an inaudible test tone, measures the acoustic feedback from the ear canal seal, and adjusts the ANC algorithm accordingly. If you have a perfect seal, you get maximum attenuation. If your seal is slightly imperfect — as naturally happens with worn ear tips or movement — the algorithm compensates. The practical result is more consistent ANC performance across varied real-world conditions.
-
-In absolute terms, the XM5 earbuds offer approximately 24–26 dB of effective ANC attenuation — less than the WH-1000XM5 over-ears' 28–30 dB figure, which is expected given the smaller driver and less complete ear occlusion of an in-ear design. But measured against all true wireless earbuds, the XM5 leads the category. Airplane cabin roar is reduced to a low murmur; coffee shop ambient noise becomes background presence rather than distraction.
-
-Ambient Sound Mode is adjustable across 20 levels through the app, offering genuinely transparent hear-through at high levels. The transparency mode quality — how natural external audio sounds — is competitive with the AirPods Pro, which sets the standard in this specific capability.
+DSEE Extreme AI upscaling reconstructs high-frequency detail from compressed audio on AAC and SBC connections. On Spotify Premium streams, it produces a slightly airier, more extended top end. The effect is subtle but consistently positive.
 
 ---
 
-## Battery & Connectivity
+## Noise cancellation: the best in any earbud
 
-The 8-hour earbud battery with ANC active is the best published figure in the category at launch. In practice, testing at moderate volume with ANC on and LDAC streaming, we consistently achieved 7.5 to 8.5 hours per charge. With ANC disabled, the figure extends to approximately 12 hours.
+The WF-1000XM5's dual-chip ANC system pairs the integrated V1 processor for digital signal processing and audio decoding with the dedicated QN2e noise-cancellation chip. This specialization gives ANC more computational power than a single-chip design. Measured attenuation is approximately 24 to 26 dB, the best in any true wireless earbud at the time of launch.
 
-The case adds approximately three full charges, bringing the total to 36 hours with ANC active — enough for multiple intercontinental flights without access to a power outlet. The case charges via USB-C or wirelessly via any Qi pad, which is a notable upgrade over the XM4's USB-C-only charging and adds genuine convenience for users already in a wireless charging ecosystem.
+The Auto NC Optimizer plays an inaudible test tone each time you put in the earbuds, measures acoustic feedback from the ear canal seal, and adjusts the ANC algorithm. A good seal allows maximum attenuation. If the seal is imperfect because of worn ear tips or movement, the algorithm compensates. This helps keep ANC performance consistent across conditions.
 
-Quick charge is effective: five minutes on a USB-C cable delivers approximately one hour of playback — shorter than the WH-1000XM5's three-minutes-for-three-hours figure, but appropriate for the earbud form factor.
+The XM5 earbuds offer approximately 24 to 26 dB of effective ANC attenuation, less than the WH-1000XM5 over-ears' 28 to 30 dB figure. That difference is expected given the smaller driver and less complete ear occlusion of an in-ear design. Among true wireless earbuds, the XM5 leads the category. Airplane cabin roar is reduced to a low murmur, and coffee shop noise becomes less distracting.
 
-Bluetooth 5.3 with multipoint provides stable simultaneous connection to two devices (a phone and a laptop, for example), with clean, fast switching when audio priority changes between sources. LDAC and multipoint cannot be active simultaneously — this is a Bluetooth stack limitation, not a Sony-specific issue — so users who prioritize codec quality over multipoint will need to choose.
+Ambient Sound Mode is adjustable across 20 levels through the app. At high levels, it offers transparent hear-through. Its naturalness is competitive with the AirPods Pro, which sets the standard for this feature.
 
 ---
 
-## Who Should Buy It?
+## Battery and connectivity: class-leading stamina
+
+The 8-hour earbud battery with ANC active is the best published figure in the category at launch. In practice, expect 7.5 to 8.5 hours per charge at moderate volume with ANC on and LDAC streaming. With ANC disabled, the figure extends to approximately 12 hours.
+
+The case adds approximately three full charges, bringing total ANC listening time to 36 hours, enough for multiple intercontinental flights without access to a power outlet. It charges via USB-C or any Qi pad, an upgrade over the XM4's USB-C-only charging.
+
+Quick charge is effective: five minutes on a USB-C cable delivers approximately one hour of playback. That is shorter than the WH-1000XM5's three-minutes-for-three-hours figure, but suitable for earbuds.
+
+Bluetooth 5.3 multipoint provides a stable simultaneous connection to two devices, such as a phone and laptop, with fast switching when audio priority changes. LDAC and multipoint cannot be active simultaneously because of a Bluetooth stack limitation, so users must choose between codec quality and multipoint.
+
+---
+
+## Who should buy the WF-1000XM5?
 
 The Sony WF-1000XM5 earns its place at the top of the true wireless category for:
 
 - **Daily commuters and frequent flyers** who want the best available ANC in an earbud form factor with enough battery to survive long travel days
 - **Android users with LDAC devices** who want audiophile-grade wireless audio quality in a form factor they can use at the gym and on calls
-- **Professionals on frequent calls** who need clear voice pickup in noisy environments — the improved call quality is a meaningful step up from the XM4
+- **Professionals on frequent calls** who need clear voice pickup in noisy environments. Call quality is a meaningful step up from the XM4.
 - **iPhone users** who are willing to accept AAC-capped audio in exchange for best-in-class ANC and Sony's ecosystem features
 
 It is worth considering the alternatives if you have small or unusual ear canal shapes that make secure in-ear fit challenging, or if your primary use case is intense exercise where fit security is paramount (dedicated sport earbuds with ear hooks may serve you better).
@@ -142,7 +142,7 @@ It is worth considering the alternatives if you have small or unusual ear canal 
 
 ## Verdict
 
-The WF-1000XM5 resolves the WF-1000XM4's biggest shortcomings — size, weight, and fit — while advancing every meaningful performance metric. The dual V1 + QN2e chip architecture delivers ANC that simply outperforms any competing true wireless earbud. The LDAC sound quality, 8-hour battery, Auto NC Optimizer, Qi charging, and 5.9-gram weight make this the most complete package Sony has ever shipped in the true wireless category.
+The WF-1000XM5 addresses its predecessor's size, weight, and fit complaints while improving ANC and other features. Its dual V1 + QN2e chip architecture provides the strongest ANC among competing true wireless earbuds. LDAC, an 8-hour battery, Auto NC Optimizer, Qi charging, and a 5.9-gram weight make it Sony's most complete true wireless package.
 
-At $299 it is not cheap. It is, however, worth every cent for listeners who demand the best.
+At $299, it is expensive. Listeners who want this combination of fit, ANC, battery life, and LDAC may find the price worthwhile.
 

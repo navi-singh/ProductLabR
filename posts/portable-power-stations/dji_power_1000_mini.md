@@ -83,42 +83,39 @@ gallery:
     license: "Manufacturer product image"
 ---
 
-## First Look
+## First Look: a travel battery built around one port
 
-The Power 1000 Mini is the unit DJI should probably have led with. Where the Power
-2000 is a 48-pound expandable slab and the original Power 1000 leaned on quiet
-operation, the Mini is unapologetically a travel battery: 1,008 watt-hours of
-lithium iron phosphate in a box that weighs 25.4 pounds and measures 314 by 212
-by 216 millimetres. Pick it up and the pitch is obvious. This is the DJI Power you
-throw in a car, a camper or a hard case and forget about until the drone batteries
-run low.
+The Power 1000 Mini is the most travel-focused model in DJI's lineup. The Power
+2000 is a 48-pound expandable unit, and the original Power 1000 emphasizes quiet
+operation. The Mini instead puts 1,008 watt-hours of lithium iron phosphate in a
+25.4-pound box measuring 314 by 212 by 216 millimetres. It is designed to travel
+in a car, camper, or hard case alongside the drone batteries it can charge.
 
 ![DJI Power 1000 Mini](/images/posts/portable-power-stations/dji_power_1000_mini/dji_power_1000_mini_angle5.jpg)
 
 *DJI (Manufacturer product image)*
 
-And that, once again, is the whole story. The Mini keeps the one feature that makes
-a DJI power station a DJI power station — an SDC port that fast-charges the
-company's own drone batteries — and shrinks everything else around it. For a pilot
-who owns a Mavic or an Air and travels light, that single port reframes the
-purchase. For anyone else, the Mini has to compete as a plain 1kWh station, and on
-that battlefield DJI has made one decision that undercuts the rest of the design.
+The Mini keeps the SDC port that fast-charges DJI's own drone batteries and trims
+the rest of the design around portability. For a pilot with a Mavic or an Air who
+travels light, that port can justify the purchase. Other buyers have to assess it
+as a 1kWh station, where one decision limits its general-purpose appeal.
 
 That decision is the inverter. DJI rates AC output at 800 watts continuous, with a
 1,000-watt ceiling and 1,440 watts available only in bypass when the unit is
 plugged into the wall. Every mainstream 1kWh rival runs an 1,800-watt inverter or
-larger. So the Mini stores a full kilowatt-hour of energy but can only pour it out
-through a comparatively narrow spout — a mismatch that shapes who should and should
-not buy it.
+larger. The Mini therefore stores a full kilowatt-hour but cannot deliver the
+higher AC output those rivals provide, which narrows its audience.
+
+Our verdict draws on our analysis of DJI's published specifications and documentation,
+weighed against the published specs of its closest rivals.
 
 ## Design and Hardware
 
-Physically the Mini is the most likeable object DJI has made in this line. The
-proportions are close to a cube, the mass is genuinely one-hand carryable, and the
-grey-on-grey styling reads as a piece of gear rather than an appliance. At 25.4
-pounds it sits within a pound of the lightest 1kWh units on the market, and the
-compact footprint means it takes up less bench or trunk space than its capacity
-suggests.
+The Mini is the most compact-looking unit in DJI's power line. Its proportions are
+close to a cube, it can be carried in one hand, and the grey-on-grey styling looks
+like gear rather than an appliance. At 25.4 pounds it sits within a pound of the
+lightest 1kWh units on the market, and its footprint takes up little bench or trunk
+space for its capacity.
 
 ![DJI Power 1000 Mini](/images/posts/portable-power-stations/dji_power_1000_mini/dji_power_1000_mini_angle2.jpg)
 
@@ -148,11 +145,11 @@ leans on USB-A, the Mini expects you to move to its USB-C provision instead.
 
 ## The SDC Port and Drone Charging
 
-The SDC connector is the reason this product exists, and it is the reason a pilot
-would pick it over a cheaper rival. SDC is DJI's proprietary fast-charge standard,
-and on the Mini the single port is rated for 9 to 28 volts at up to 300 watts on
-output. Paired with the matching drone cable, it charges intelligent flight
-batteries far quicker than routing them through the aircraft's normal USB-C brick.
+The SDC connector is the main reason a pilot might choose the Mini over a cheaper
+rival. SDC is DJI's proprietary fast-charge standard, and the Mini's single port is
+rated for 9 to 28 volts at up to 300 watts on output. With the matching drone
+cable, it charges intelligent flight batteries faster than routing them through
+the aircraft's normal USB-C brick.
 
 DJI lists an unusually broad set of supported aircraft: the Matrice 4 Series, the
 Mavic 3 Series, the Mavic 4 Pro, the Air 3 Series, the Matrice 30 Series and the
@@ -161,56 +158,50 @@ is a wider net than the smaller Power 500 casts. Two honest caveats apply, thoug
 There is only one SDC port, so you charge one battery at a time rather than
 cycling a whole set in parallel. And the fast-charge cables are accessories sold
 separately — the Mini ships ready to charge DJI drones, but not with the lead that
-actually does it. DJI also notes that the final five percent of a drone battery is
+actually does it. One useful detail: the final five percent of a drone battery is
 delivered by slow trickle charging, so a pilot in a hurry can pull the pack at 95
 percent and lose almost no flight time.
 
-That same SDC port doubles as the Mini's charging inlet, which keeps the design
-tidy. It accepts up to 400 watts of solar through DJI's MC4 cable and the built-in
+The SDC port also serves as the Mini's charging inlet. It accepts up to 400 watts
+of solar through DJI's MC4 cable and the built-in
 MPPT controller, up to 400 watts of fast car-battery charging, or 120 to 240 watts
-from a 12-volt or 24-volt vehicle outlet depending on the socket. One connector,
-many jobs.
+from a 12-volt or 24-volt vehicle outlet depending on the socket.
 
 ## Performance and Charging
 
-Start with the inverter, because it defines the ceiling on everything else. At 800
-watts continuous the Mini runs a laptop, a monitor, a camera-charging rig, a small
-fridge or a string of lights without complaint. What it will not run is the
-higher-draw kit that a 1kWh battery might tempt you toward: a 1,000-watt microwave,
-a 1,500-watt kettle or space heater, a hair dryer, most toasters. The 1,000-watt
-maximum and the 1,440-watt bypass figure soften that slightly when the unit is
-plugged in, but on battery alone this is an 800-watt device, and DJI publishes no
-separate surge number to reassure you about motor start-up spikes. For a company
-selling a full kilowatt-hour of storage, choosing such a modest inverter is a real
-limitation, not a rounding error.
+At 800 watts continuous, the Mini runs a laptop, a monitor, a camera-charging rig, a
+small fridge, or a string of lights. It cannot run the higher-draw equipment a
+1kWh battery might tempt you to use, such as a
+1,000-watt microwave, a 1,500-watt kettle or space heater, a hair dryer, or most
+toasters. The 1,000-watt maximum and the 1,440-watt bypass figure provide more
+capacity when the unit is plugged in, but on battery alone it remains an 800-watt
+device. DJI publishes no separate surge number for motor start-up spikes. That is a
+significant limit for a company selling a full kilowatt-hour of storage.
 
 ![DJI Power 1000 Mini](/images/posts/portable-power-stations/dji_power_1000_mini/dji_power_1000_mini_angle3.jpg)
 
 *DJI (Manufacturer product image)*
 
-Where the Mini is genuinely strong is uninterruptible power. DJI's documentation
+The Mini is also well suited to uninterruptible power. DJI's documentation
 puts the UPS switchover at 0.01 seconds — 10 milliseconds — which is quick enough
-that a desktop, a home router, a NAS or a CPAP machine rides straight through a grid
-cut without rebooting. For a work-from-home desk or a medical device on the
-nightstand, that 10-millisecond figure is worth more than a couple of hundred extra
-watt-hours would be, and it matches the switchover DJI quotes on the much pricier
-Power 2000.
+that a desktop, a home router, a NAS, or a CPAP machine rides through a grid cut
+without rebooting. For a work-from-home desk or a medical device on the nightstand,
+the 10-millisecond figure may matter more than a couple of hundred extra watt-hours.
+It matches the switchover DJI quotes on the much pricier Power 2000.
 
 Charging inputs are flexible. The AC inlet mirrors the output, drawing up to 1,000
 watts from the wall, and both the AC and SDC car-charging rates can be throttled in
 the DJI Home app if you would rather trade speed for a gentler charge. DJI does not
-print a headline 0-to-100 percent recharge time in its spec table, so rather than
-invent one, note the arithmetic: a roughly 1,008Wh pack fed at close to 1,000 watts
+print a headline 0-to-100 percent recharge time in its spec table, but the arithmetic
+is simple: a roughly 1,008Wh pack fed at close to 1,000 watts
 implies something near an hour of wall charging, before the usual slow-down over the
 final stretch of a lithium charge. Treat that as a ceiling, not a promise.
 
-Solar is a quiet win, and a pointed contrast with DJI's own larger unit. The Mini
-publishes a clear 400-watt maximum solar input through its SDC inlet, so you can
-size a panel array against a real number. The Power 2000, oddly, never states a
-solar ceiling at all — so on this one metric the cheaper Mini is the
-better-documented product. Four hundred watts is not fast for a kilowatt-hour pack,
-implying most of a good day to refill from empty, but it is honest and it is
-buildable.
+The Mini's solar specification is clearer than that of DJI's larger unit. It
+publishes a 400-watt maximum input through its SDC inlet, which gives buyers a
+number for sizing a panel array. The Power 2000 does not state a solar ceiling.
+Four hundred watts is modest for a kilowatt-hour pack and implies most of a good
+day to refill from empty, but the stated limit can guide system planning.
 
 Longevity is reassuring. DJI rates the LFP pack to keep more than 80 percent of its
 capacity after 4,000 charge cycles under its stated 25°C, 400-watt test conditions,
@@ -221,13 +212,11 @@ guarantee.
 
 ## Expandability and Software
 
-Here the Mini draws a hard line. It cannot take an expansion battery — DJI states
-plainly that it does not work with the Power Expansion Battery 2000 — and it is not
-compatible with DJI's 1kW super-fast car charger or the 1.8kW solar-and-car
-super-fast charger either. What you buy is the entire system. That is a coherent
-choice for a travel unit, but it means the Mini can never grow into a larger backup,
-and buyers who suspect their needs will expand should look at a modular platform
-instead.
+The Mini cannot take an expansion battery and does not work with the Power
+Expansion Battery 2000. It is also incompatible with DJI's 1kW super-fast car
+charger and the 1.8kW solar-and-car super-fast charger. Its capacity is fixed, which
+suits a travel unit but rules out growing it into a larger backup. Buyers who
+expect their needs to expand should consider a modular platform.
 
 ![DJI Power 1000 Mini](/images/posts/portable-power-stations/dji_power_1000_mini/dji_power_1000_mini_angle4.jpg)
 
@@ -268,44 +257,40 @@ on drone charging, and loses on inverter muscle.
 
 ## Who Should Buy It
 
-Buy the Power 1000 Mini if you fly DJI drones and value a small kit. The SDC port
-turns it into a portable field charger for your Mavic, Air, Inspire or Matrice
-batteries, and at 25.4 pounds with a retractable cable and a built-in light, it is
-the DJI Power unit most at home in a car boot or a camera case. For that buyer the
-modest inverter barely matters, because the loads are laptops, monitors and
-batteries, not kettles.
+The Power 1000 Mini suits DJI drone owners who want a small kit. Its SDC port
+charges Mavic, Air, Inspire, or Matrice batteries in the field. At 25.4 pounds,
+with a retractable cable and built-in light, it fits naturally in a car boot or
+camera case. The modest inverter is less limiting when the loads are laptops,
+monitors, and batteries rather than kettles.
 
 It also suits a light-duty backup role. A 10-millisecond UPS switchover, a
 4,000-cycle pack and a five-year warranty make it a tidy sentinel for a home-office
 desk, a router cabinet or a CPAP machine, and the 400-watt solar input means you can
 keep it topped up off-grid on a sunny day.
 
-Look elsewhere if you want a 1kWh unit that behaves like one. The 800-watt
-continuous inverter cannot drive the microwaves, heaters and kettles that rivals
-handle easily, the fixed capacity rules out ever growing the system, and — outside
-the drone ecosystem — the Bluetti Elite 100 V2 and EcoFlow DELTA 3 deliver more
-power for less money. If you do not own a DJI aircraft, you are paying for a port you
-will never plug in.
+Buyers who want a 1kWh unit for general use should look elsewhere. The 800-watt
+continuous inverter cannot drive the microwaves, heaters, and kettles that rivals
+handle easily, and the fixed capacity rules out future expansion. Outside the
+drone ecosystem, the Bluetti Elite 100 V2 and EcoFlow DELTA 3 offer more power for
+less money. Without a DJI aircraft, the SDC port adds little value.
 
 ## Final Verdict
 
-The DJI Power 1000 Mini is the most charming unit in DJI's power range and, on
-paper, the most compromised. As a drone pilot's travel battery it is close to ideal:
-light, tidily designed, with a single SDC port that fast-charges a genuinely wide
-list of DJI aircraft, a clear 400-watt solar ceiling, and a 10-millisecond UPS mode
-that the rest of the household can lean on. The retractable cable and the LED bar
-show DJI actually listening to how these units get used in the field.
+The DJI Power 1000 Mini is a compact travel battery for drone pilots. Its single
+SDC port fast-charges a broad list of DJI aircraft, the 400-watt solar ceiling is
+clearly stated, and the 10-millisecond UPS mode can support household electronics.
+The retractable cable and LED bar also address practical needs in the field.
 
-But the 800-watt continuous inverter is a self-inflicted wound. It turns a full
-kilowatt-hour of storage into a device that politely refuses most high-draw
-appliances, and there is no surge rating and no expansion path to soften the news.
-Against the Bluetti Elite 100 V2 and the EcoFlow DELTA 3 — both cheaper, both with
-more than double the continuous output — the Mini's general-purpose case is thin.
+The 800-watt continuous inverter is its main limitation. It leaves the Mini unable
+to run many high-draw appliances, and there is no surge rating or expansion path to
+offset that constraint. The Bluetti Elite 100 V2 and EcoFlow DELTA 3 both cost less
+and offer more than double the continuous output, leaving the Mini with a narrow
+general-purpose case.
 
-So the recommendation is narrow but sincere. If you fly DJI and want the smallest,
-lightest way to keep your batteries fed in the field, buy it and enjoy a feature
-nobody else sells. If you just want a 1kWh station that can run a microwave, keep
-walking — the field is full of stronger, cheaper answers.
+We recommend it to DJI pilots who want a compact way to charge their batteries in
+the field. Buyers looking for a 1kWh station that can run a microwave should choose
+a model with a stronger inverter, such as the less expensive alternatives discussed
+above.
 
 ## Frequently Asked Questions
 

@@ -51,13 +51,13 @@ ratingBreakdown:
       score: 7.2
 ---
 
-## Introduction
+## Overview: premium build meets full-power gaming
 
-Razer has spent over a decade refining a single proposition with the Blade 15: maximum gaming performance in the thinnest, most premium chassis the laws of thermodynamics allow. The 2024 Blade 15 continues that tradition with Intel's latest Core i9-14900HX processor, an NVIDIA GeForce RTX 4080 Laptop GPU at a full 150W TGP, and a jaw-dropping QHD OLED 240Hz display — all inside a 17.99mm-thin aluminum body that weighs just 4.43 lbs.
+The 2024 Razer Blade 15 combines Intel's Core i9-14900HX processor, an NVIDIA GeForce RTX 4080 Laptop GPU at a full 150W TGP, and a QHD OLED 240Hz display in a 17.99mm-thin aluminum body weighing 4.43 lbs. Razer has spent more than a decade refining its pitch: maximum gaming performance in a thin, premium chassis. The Blade 15 continues that focus.
 
-This is the laptop for users who refuse to compromise between gaming performance and build quality. Competing gaming laptops at lower price points match the specs on paper, but none of them feel like the Blade 15 in your hands. The chassis, the display, the keyboard — every physical interaction point is executed at a higher level than the rest of the market. The Blade 15 costs accordingly, at $2,499, and it earns much of that premium.
+This is the laptop for users who refuse to compromise between gaming performance and build quality. Competing gaming laptops at lower price points match the specs on paper, but none of them match the Blade 15's build and finish. The chassis, the display, the keyboard — every physical interaction point is executed at a higher level than the rest of the market. The Blade 15 costs accordingly, at $2,499, and it earns much of that premium. Our verdict draws on our analysis of Razer's published specifications, independent benchmark and thermal results, and owner reports.
 
-## Performance
+## Performance: RTX 4080 power in a thin chassis
 
 The Core i9-14900HX is Intel's flagship mobile processor — 24 cores (8 performance, 16 efficiency), a 5.8GHz boost clock, and enough single and multi-core throughput to handle any game or creative workload you throw at it. In Cinebench R23, the Blade 15's i9-14900HX scores approximately 28,000 multi-core — directly competitive with the AMD Ryzen 9 7945HX found in competing gaming laptops. Gaming-focused applications, which rely heavily on single-core performance, benefit from the i9's high boost clock and strong IPC.
 
@@ -65,7 +65,7 @@ The RTX 4080 Laptop GPU at 150W TGP is where the gaming performance story really
 
 Thermal management is where the Blade 15's thin chassis shows its constraints. Under sustained 100% CPU + GPU loads, temperatures reach 90–95°C on both chips, and Razer's vapor chamber cooling solution maintains performance without throttling — but the dual fans spin audibly to achieve this. The Blade 15 is not a quiet laptop under gaming load. In Razer Synapse, users can select from Balanced, Gaming, and Custom fan profiles; the Gaming profile maintains peak performance at the cost of fan noise comparable to other high-end gaming laptops.
 
-## Display
+## Display: the OLED panel steals the show
 
 The 15.6-inch QHD OLED display is the Blade 15's single most impressive feature. Samsung's 2560x1440 OLED panel at 240Hz combines the perfect blacks and infinite contrast ratio of OLED technology with a refresh rate high enough for competitive gaming. Response time is rated at 0.1ms — eliminating motion blur that plagues traditional IPS gaming displays. Color coverage is 100% DCI-P3 with typical Delta E averages below 1.0 out of the box.
 
@@ -73,27 +73,27 @@ For gaming, the visual impact of OLED versus IPS is significant: dark scenes in 
 
 One practical note: OLED panels can exhibit image retention (temporary) or burn-in (permanent) with static content over very long periods. Razer includes pixel refresh and screensaver features in Synapse to mitigate this. For normal gaming and productivity use, OLED burn-in is not a practical concern over typical laptop ownership periods.
 
-## Battery Life
+## Battery life: typical for a thin gaming laptop
 
 Gaming laptops are not battery life leaders, and the Blade 15 is no exception. The 80Wh battery provides approximately 3–4 hours of gaming on battery (with the dGPU active) and 6–7 hours of productivity work (web browsing, Office, video calls) with Windows battery saver and the iGPU managing display duties. These numbers are typical for a thin, high-performance gaming laptop, but fall short of competitors like the Lenovo Legion 5 Pro that manage 8+ hours in productivity use.
 
 The included 240W power adapter is large but necessary — it is the only way to run the RTX 4080 at full 150W TGP. USB-C charging is supported via Thunderbolt 4 but limited to lower wattages suitable for productivity use, not gaming.
 
-## Build Quality & Design
+## Build quality and design: MacBook-grade metal for gamers
 
-The Blade 15's chassis is machined from a single block of CNC-milled aluminum, resulting in a laptop that feels more akin to a MacBook Pro than a gaming laptop in hand. There are no flex points, no creaking panels, and no visible seams in the structural portions of the chassis. The matte black anodized finish resists fingerprints reasonably well and has a uniform, premium appearance. The Razer logo on the lid features subtle RGB lighting.
+The Blade 15's chassis is machined from a single block of CNC-milled aluminum, resulting in a laptop built more like a MacBook Pro than a gaming laptop. There are no flex points, no creaking panels, and no visible seams in the structural portions of the chassis. The matte black anodized finish resists fingerprints reasonably well and has a uniform, premium appearance. The Razer logo on the lid features subtle RGB lighting.
 
 At 17.99mm thin, the Blade 15 slides into bags designed for ultrabooks. At 4.43 lbs, it's heavier than those ultrabooks but lighter than most competing gaming laptops with equivalent specs. The combination makes it the most portable full-power gaming laptop available.
 
 Port selection is adequate: two Thunderbolt 4 / USB-C ports (40Gbps, DisplayPort 2.1), three USB-A 3.2 Gen 2 ports, HDMI 2.1, UHS-III SD card reader, and a 3.5mm combo audio jack. Notably absent is an Ethernet port — users who prefer wired gaming connections will need a USB-C adapter. A Wi-Fi 7 adapter (Intel BE200) is included for wireless connectivity.
 
-## Who Should Buy It?
+## Who should buy it: gamers who want the best-built machine
 
 The Razer Blade 15 is built for gamers and creators who want the best-looking, best-built gaming laptop regardless of price. It's particularly well-suited for users who travel with their gaming setup — the slim, lightweight chassis fits in standard bags, and the RTX 4080 handles any game at QHD without compromise. Creative professionals who also game will appreciate the OLED display's color accuracy for photo and video editing work alongside gaming.
 
 It is not the right purchase for budget-conscious buyers (the Lenovo Legion 5 Pro offers 80% of the performance at 45% of the cost), users who prioritize battery life, or anyone who runs sustained CPU-heavy workloads in hot environments where active cooling makes noise.
 
-## Verdict
+## Verdict: the 15-inch gaming laptop to beat on build and display
 
-The Razer Blade 15 (2024) is the finest gaming laptop you can buy from a build quality and display standpoint. The OLED 240Hz panel is genuinely stunning, the aluminum chassis is class-leading, and the RTX 4080 at 150W delivers the gaming performance to match the hardware investment. Battery life and price remain the two valid objections. For users who can accept those trade-offs — and have $2,499 to spend — there is no better 15-inch gaming laptop.
+In our view, the Razer Blade 15 (2024) is the finest gaming laptop you can buy for build quality and display. Its OLED 240Hz panel is striking, the aluminum chassis is class-leading, and the RTX 4080 at 150W delivers high-end gaming performance. Battery life and the $2,499 price are the main drawbacks. Buyers willing to accept them will find the best 15-inch gaming laptop for these priorities.
 

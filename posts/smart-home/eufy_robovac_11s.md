@@ -53,7 +53,7 @@ ratingBreakdown:
 
 ## Overview: the budget robot vacuum that knows its limits
 
-The Eufy RoboVac 11S is valuable because it does not pretend to be a flagship. At 149 USD, it gives you automated daily vacuuming, a 2.85 inches body that slips under furniture, 1300 Pa suction, about 100 minutes of runtime, and quiet operation around 55 dB. It does not map rooms, avoid objects with a camera, empty itself, refill anything, or mop. That honesty is the product.
+At 149 USD, the Eufy RoboVac 11S gives you automated daily vacuuming, a 2.85 inches body that slips under furniture, 1300 Pa suction, about 100 minutes of runtime, and quiet operation around 55 dB. It does not map rooms, avoid objects with a camera, empty itself, refill anything, or mop. Our verdict draws on our analysis of Eufy's published specifications, independent reviews, and owner reports.
 
 For the right home, the 11S is still one of the easiest robot vacuums to recommend. It is built for renters, apartment dwellers, first-time robot vacuum buyers, and anyone who wants floors to look better between manual cleanings without learning a complex app. It is also unusually good at reaching the dust zones people forget: under beds, under sofas, and beneath low cabinets where taller LiDAR robots cannot fit.
 
@@ -67,7 +67,7 @@ The body is deliberately uncomplicated. There is a top button, a bumper, a singl
 
 Setup is closer to a household appliance than a connected gadget. Place the charging dock against a wall, plug it in, charge the robot, and use the included IR remote to start cleaning or choose modes. That remote is one of the 11S's underrated strengths. Some buyers do not want to connect a vacuum to Wi-Fi, create an account, or troubleshoot app discovery. The Eufy can be useful without making the phone central to every decision.
 
-The EufyHome app and Wi-Fi control are a more complicated part of the story because the product line has been sold in configurations where app integration differs. The safe way to think about the 11S is this: the IR remote experience is the baseline, and app control should be verified for the exact model or bundle you are buying. If phone scheduling and remote start are essential, check the listing carefully before purchase rather than assuming every 11S package behaves the same.
+The EufyHome app and Wi-Fi control are messier because the product line has been sold in configurations where app integration differs. Our advice is simple: the IR remote experience is the baseline, and app control should be verified for the exact model or bundle you are buying. If phone scheduling and remote start are essential, check the listing carefully before purchase rather than assuming every 11S package behaves the same.
 
 The low profile has one downside. A short robot can enter tight spaces where it may also find cords, rug fringe, socks, or low furniture braces. Because there is no camera or LiDAR obstacle recognition, the owner has to prepare the floor. That is not a scandal at 149 USD, but it is a real requirement.
 
@@ -83,7 +83,7 @@ Coverage is the most important compromise. The 11S uses gyroscope-assisted rando
 
 The lack of mapping also means no room-level scheduling and no app-drawn no-go zones. You cannot tell the 11S to clean only the kitchen after breakfast or avoid the pet bowl with a virtual boundary in the app. Eufy has sold infrared boundary accessories for physical exclusion, but that is not the same as modern map editing. The old-fashioned approach is to close doors, pick up cords, and let the robot run.
 
-Battery life is a strength within those boundaries. A 100 minutes runtime gives the random navigation enough time to make a meaningful pass through a small home or apartment. Runtime alone does not make it smarter, but it gives the simple system room to succeed. A shorter-running random robot would feel more compromised; 100 minutes makes the 11S credible.
+Battery life helps within those boundaries. A 100 minutes runtime gives the random navigation enough time to make a meaningful pass through a small home or apartment. It does not make the robot smarter, but a shorter-running random robot would feel more compromised; 100 minutes gives the 11S room to succeed.
 
 ## RoboVac 11S vs Roomba, Roborock, Dreame, Shark, and Ecovacs alternatives
 
@@ -107,7 +107,7 @@ Do not buy it for a home dominated by carpet, for heavy pet hair embedded in rug
 
 The Eufy RoboVac 11S remains relevant because it solves a real problem at a low price. It is thin, quiet, easy to operate, and competent on the surfaces where budget robots make sense. The 2.85 inches height is not a gimmick; it lets the vacuum reach neglected areas that taller, smarter robots may miss. The 100 minutes runtime and 55 dB noise level make frequent use realistic.
 
-Its weaknesses are not hidden. 1300 Pa suction is limited on carpet, random navigation can miss spots, there is no mop, and the basic dock leaves dustbin emptying to you. Those limits are exactly why it costs 149 USD. For small, hard-floor homes that value low hassle over high intelligence, the 11S is still the budget robot vacuum to beat.
+The trade-offs are plain: 1300 Pa suction is limited on carpet, random navigation can miss spots, there is no mop, and the basic dock leaves dustbin emptying to you. Those limits are why it costs 149 USD. For small, hard-floor homes that value low hassle over high intelligence, we still rate the 11S as the budget robot vacuum to beat.
 
 ## FAQ
 

@@ -103,7 +103,8 @@ test('all seven reviews share an evidence-based scoring contract and substantive
     expect(post.evidenceSources?.some((source) => source.type === 'independent review')).toBe(true);
     for (const source of post.evidenceSources ?? [])
       expect(new URL(source.url).protocol).toBe('https:');
-    expect(article.content).toMatch(/Verdict Hound has not (?:tested|used|handled)/);
+    expect(article.content.match(/Our verdict draws on our analysis/g)).toHaveLength(1);
+    expect(article.content).not.toMatch(/\b(?:we tested|in our testing|hands-on)\b/i);
     expect(article.content.match(/^### .+\?/gm)).toHaveLength(8);
     const alternatives = new Set(
       [...article.content.matchAll(/\]\(\/articles\/([a-z0-9_]+)\)/g)]

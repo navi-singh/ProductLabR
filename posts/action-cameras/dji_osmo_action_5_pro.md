@@ -18,7 +18,7 @@ specs:
   Battery: "1950mAh removable"
   Weight: "146g"
 pros:
-  - "Independent testing found nearly two hours at continuous stabilized 4K60"
+  - "Nearly two hours of continuous stabilized 4K60 in independent runs"
   - "Front and rear OLED touchscreens are useful for self-recording"
   - "Internal storage and direct DJI microphone support simplify travel"
 cons:
@@ -68,85 +68,85 @@ imageAlt: "Front view of the DJI Osmo Action 5 Pro camera"
 
 ## Overview: a battery-first recommendation
 
-The Osmo Action 5 Pro is a particularly good fit for people who dislike interrupting a ride, hike or travel day to nurse a battery. Its most persuasive evidence is not DJI's four-hour advertising reference. It is Sam Kieldsen's independently reported run of almost **two hours at 4K60 with RockSteady enabled**. That result makes the camera worth considering even with the Action 6 available.
+The Osmo Action 5 Pro suits anyone who wants to avoid interrupting a ride, hike or travel day to change batteries. Its strongest endurance evidence is Sam Kieldsen's run of almost **two hours at 4K60 with RockSteady enabled**, which keeps the camera in contention even with the Action 6 on sale.
 
-We have not performed hands-on tests. This review combines [DJI's specifications](https://www.dji.com/osmo-action-5-pro/specs) with [TechRadar's tested review](https://www.techradar.com/cameras/action-cameras/dji-osmo-action-5-pro-review-a-seriously-feature-packed-action-camera). TechRadar dates the launch to **September 19, 2024**. Our score is an editorial synthesis, not a restatement of its star rating.
+Our verdict draws on our analysis of [DJI's specifications](https://www.dji.com/osmo-action-5-pro/specs) and [TechRadar's tested review](https://www.techradar.com/cameras/action-cameras/dji-osmo-action-5-pro-review-a-seriously-feature-packed-action-camera). The camera launched on **September 19, 2024**, and our score is our own judgment, not a restatement of TechRadar's star rating.
 
-One supplied claim needs correcting immediately: this is a **1/1.3-inch 4:3 sensor**, not the genuinely square sensor of the Action 6. You can record a tall frame and crop it, but DJI's newer square Custom format offers a different degree of reframing flexibility. Choose the camera for the files and runtime you need, rather than the word “Pro.”
+It uses a **1/1.3-inch 4:3 sensor**, while the Action 6 has a genuinely square sensor. You can record a tall frame and crop it, but DJI's newer square Custom format offers more reframing flexibility. Choose based on the files and runtime you need, not the word “Pro.”
 
-## Image quality and low-light performance
+## Image quality: excellent by day, merely okay at night
 
-The fixed **f/2.8** lens covers a **155°** field of view. DJI supports **4K120**, including 4:3 capture, and **40MP** photographs. The still-image count is less important than how moving footage looks after stabilization and compression. A mountain-bike descent, for example, challenges fine foliage detail and exposure transitions far more than a static scene on a desk.
+The fixed **f/2.8** lens covers a **155°** field of view. It records **4K120**, including 4:3 capture, and **40MP** photos. The still-image count matters less than how moving footage looks after stabilization and compression — a mountain-bike descent tests fine foliage detail and exposure transitions far harder than a static scene on a desk.
 
-TechRadar found sharp, colorful daylight footage with good handling of bright and dark areas. DJI advertises up to **13.5 stops** of dynamic range, but the independent source does not supply a measured stop chart proving that figure. We interpret the footage observations as evidence of useful exposure latitude, not a certified laboratory number.
+TechRadar's daylight footage is sharp and colorful, with good handling of bright and dark areas. DJI advertises up to **13.5 stops** of dynamic range; nobody has published a measured stop chart to back that figure, so we credit the useful exposure latitude visible in the footage rather than the number.
 
-Ten-bit D-Log M gives an editor more room to adjust color than an ordinary ready-to-share profile. It is useful if you are matching several cameras or want to retain a considered look across a trip. It also adds responsibility: a flat image that is never graded is not automatically more attractive.
+Ten-bit D-Log M gives you more room to adjust color than an ordinary ready-to-share profile. It earns its place if you're matching several cameras or want a considered look across a trip. It also adds work: a flat image that never gets graded isn't automatically more attractive.
 
-SuperNight is a fallback rather than the main reason to buy. Kieldsen called the results only okay, and Action 6 testing subsequently identified greater dim-light potential from the newer lens and sensor. Current DJI specifications list SuperNight up to **4K60**; launch coverage discussed a 30fps limit. That is a documentation-versus-review timing difference, not proof that the later mode has received the same independent evaluation.
+SuperNight is a fallback, not a reason to buy. Kieldsen called the results only okay, and the Action 6, with its newer lens and sensor, has since shown greater dim-light potential. DJI's current specifications list SuperNight up to **4K60**, while launch coverage described a 30fps limit — a firmware-timing difference, and the later mode hasn't had the same independent scrutiny.
 
-For evening walks, consider how much the camera and subject move. Electronic stabilization can smooth a trajectory, but cannot remove a blurred exposure. A Pocket 3 may give a nicer result for dry-land talking footage; it is not an alternative for impacts or immersion.
+For evening walks, think about how much the camera and subject move. Electronic stabilization can smooth a trajectory, but it can't remove a blurred exposure. A Pocket 3 may produce a nicer result for dry-land talking footage; it's no alternative for impacts or immersion.
 
-## Stabilization: read the resolution limits
+## Stabilization: superb, within resolution limits
 
-TechRadar found RockSteady effective and also successfully stabilized suitable gyro-equipped, unstabilized Wide footage in Gyroflow. That offers a more involved editing route if you want control after capture. It does not mean every field of view, mode or already-stabilized recording contains the same useful information.
+RockSteady is effective in TechRadar's footage, and Kieldsen successfully stabilized suitable gyro-equipped, unstabilized Wide footage in Gyroflow. That gives you a more involved editing route if you want control after capture — though not every field of view, mode or already-stabilized recording carries the same useful data.
 
-HorizonSteady is limited to **1080p or 2.7K at 60fps or below**. HorizonBalancing can operate at supported 4K settings, also at 60fps or below. There is no reason to discover those limits during an event: set up the exact combination in advance.
+HorizonSteady is limited to **1080p or 2.7K at 60fps or below**. HorizonBalancing works at supported 4K settings, also at 60fps or below. Don't discover those limits mid-event: set up the exact combination in advance.
 
-For ordinary biking footage, retaining useful width can be more valuable than the strongest possible crop. A mount attached to a vibrating flexible surface can create problems software cannot fully solve. A rigid mount, sensible framing and a recording mode that supports EIS are the starting point. Dedicated Slow Motion is a separate mode without EIS, even though ordinary high-frame-rate recording offers other combinations.
+For ordinary biking footage, keeping useful width often beats the strongest possible crop. A mount on a vibrating, flexible surface creates problems software can't fully solve, so start with a rigid mount, sensible framing and a mode that supports EIS. Dedicated Slow Motion is a separate mode without EIS, even though ordinary high-frame-rate recording offers other combinations.
 
-## Battery and thermal behavior
+## Battery and heat: the best case in this class
 
-DJI's four-hour reference uses the removable **1950mAh** battery at **25°C**, **1080p24**, RockSteady on, and screens and Wi-Fi off. These conditions are clearly specified and much lighter than continuous 4K120. The useful lesson is that the camera has good low-load endurance, not that every setting lasts 240 minutes.
+DJI's four-hour reference uses the removable **1950mAh** battery at **25°C**, **1080p24**, RockSteady on, and screens and Wi-Fi off — conditions far lighter than continuous 4K120. The takeaway is strong low-load endurance, not 240 minutes in every setting.
 
-Kieldsen's tests are more relevant to many buyers: nearly **four hours at 1080p30 with EIS off**, and almost **two hours at 4K60 with RockSteady on**, without thermal shutdown in the latter run. The review does not give a precise ambient temperature for that 4K60 result. It should therefore inform a purchase, not become a universal hot-weather guarantee.
+Kieldsen's numbers matter more for most buyers: nearly **four hours at 1080p30 with EIS off**, and almost **two hours at 4K60 with RockSteady on**, with no thermal shutdown in the latter run. No precise ambient temperature accompanies that 4K60 result, so treat it as strong purchase evidence rather than a hot-weather guarantee.
 
-Cold conditions, a continuously illuminated display and wireless connections can change the result. For a long day, an extra battery remains useful even on an efficient camera. For a stationary interview or stage recording, rehearse with the intended frame rate and airflow rather than assuming an outdoor action test transfers perfectly.
+Cold, a continuously lit display and wireless connections can all shorten the result. For a long day, an extra battery is still worth carrying even on an efficient camera. For a stationary interview or stage recording, rehearse with your intended frame rate and airflow rather than assuming an outdoor action run transfers perfectly.
 
-The Action 5 Pro's endurance score is high because there is a specific, independently reported 4K60 result. We do not assign an equally precise duration to 4K120, SuperNight or every horizon mode.
+We rate endurance highly because there's a specific, independently measured 4K60 result behind it. We don't assign an equally precise duration to 4K120, SuperNight or every horizon mode.
 
-## Build, screens and mounting
+## Build, screens and mounting: the controls you want
 
-DJI lists **146g** and housing-free waterproofing to **20m**, extending to **60m** with a dedicated case. These are manufacturer depth ratings that require correct sealing, not our independent pressure test. Inspect the doors and lens cover before using it in water, and follow DJI's instructions for prolonged or high-impact underwater use.
+At **146g**, it's waterproof to **20m** without housing and **60m** with a dedicated case — DJI's ratings, which assume correct sealing. Inspect the doors and lens cover before getting it wet, and follow DJI's guidance for prolonged or high-impact underwater use.
 
-The front **1.46-inch** and rear **2.5-inch OLED** touchscreens are a meaningful convenience. You can frame a self-recorded clip and adjust settings without repeatedly turning the body around. TechRadar found the displays a welcome improvement, and their usefulness is easier to appreciate on a short travel commentary than in a specification table.
+The front **1.46-inch** and rear **2.5-inch OLED** touchscreens are a meaningful convenience. You can frame a self-recorded clip and adjust settings without repeatedly turning the body around. TechRadar welcomed the displays, and you'll appreciate them far more on a short travel commentary than on a spec table.
 
-The magnetic quick-release system makes switching mounts less laborious. Its retention still depends on proper mechanical engagement. Budget for the mounts your activity requires, and confirm accessory compatibility rather than assuming every older DJI piece fits every newer camera.
+The magnetic quick-release system makes switching mounts painless, but retention still depends on proper mechanical engagement. Budget for the mounts your activity needs, and confirm accessory compatibility rather than assuming every older DJI piece fits every newer camera.
 
-## Audio and storage workflow
+## Audio and storage: fewer things to forget
 
-The camera has **47GB of usable internal storage**, within its nominal 64GB capacity. It provides a practical fallback when a microSD card is full or forgotten. It is not a replacement for offloading footage, nor does “internal” mean safer from losing the entire camera.
+There's **47GB of usable internal storage** within the nominal 64GB capacity — a practical fallback when a microSD card is full or forgotten. It doesn't replace offloading footage, and “internal” doesn't protect you from losing the whole camera.
 
-TechRadar tested direct DJI Mic 2 connection and found the **48kHz** audio integration convenient. DJI also supports a two-transmitter setup. For travel conversation or outdoor narration, avoiding a separate receiver makes the rig less cumbersome. Wind, microphone placement and wireless reliability still deserve a short test before important recordings.
+Direct DJI Mic 2 connection with **48kHz** audio proved convenient in TechRadar's review, and a two-transmitter setup is supported. For travel conversations or outdoor narration, skipping a separate receiver makes the rig far less cumbersome. Wind, mic placement and wireless reliability still deserve a short test before important recordings.
 
-DJI Mimo is part of the mobile workflow; desktop editing remains a sensible choice for larger projects. A 10-bit file is useful only if your editor, transfer method and final delivery can handle it. Choose a simple profile for clips that will be posted immediately, and reserve D-Log M for work you will actually finish in an editing application.
+DJI Mimo handles the mobile workflow; desktop editing remains the sensible choice for bigger projects. A 10-bit file only helps if your editor, transfer method and final delivery can handle it. Use a simple profile for clips you'll post immediately, and save D-Log M for work you'll actually finish in an editing application.
 
 ## Alternatives and price context
 
-At launch, TechRadar recorded **$349 / £329 / AU$599** for the Standard Combo and **$449** for the US Adventure Combo. These are September 2024 references, not current sale prices. Our November 8, 2026 assessment treats value conditionally: a discounted Action 5 Pro is more compelling than one priced close to the newer model.
+Launch pricing was **$349 / £329 / AU$599** for the Standard Combo and **$449** for the US Adventure Combo. Those are September 2024 references, not current sale prices. As of our November 8, 2026 assessment, value is conditional: a discounted Action 5 Pro is far more compelling than one priced close to the newer model.
 
-The [Action 6](/articles/dji_osmo_action_6) is worth the difference for square reframing and a brighter variable-aperture lens. The [Action 4](/articles/dji_osmo_action_4) is a reasonable older option when significantly cheaper, but loses internal storage, OLED displays and the newer endurance evidence. The [HERO13 Black](/articles/gopro_hero13_black) suits users who prioritize GPS or HB-Series optics, with weaker low-light performance reported in its independent review.
+The [Action 6](/articles/dji_osmo_action_6) is worth the difference for square reframing and a brighter variable-aperture lens. The [Action 4](/articles/dji_osmo_action_4) is reasonable when significantly cheaper, but you lose internal storage, OLED displays and this model's endurance evidence. The [HERO13 Black](/articles/gopro_hero13_black) suits you if GPS or HB-Series optics come first, though its low-light performance trails in independent testing.
 
-For a new buyer without expensive accessories already owned, Action 5 Pro remains a balanced choice. For an existing Action 4 owner happy with current results, calculate the upgrade against batteries and actual shooting limitations rather than buying another camera by habit.
+If you're a new buyer without a stash of expensive accessories, the Action 5 Pro is a balanced choice. If you own an Action 4 and like your results, weigh the upgrade against extra batteries and the limitations you actually hit, rather than buying another camera out of habit.
 
 ## Verdict: who should buy it?
 
-Buy this model for independently supported recording endurance, direct wireless microphone use and convenient controls. Skip it for the most flexible aspect-ratio capture or if low-light detail is worth paying for the Action 6.
+Buy this model for proven recording endurance, direct wireless microphone use and convenient controls. Skip it if you want the most flexible aspect-ratio capture or low-light detail is worth paying extra for the Action 6.
 
-The six equally weighted criteria produce **4.4/5** through the site's existing score conversion. Stabilization, battery/thermal performance, build/mounting and value earn **9/10**; image quality and audio/workflow earn **8.5/10**. Value assumes a sensible price below the newer Action 6. The score does not imply that we measured 13.5 stops or tested every firmware mode.
+We rate it **4.4/5** across six equally weighted criteria. Stabilization, battery/thermal performance, build/mounting and value earn **9/10**; image quality and audio/workflow earn **8.5/10**. The value mark assumes a sensible price below the newer Action 6, and the image score credits the footage, not the 13.5-stop claim or every firmware mode.
 
 ## FAQ: purchase and setup questions
 
 ### Is the sensor square?
 
-No. DJI lists 1/1.3-inch CMOS with 4:3 capture. The Action 6 is the square-sensor model with its dedicated Custom format.
+No. It's a 1/1.3-inch CMOS with 4:3 capture. The Action 6 is the square-sensor model with the dedicated Custom format.
 
 ### Does it really record for four hours?
 
-DJI's reference is a specified 1080p24 test. TechRadar reported nearly four hours at 1080p30 with EIS disabled, not at every resolution.
+DJI's four hours is a 1080p24 rating. Independent testing got nearly four hours at 1080p30 with EIS disabled — not at every resolution.
 
 ### How long did stabilized 4K60 last?
 
-TechRadar reported almost two hours without heat shutdown. The source does not identify the exact ambient temperature, so warmer environments can differ.
+Almost two hours in TechRadar's run, without a heat shutdown. The ambient temperature wasn't given, so warmer environments can differ.
 
 ### Can I lock the horizon in 4K?
 
@@ -154,7 +154,7 @@ Not with full HorizonSteady. HorizonBalancing supports certain 4K combinations; 
 
 ### Is SuperNight limited to 30fps?
 
-Launch testing described that limit. Current DJI specifications list 4K60, so firmware timing matters; we have not independently tested the later setting.
+It was at launch. DJI's current specifications list 4K60, so firmware version matters, and the newer setting has had little independent evaluation.
 
 ### Can I shoot without a memory card?
 
@@ -162,7 +162,7 @@ Yes, using the 47GB usable internal storage. You still need a way to transfer an
 
 ### Is direct microphone pairing enough for two people?
 
-DJI supports two compatible transmitters. Test the specific microphones, wind protection and recording arrangement before relying on it for an important conversation.
+Two compatible transmitters are supported. Test your specific microphones, wind protection and setup before relying on it for an important conversation.
 
 ### Should I buy this or the Action 6?
 

@@ -82,31 +82,32 @@ gallery:
     license: "Manufacturer product image"
 ---
 
-## Introduction
+## Introduction: the cheapest way into the DELTA 3 family
 
-EcoFlow's DELTA 3 line has quietly become one of the most confusingly subdivided
+EcoFlow's DELTA 3 line has become one of the most subdivided
 product families in portable power. There is a base DELTA 3, a DELTA 3 Plus, a
 DELTA 3 Max, a DELTA 3 Ultra and a DELTA 3 Ultra Plus, each at a different price and
 capacity. The Classic sits at the bottom of that ladder: 1,024Wh of lithium iron
 phosphate storage that EcoFlow lists at $529 and routinely discounts toward $459, and
 occasionally as low as $419 through subscriber pricing.
 
-What makes the Classic interesting is not that it is small — 1,024Wh is a common,
-sensible size for a fridge-and-devices backup unit — but that EcoFlow appears to have
+The Classic's appeal is not its size. At 1,024Wh, it is a common,
+sensible capacity for a fridge-and-devices backup unit. EcoFlow appears to have
 carved the price down without gutting the electronics. The inverter is still rated at
 1,800W continuous with a 3,600W surge, the same headline figure as the pricier base
 DELTA 3. The uninterruptible-power switchover is still specified at 10 milliseconds.
 On paper, you are paying roughly $100 to $170 less than the standard DELTA 3 for a
 unit that runs the same size loads.
 
-That framing is only useful if you understand where EcoFlow actually economised, and
-the company does not make that easy. The published specification sheet for the Classic
-is unusually terse in places, and a couple of numbers a careful buyer wants — most
-notably the battery's rated cycle life — are simply absent from the listing. This
-review works through what EcoFlow does document, flags what it does not, and puts the
-Classic against the units it will realistically be cross-shopped with.
+The savings come with omissions that EcoFlow does not make easy to assess. The Classic's
+spec sheet is unusually terse in places, and a
+couple of numbers a careful buyer wants — most notably the battery's rated cycle life —
+are simply absent from the listing.
 
-## Design and Build
+Our verdict draws on our analysis of EcoFlow's published specifications, weighed against
+the published specs of the rivals the Classic will realistically be cross-shopped with.
+
+## Design and Build: compact, LFP, thinly documented
 
 Physically, the Classic is a compact rectangular box measuring 398 x 200 x 283mm and
 weighing 12.1kg, which is a shade under 27 pounds. That is a weight a single adult can
@@ -123,16 +124,14 @@ demanding floor space of its own.
 
 *EcoFlow (Manufacturer product image)*
 
-The battery chemistry is the part EcoFlow is proudest of, and with some justification.
-The pack uses lithium iron phosphate cells that the company describes as
-automotive-grade full-tab cells inside an EV-style cell-to-chassis structure. The
-practical claims that follow from that are thermal stability, tolerance of overnight
-condensation and vibration, and a long service life — EcoFlow markets the Classic as
-delivering "10 years of reliable power." LFP is the right chemistry for a product meant
-to sit indoors and get charged and discharged repeatedly, so this is a genuine strength
-rather than marketing dressing.
+The pack uses automotive-grade, full-tab lithium iron phosphate cells inside an
+EV-style cell-to-chassis structure. The practical payoff is thermal stability, tolerance
+of overnight condensation and vibration, and a long service life — EcoFlow promises
+"10 years of reliable power." LFP is the right chemistry for a product meant to sit
+indoors and get charged and discharged repeatedly, so we count this as a genuine
+strength rather than window dressing.
 
-Here is where the documentation starts to frustrate. EcoFlow prints "10 years" but does
+EcoFlow prints "10 years" but does
 not publish a numeric cycle rating for the Classic on its own listing. The rest of the
 DELTA 3 range is rated at 4,000 cycles to 80% of original capacity, and the Classic
 uses the same cell platform, so 4,000 cycles is the reasonable expectation — but a buyer
@@ -149,9 +148,9 @@ handled over Wi-Fi and Bluetooth through EcoFlow's OASIS 3.0 app, which adds sch
 electricity-price tracking and a Storm Guard mode that tops the battery up automatically
 ahead of forecast severe weather.
 
-## Charging and Output Performance
+## Charging and Output Performance: a full-size inverter at a budget price
 
-The inverter is the Classic's strongest card. A continuous 1,800W pure sine wave output
+The inverter is the Classic's strongest feature. A continuous 1,800W pure sine wave output
 with a 3,600W surge ceiling covers essentially every ordinary household load short of an
 electric dryer or central air conditioner: a 1,500W space heater, a 1,000W microwave, a
 coffee maker or a full-size refrigerator all sit comfortably under that limit. Running
@@ -166,8 +165,7 @@ at a modest 600W, EcoFlow rates the fan noise at 30dB or below, which is genuine
 
 *EcoFlow (Manufacturer product image)*
 
-EcoFlow also markets an X-Boost figure of 2,600W, and this is worth explaining honestly
-rather than repeating as a headline. X-Boost does not conjure 800 extra watts out of an
+The 2,600W X-Boost figure needs qualification. X-Boost does not add 800 extra watts to an
 1,800W inverter. It works by lowering the output voltage so that resistive, voltage-
 tolerant appliances — kettles, heaters, hair dryers — draw less current and stay within
 the inverter's real limit. For those loads it is a legitimately useful trick. For
@@ -179,17 +177,17 @@ Charging is quick. The Classic accepts up to 1,400W from the wall, and EcoFlow c
 0-80% recharge in 45 minutes with a full charge following shortly after. That is fast
 enough to top the unit up between errands rather than needing an overnight session. It
 also supports alternator charging through EcoFlow's optional 500W and 800W chargers —
-the company cites topping up 1kWh in about 1.3 hours from a vehicle — which makes it a
+EcoFlow quotes topping up 1kWh in about 1.3 hours from a vehicle — which makes it a
 credible companion for van and vehicle use.
 
 Solar is the weaker column. The Classic accepts a maximum of 500W of PV input. Against a
 1,024Wh battery that is a roughly two-to-three-hour refill under ideal, panel-normal-to-
-sun conditions with a large enough array, but EcoFlow's own cited figure of about eight
+sun conditions with a large enough array, but EcoFlow's own figure of about eight
 hours from a single 160W panel is the more realistic scenario most buyers will actually
 hit. It is adequate for slow off-grid topping-up and inadequate as a primary recharge
 strategy for anything longer than a short outage.
 
-The 10ms uninterruptible-power switchover is the quiet feature that justifies keeping
+The 10ms uninterruptible-power switchover may justify keeping
 this unit plugged in permanently. Ten milliseconds is fast enough that a desktop
 computer, a router, a network-attached storage box or a CPAP machine will ride through a
 grid cut without rebooting. For anyone who works from home, that behaviour is arguably
@@ -260,19 +258,19 @@ solar ceiling is modest, and only one of the two USB-C ports reaches 100W. None 
 are disqualifying, but they are the reasons the Bluetti Elite 100 V2 remains the tougher
 competitor at this capacity.
 
-Judged as what it is — the cheapest honest route into the DELTA 3 platform — the Classic
-succeeds. Buy it for the inverter, the chemistry and the price, go in knowing solar is a
-secondary strength, and register it promptly to unlock the full warranty.
+The Classic succeeds as the least expensive route into the DELTA 3 platform. Buy it for
+the inverter, chemistry, and price, while treating solar as a secondary strength.
+Register it promptly to unlock the full warranty.
 
 ## Frequently Asked Questions
 
 **How much does the EcoFlow DELTA 3 Classic cost?**
 EcoFlow lists it at $529, with a grey colourway around $479 and bundle pricing that
 brings it to roughly $459, and subscriber promotions occasionally push it near $419.
-Treat somewhere between $459 and $529 as the realistic street price.
+The realistic street price is somewhere between $459 and $529.
 
 **How many cycles will the battery last?**
-EcoFlow markets the Classic as delivering "10 years of reliable power" but does not print
+EcoFlow promises "10 years of reliable power" but does not print
 a numeric cycle rating on the listing itself. The rest of the DELTA 3 range is rated at
 4,000 cycles to 80% capacity and the Classic uses the same LFP cell platform, so 4,000
 cycles is the reasonable expectation — just note EcoFlow chose not to state it for this
@@ -291,8 +289,8 @@ for motors or voltage-sensitive electronics.
 
 **How fast does it charge?**
 EcoFlow rates AC charging at up to 1,400W and claims a 0-80% recharge in 45 minutes, with
-a full charge shortly after. Solar charging is capped at 500W, which EcoFlow says takes
-about eight hours from a single 160W panel.
+a full charge shortly after. Solar charging is capped at 500W; EcoFlow quotes about eight
+hours from a single 160W panel.
 
 **Will it keep my computer or CPAP running during a power cut?**
 Yes. The Classic switches to battery in 10 milliseconds, which is fast enough that a

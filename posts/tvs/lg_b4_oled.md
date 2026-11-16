@@ -87,88 +87,87 @@ gallery:
     license: "Manufacturer product image"
 ---
 
-## Introduction
+## Introduction: the OLED most households can actually afford
 
-If the LG C4 OLED is the television most enthusiasts should buy, the LG B4 is the television most households can actually afford — and it still offers the core OLED experience that makes the technology so compelling. At $899 for 55 inches, the B4 is LG's most accessible 4K OLED, sitting below the C4 and G4 in the lineup while sharing the same webOS 24 software platform and broadly similar OLED panel technology.
+At $899 for 55 inches, the B4 is LG's most accessible 4K OLED. It sits below the C4 and G4 while sharing their webOS 24 platform and broadly similar panel technology, so buyers get the core OLED experience at a lower price.
 
-The question buyers rightfully ask is: what do you actually give up? After testing the OLED55B4PUA alongside the C4 in the same room with the same sources, the answer is nuanced. You give up measurable brightness, upscaling quality, and two HDMI 2.1 ports. You retain the perfect black levels, the sub-2ms input lag, and the complete webOS platform. For most living rooms and most use cases, what remains is more than enough.
+The main question is what you give up. Our verdict draws on LG's published specifications for the OLED55B4PUA and independent measurements comparing it with the C4. The B4 has lower brightness, weaker upscaling and two fewer HDMI 2.1 ports, while retaining perfect black levels, sub-2ms input lag and the complete webOS platform. For many living rooms and uses, that is a worthwhile trade.
 
 ---
 
-## Picture Quality & HDR
+## Picture quality & HDR: same perfect blacks, dimmer highlights
 
-The B4 uses the same fundamental WOLED panel technology as the C4 — individual organic light-emitting diodes that switch off completely to produce true pixel-level black. The contrast ratio is, for all practical purposes, infinite: a dark theater scene in *Oppenheimer* reveals shadow detail with the same precision you would see on the C4, the G4, or any OLED that LG sells.
+The B4 uses the same fundamental WOLED technology as the C4. Individual organic light-emitting diodes switch off completely for true pixel-level black. Contrast is effectively infinite: a dark theater scene in *Oppenheimer* gives up its shadow detail with the same precision as on the C4, the G4, or any OLED LG sells.
 
 ![LG B4 OLED](/images/posts/tvs/lg_b4_oled/lg_b4_oled_angle2.avif)
 
 *LG Electronics / LG.com (Manufacturer product image)*
 
-The difference becomes apparent in HDR brightness. The C4's WOLED evo panel with Micro Lens Array (MLA) technology concentrates more photons toward the viewer, achieving approximately 1,000 nits on a 10% highlight window. The B4's panel, without MLA, reaches closer to 750 nits — still a creditable HDR performance figure, but one that makes specular highlights less arresting in side-by-side viewing. The gap widens in full-screen bright content, where the B4's sustained brightness of around 130 nits falls below the C4's sustained figure.
+HDR brightness is where the gap opens. The C4's WOLED evo panel with Micro Lens Array (MLA) steers more light toward the viewer and reaches about 1,000 nits on a 10% highlight window. The B4, without MLA, lands closer to 750 nits. That's still creditable HDR, though specular highlights look less arresting side by side. The gap widens in full-screen bright content, where the B4's sustained brightness of around 130 nits falls below the C4's.
 
-In a dark room watching HDR film content — which is the optimal use case for any OLED — the gap between B4 and C4 narrows considerably. Both deliver infinite contrast and the same color gamut coverage (the B4 covers 99% of DCI-P3), and for viewers who are not A/B-comparing them simultaneously, the B4's picture quality is genuinely impressive.
+In a dark room with HDR film, the ideal setting for any OLED, that gap narrows considerably. Both deliver infinite contrast and the same color gamut coverage (99% of DCI-P3 on the B4), and unless you're A/B-comparing them at the same time, the B4's picture is genuinely impressive.
 
-The Alpha7 AI Gen7 processor — one tier below the C4's Alpha9 — handles color and contrast processing competently, but upscaling quality is measurably different with lower-resolution sources. 1080p content on the B4 looks good; on the C4, it looks exceptional. If you predominantly watch native 4K HDR content (streaming in 4K, UHD Blu-ray), the processor difference is smaller. If you watch a lot of HD broadcast or older 1080p streaming, the C4's upscaler makes a visible difference in perceived sharpness and detail.
+The Alpha7 AI Gen7 processor, one tier below the C4's Alpha9, handles color and contrast competently, but upscaling of lower-resolution sources is measurably weaker. 1080p looks good on the B4 and exceptional on the C4. If you mostly watch native 4K HDR, including 4K streaming and UHD Blu-ray, the difference shrinks. If you watch a lot of HD broadcast or older 1080p streams, the C4's upscaler delivers visibly sharper, more detailed images.
 
-Dolby Vision IQ, shared with the more expensive models, uses the built-in light sensor to continuously adjust tone mapping based on ambient room lighting. In Filmmaker Mode, factory calibration accuracy is excellent — Delta-E values under 3.0, acceptable without any additional calibration steps.
+Dolby Vision IQ carries over from the pricier models, using the built-in light sensor to adjust tone mapping continuously to your room's lighting. Filmmaker Mode is accurately calibrated from the factory, with Delta-E under 3.0, so no extra calibration is needed.
 
 ---
 
-## Gaming Performance
+## Gaming performance: elite response at a sub-$900 price
 
-The B4 is a remarkable gaming television at its price. Input lag in Game Optimizer mode has been measured at approximately 1.6ms at 4K/120Hz — higher than the C4's ~1.2ms, but still perceptually instantaneous and among the lowest figures measured on any display. For competitive gaming at any level, this is not a meaningful limitation.
+The B4 is a remarkable gaming TV for the money. Game Optimizer input lag measures around 1.6ms at 4K/120Hz, a touch above the C4's ~1.2ms but still perceptually instantaneous and among the lowest figures recorded on any display. It is not a meaningful limitation, even for competitive gaming.
 
 ![LG B4 OLED](/images/posts/tvs/lg_b4_oled/lg_b4_oled_angle3.avif)
 
 *LG Electronics / LG.com (Manufacturer product image)*
 
-The B4 supports G-Sync Compatible, FreeSync Premium, and HDMI Forum VRR across the same 40–120Hz range as the C4, meaning it handles variable refresh from PlayStation, Xbox, and PC simultaneously without configuration. ALLM is supported and works correctly. The Game Optimizer menu provides access to the same gaming settings as the C4, including Black Stabilizer for shadow detail visibility and a customizable gaming HUD overlay.
+G-Sync Compatible, FreeSync Premium and HDMI Forum VRR all work across the same 40 to 120Hz range as the C4, so PlayStation, Xbox and PC variable refresh are handled without configuration. ALLM works correctly. The Game Optimizer menu matches the C4's, including Black Stabilizer for shadow visibility and a customizable gaming HUD.
 
-The key difference from the C4 is the HDMI port configuration: the B4 provides two HDMI 2.1 (48Gbps) ports rather than four. Ports 1 and 4 are full-bandwidth 2.1; ports 2 and 3 are HDMI 2.0 (18Gbps, limited to 4K/60Hz or 1080p/120Hz). For a single-console household — a PS5 or Xbox on port 1, a streaming device or cable box on port 2 — this is a non-issue. For a multi-device gaming setup requiring simultaneous 4K/120Hz from console, PC, and a secondary device, the B4's port configuration will require a workaround.
+Ports are the real difference. The B4 has two HDMI 2.1 (48Gbps) ports instead of four: ports 1 and 4 are full-bandwidth 2.1, while ports 2 and 3 are HDMI 2.0 (18Gbps, limited to 4K/60Hz or 1080p/120Hz). With one console on port 1 and a streaming device or cable box on port 2, that's a non-issue. If you need simultaneous 4K/120Hz from a console, a PC and another device, you'll need a workaround.
 
-The 0.1ms pixel response of the self-emissive OLED panel means fast motion in games — racing games, first-person shooters, sports titles — renders with the same crisp clarity as on the C4. The B4 does not compromise on the fundamental motion quality characteristic that makes OLED displays so desirable for gaming.
+The self-emissive panel's 0.1ms pixel response keeps fast motion in racing games, shooters and sports titles as crisp as on the C4. The B4 gives up none of the motion clarity that makes OLED appealing for gaming.
 
 ---
 
-## Smart TV & Interface
+## Smart TV & interface: no software penalty for buying cheaper
 
-webOS 24 on the B4 is identical to webOS 24 on the C4 and G4. LG does not segment its software experience by price tier, which means B4 buyers get the same home screen, the same Magic Remote, the same AI content recommendations, and the same app library as owners of significantly more expensive LG televisions.
+webOS 24 on the B4 is identical to the C4 and G4. LG doesn't segment software by price tier, so you get the same home screen, Magic Remote, AI content recommendations and app library as owners of far more expensive LG TVs.
 
 ![LG B4 OLED](/images/posts/tvs/lg_b4_oled/lg_b4_oled_angle4.avif)
 
 *LG Electronics / LG.com (Manufacturer product image)*
 
-The Magic Remote, included in the box, is LG's trackpad-style pointer remote that allows users to navigate the interface by pointing at the screen. Paired with the voice control microphone, it is one of the most intuitive remotes in the industry. Google Assistant and Amazon Alexa are both available for voice commands.
+The included Magic Remote is LG's pointer-style remote: you navigate by aiming at the screen. Paired with its voice microphone, it's one of the most intuitive remotes in the industry, and both Google Assistant and Amazon Alexa are available for voice commands.
 
-App availability covers all major streaming services. Screen Share via AirPlay 2 and Miracast is supported. ThinQ integration connects the TV to LG's smart home ecosystem for control of compatible appliances. The home screen's promotional content — ads and sponsored recommendations — remains a minor irritation that can be reduced in settings.
+All the major streaming services are covered. Screen Share via AirPlay 2 and Miracast is supported, and ThinQ ties the TV into LG's smart home ecosystem for compatible appliances. Home-screen ads and sponsored recommendations remain a minor irritation you can reduce in settings.
 
 ---
 
-## Audio
+## Audio: fine for everyday, plan for a soundbar
 
-The B4's 40W, 2.2-channel audio system matches the C4's specifications and delivers similar performance: clear dialogue, competent Dolby Atmos simulation for surround content, and limited bass extension. AI Sound Pro processing adjusts equalization and virtualization based on the content type. It is adequate for everyday viewing in a typical sized room.
+The 40W, 2.2-channel system matches the C4 on paper and in performance: clear dialogue, competent Dolby Atmos virtualization for surround content, and limited bass extension. AI Sound Pro adjusts EQ and virtualization by content type. It's adequate for everyday viewing in a typical-size room.
 
 ![LG B4 OLED](/images/posts/tvs/lg_b4_oled/lg_b4_oled_angle5.avif)
 
 *LG Electronics / LG.com (Manufacturer product image)*
 
-For film enthusiasts or anyone who wants immersive audio to match the B4's excellent picture, a soundbar is the right next step. The eARC-capable HDMI port (port 2) makes integration with an external audio system clean, and Sony's Acoustic Center Sync equivalent on LG — LG WOWCAST for compatible soundbars — allows wireless integration of a compatible LG soundbar without an HDMI cable.
+If you want immersive audio to match the B4's excellent picture, a soundbar is the right next step. The eARC-capable HDMI port (port 2) makes external audio integration clean, and LG WOWCAST, LG's equivalent of Sony's Acoustic Center Sync, connects a compatible LG soundbar wirelessly without an HDMI cable.
 
 ---
 
-## Who Should Buy It?
+## Who should buy it?
 
-The LG B4 OLED makes sense for a specific type of buyer:
+We'd point these buyers to the B4:
 
-- **First-time OLED buyers** who want to experience the contrast and motion quality of OLED technology without paying C4 prices — the B4 is the right introduction
+- **First-time OLED buyers** who want OLED contrast and motion quality without paying C4 prices. The B4 is the right introduction.
 - **Bedroom or secondary TV installations** where the primary use is streaming and the 4K/120Hz gaming setup will be on a single console
 - **Buyers on a strict budget** for whom the $400 gap between B4 and C4 represents a meaningful financial difference
-- **Game-first households** where raw input lag and VRR compatibility matter more than peak HDR brightness — the B4 delivers both at sub-$900
+- **Game-first households** where raw input lag and VRR compatibility matter more than peak HDR brightness. The B4 delivers both at sub-$900.
 
-The C4 is the better purchase for anyone who watches a significant amount of 1080p content and wants refined upscaling, needs four HDMI 2.1 ports for a multi-device setup, or spends time in rooms bright enough that the extra brightness ceiling of the MLA panel makes a visible difference.
+The C4 is the better buy if you watch a lot of 1080p content and want refined upscaling, need four HDMI 2.1 ports for a multi-device setup, or watch in rooms bright enough that the MLA panel's higher brightness ceiling makes a visible difference.
 
 ---
 
-## Verdict
+## Verdict: the smartest way into OLED
 
-The LG B4 OLED is the most compelling entry point into OLED television available. It concedes real ground to the C4 on brightness and upscaling quality, and it only offers two full-bandwidth HDMI 2.1 ports. But it preserves the features that matter most — infinite contrast, sub-2ms input lag, full VRR support, Dolby Vision IQ, and a complete webOS platform — at a price that puts genuine OLED within reach of a much broader audience. If $899 is your budget for a primary TV and you want the best picture quality that money can buy, the B4 is the answer.
-
+The LG B4 is a compelling entry point into OLED. It gives up ground to the C4 on brightness and upscaling, and offers only two full-bandwidth HDMI 2.1 ports. It retains infinite contrast, sub-2ms input lag, full VRR support, Dolby Vision IQ and a complete webOS platform at a price that puts OLED within reach of more buyers. If $899 is your budget for a primary TV and you want the best picture that money can buy, the B4 is our answer.

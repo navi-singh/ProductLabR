@@ -74,13 +74,13 @@ gallery:
 
 ## Overview: the combo Roomba with a useful bias
 
-The Roomba Combo j9+ is the rare premium robot vacuum whose best idea is not more automation for its own sake, but a smarter compromise for mixed floors. At 999 USD, it asks a flagship price, yet its defining move is simple: the Smart Scrub mop pad retracts away from carpet so the robot can vacuum and mop in one run without turning every rug into a planning exercise.
+The Roomba Combo j9+ takes a practical approach to mixed floors. At 999 USD, it asks a flagship price, but its defining feature is simple: the Smart Scrub mop pad retracts away from carpet so the robot can vacuum and mop in one run without turning every rug into a planning exercise.
 
 ![iRobot Roomba Combo j9+](/images/posts/smart-home/irobot_roomba_combo_j9_plus/irobot_roomba_combo_j9_plus_angle4.jpg)
 
 *iRobot (Manufacturer product image)*
 
-That makes it a very specific recommendation. If you have pets, hard floors, and carpet in the same living space, the Combo j9+ solves one of the category's most annoying problems better than many more theatrical robots. If you want a dock that washes mop pads, refills the water tank, and removes nearly every chore from floor care, this Roomba is not that machine. Its Clean Base is excellent at auto-emptying debris for up to 60 days, but mopping still requires human attention.
+That makes it a very specific recommendation. If you have pets, hard floors, and carpet in the same living space, the Combo j9+ solves one of the category's most annoying problems better than many more theatrical robots. If you want a dock that washes mop pads, refills the water tank, and removes nearly every chore from floor care, this Roomba is not that machine. Its Clean Base is excellent at auto-emptying debris for up to 60 days, but mopping still requires human attention. Our verdict draws on our analysis of iRobot's published specifications, independent reviews, and owner reports.
 
 The appeal is iRobot's judgment. The 10× Power Boost claim is relative to a baseline Roomba rather than a lab-style suction figure, but the product's actual strengths are easy to understand: dual rubber multi-surface brushes for hair, vSLAM visual mapping, PrecisionVision obstacle avoidance, Wi-Fi 2.4GHz plus Bluetooth setup, and a 75 minutes runtime that suits many homes but not every floor plan. It is a pet-and-carpet Roomba first, a convenience mop second, and a full-service floor-care appliance only if your expectations match that order.
 
@@ -110,7 +110,7 @@ On hard floors, the Roomba is a confident daily cleaner. Fine dust, crumbs, pet 
 
 On low and medium carpet, the j9+ makes the best case for its price. The suction boost and rubber brushes work together to pull hair and fine debris from the surface and upper pile. It will not turn high-pile carpet into a freshly shampooed floor, and no circular robot reaches every corner perfectly, but the result is strong enough that pet owners can feel the benefit after regular runs. The limitation is runtime. A 75 minutes battery can be plenty for an apartment, a smaller house, or a targeted main-floor schedule. In a larger home, 75 minutes can mean more recharge-and-resume behavior or a need to divide cleaning by room.
 
-The mop is useful, but it should be praised for the right reason. Smart Scrub improves hard-floor maintenance by adding a wet pass and scrubbing motion to kitchens, entries, and traffic lanes. It is good for dust film, paw prints, light kitchen residue, and the kind of dullness that appears between proper mopping sessions. It is not the most aggressive robot mopping system, and it is not self-cleaning. The mop pad needs to be removed, rinsed, and allowed to dry periodically. Buyers expecting the dock to solve mop hygiene will be happier with Dreame or Roborock.
+Smart Scrub improves hard-floor maintenance by adding a wet pass and scrubbing motion to kitchens, entries, and traffic lanes. It is good for dust film, paw prints, light kitchen residue, and the kind of dullness that appears between proper mopping sessions. It is not the most aggressive robot mopping system, and it is not self-cleaning. The mop pad needs to be removed, rinsed, and allowed to dry periodically. Buyers expecting the dock to solve mop hygiene will be happier with Dreame or Roborock.
 
 The retractable pad changes the ownership experience. Instead of creating delicate no-mop zones around every rug, you can let the robot transition from hard floor to carpet and back again with less supervision. That does not mean every household can ignore mapping. Expensive rugs, very plush carpet, or rooms with unusual thresholds still deserve no-go or no-mop boundaries. But for ordinary mixed flooring, the automatic lift is the feature that makes combo cleaning feel normal rather than fragile.
 
@@ -118,7 +118,7 @@ PrecisionVision obstacle avoidance is a practical safety net, not a license to l
 
 ## Roomba Combo j9+ vs Roborock, Dreame, Eufy, and Shark alternatives
 
-The Roborock S8 MaxV Ultra is the obvious alternative for buyers who want maximum automation. Roborock's pitch is a dock that empties, refills, washes, and dries, plus a very powerful vacuuming and mopping system. Against that, the Roomba Combo j9+ feels less complete on dock chores but more focused on the mixed-floor carpet problem. Choose Roborock if you want the dock to handle mop maintenance. Choose iRobot if you trust Roomba's pet-hair brushes, iRobot OS, and retractable mop behavior more than an all-in-one dock.
+The Roborock S8 MaxV Ultra is the obvious alternative for buyers who want maximum automation. Roborock offers a dock that empties, refills, washes, and dries, plus a very powerful vacuuming and mopping system. Against that, the Roomba Combo j9+ feels less complete on dock chores but more focused on the mixed-floor carpet problem. Choose Roborock if you want the dock to handle mop maintenance. Choose iRobot if you trust Roomba's pet-hair brushes, iRobot OS, and retractable mop behavior more than an all-in-one dock.
 
 ![iRobot Roomba Combo j9+](/images/posts/smart-home/irobot_roomba_combo_j9_plus/irobot_roomba_combo_j9_plus_angle5.jpg)
 
@@ -142,7 +142,7 @@ Do not buy it if your first priority is the most hands-off mopping system. The d
 
 The Roomba Combo j9+ is not the most automated robot vacuum and mop you can buy, but it may be the most sensible premium Roomba for messy mixed-floor homes. Its best features are the ones owners notice week after week: hair-resistant dual rubber brushes, a Clean Base that can hold up to 60 days of debris, a mop that gets out of the way on carpet, and iRobot OS mapping that improves with use.
 
-The weaknesses are just as clear. A 75 minutes runtime is not class-leading, camera navigation needs light, and mop-pad maintenance remains manual. Those trade-offs keep it from being a universal flagship. For pet owners with rugs, carpet, and hard floors under one roof, though, the j9+ has a coherent point of view and enough discipline to justify its 999 USD price.
+A 75 minutes runtime is not class-leading, camera navigation needs light, and mop-pad maintenance remains manual. Those trade-offs keep it from being a universal flagship. For pet owners with rugs, carpet, and hard floors under one roof, though, we think the j9+ does enough to justify its 999 USD price.
 
 ## FAQ
 

@@ -79,77 +79,76 @@ gallery:
     license: "Manufacturer product image"
 ---
 
-## Introduction
+## Introduction: LG's cheapest route to a fully loaded gaming TV
 
-The LG QNED90 occupies a unique position in LG's 2024 lineup: it is the most affordable way to get all four HDMI 2.1 ports, a 144Hz native panel, and webOS 24 — features that in competing brands require spending $1,000 or more. For gamers who want LG's platform and gaming credentials without committing to OLED prices, the QNED90 is the answer.
+In LG's 2024 lineup, the QNED90 is the most affordable way to get all four HDMI 2.1 ports, a native 144Hz panel and webOS 24, features other brands reserve for TVs costing $1,000 or more. It suits buyers who want LG's platform and gaming credentials without paying OLED prices.
 
-QNED is LG's branding for their hybrid panel technology: Quantum (quantum dot layer) plus NanoCell (LG's proprietary nano-particle color filter). The 2024 QNED90 adds Mini-LED backlighting and an MLA (Micro Lens Array) layer — a technology previously found only in LG's OLED panels that redistributes light for better uniformity, higher brightness, and improved off-axis performance.
+QNED is LG's name for its hybrid panel technology: Quantum (a quantum dot layer) plus NanoCell (LG's nano-particle color filter). The 2024 QNED90 adds Mini-LED backlighting and an MLA (Micro Lens Array) layer. Previously found only in LG's OLED panels, MLA redistributes light for better uniformity, higher brightness and improved off-axis performance.
 
-Viewed as both a gaming TV and a bright-room alternative to OLED, the 65-inch QNED90 succeeds at both, with the expected caveat that it cannot replicate the perfect blacks and infinite contrast of an OLED panel. In everything else — gaming specs, smart TV quality, bright-room performance — the QNED90 delivers significantly more than its $699 price suggests.
+Our verdict draws on LG's published specifications for the 65-inch QNED90 and independent reviews. As a gaming TV and bright-room alternative to OLED, it succeeds, though it cannot replicate OLED's perfect blacks and infinite contrast. Its gaming specs, smart TV quality and bright-room performance offer more than the $699 price suggests.
 
 ---
 
-## Picture Quality
+## Picture quality: bright and colorful, but no OLED
 
-The QNED90's picture quality is defined by what it is and what it is not. It is a high-brightness LCD TV with a wide color gamut, Mini-LED backlighting, and a capable processing engine. It is not an OLED, and the difference in black level performance is apparent in direct comparison. In a dark room watching content with very dark scenes, the QNED90's backlight glow and local dimming halo are visible where an OLED would show absolute black.
+The QNED90's picture comes from a high-brightness LCD with a wide color gamut, Mini-LED backlighting and a capable processing engine. Its black levels cannot match OLED: in a dark room, backlight glow and local-dimming halos appear where an OLED would show absolute black.
 
 ![LG QNED90 (2024)](/images/posts/tvs/lg_qned90/lg_qned90_angle2.avif)
 
 *LG Electronics / LG.com (Manufacturer product image)*
 
-In any other context, the QNED90's picture is impressive. Peak brightness of approximately 1,200–1,500 nits (depending on window size and content) makes HDR highlights genuinely bright. The MLA layer improves brightness extraction from the OLED panel's light output — wait, this is a QNED LCD, and MLA on an LCD improves directionality and perceived brightness at normal viewing distances.
+In any other context, the picture impresses. Peak brightness of roughly 1,200 to 1,500 nits, depending on window size and content, makes HDR highlights genuinely bright. On an LCD like this, the MLA layer's job is to improve light directionality and perceived brightness at normal viewing distances.
 
-Color coverage from the QNED (Quantum NanoCell) technology is slightly below pure quantum dot panels like Samsung's QLED. Independent testing generally places DCI-P3 coverage around 90–93%, compared to 95–98% for QLED alternatives. In practice, the difference is subtle and most viewers would not perceive it without direct side-by-side comparison.
+Quantum NanoCell color coverage falls slightly short of pure quantum dot panels like Samsung's QLED. Independent measurements generally put DCI-P3 coverage at around 90 to 93%, against 95 to 98% for QLED alternatives. The difference is subtle, and most viewers wouldn't spot it without a side-by-side comparison.
 
-Dolby Vision IQ dynamic tone mapping is the same system found in LG's OLED lineup — scene-by-scene adaptation using the built-in ambient light sensor. Filmmaker Mode disables post-processing for accurate playback of theatrical content. The Alpha7 AI Gen7 processor handles upscaling of 1080p and lower-resolution content competently, though the gap versus the Alpha9 in the C4 is perceptible on close-up viewing.
+Dolby Vision IQ is the same dynamic tone mapping system LG uses on its OLEDs, adapting scene by scene with the built-in ambient light sensor. Filmmaker Mode disables post-processing for accurate playback of theatrical content. The Alpha7 AI Gen7 processor upscales 1080p and lower-resolution content competently, though the gap to the C4's Alpha9 is perceptible up close.
 
-Local dimming quality is good but not exceptional. The zone count produces adequate separation for most HDR content, but in demanding scenes — a bright moon against a black sky, a single candle in a dark room — blooming is more visible than on higher-zone-count Mini-LED TVs like the TCL QM8 or Hisense U8K.
+Local dimming is good, not exceptional. The zone count gives adequate separation for most HDR content, but blooming is more visible than on higher-zone-count Mini-LED TVs like the TCL QM8 or Hisense U8K in demanding scenes, such as a bright moon against a black sky or a single candle in a dark room.
 
 ---
 
-## Gaming Performance
+## Gaming performance: the QNED90's best argument
 
-The QNED90's gaming specifications are, genuinely, excellent. Four HDMI 2.1 ports with full 48Gbps bandwidth is the same configuration as the LG C4 OLED — rare even among premium TVs, and extraordinary at $699. This means PS5, Xbox Series X, Nintendo Switch (via 4K upscaling dock), and a gaming PC can all connect simultaneously without any port-bandwidth compromises.
+The QNED90's gaming specifications are excellent. Four HDMI 2.1 ports at full 48Gbps bandwidth match the LG C4 OLED, a rare configuration even among premium TVs and an unusual one at $699. A PS5, Xbox Series X, Nintendo Switch (via a 4K upscaling dock) and gaming PC can all connect at once without port-bandwidth compromises.
 
 ![LG QNED90 (2024)](/images/posts/tvs/lg_qned90/lg_qned90_angle3.avif)
 
 *LG Electronics / LG.com (Manufacturer product image)*
 
-The 144Hz native panel is another specification that puts the QNED90 ahead of most TVs at this price. PC gamers running high-end hardware can achieve 4K/144Hz with full variable refresh rate — the extra headroom above 120Hz is meaningful for fast-paced first-person shooters and racing simulations.
+The native 144Hz panel puts it ahead of most TVs at this price, too. With high-end PC hardware you can run 4K/144Hz with full variable refresh rate, and that headroom above 120Hz is meaningful in fast shooters and racing sims.
 
-G-Sync Compatible and FreeSync Premium certifications ensure adaptive sync works correctly across both major GPU ecosystems. ALLM triggers automatically when a console is detected and switches to Game Optimizer mode.
+G-Sync Compatible and FreeSync Premium certification mean adaptive sync works properly with both major GPU ecosystems. ALLM kicks in automatically when it detects a console and switches to Game Optimizer mode.
 
-Reviewers place input lag at 4K/120Hz around 5–7ms in Game Optimizer mode — excellent for an LCD panel and better than most TVs at any price except OLED. This matches the input lag performance of Samsung's QN90D and is meaningfully better than Sony's Bravia 9. For competitive gaming, the QNED90 over-delivers for its price.
+Input lag measures around 5 to 7ms at 4K/120Hz in Game Optimizer mode, excellent for an LCD and better than most TVs at any price short of OLED. That matches Samsung's QN90D and beats Sony's Bravia 9 by a meaningful margin. For competitive gaming, the QNED90 over-delivers for the money.
 
 ---
 
-## Smart TV & Interface
+## Smart TV & interface: OLED-grade software at an LCD price
 
-webOS 24 is one of the best smart TV platforms available, and the QNED90's implementation benefits from the same software as LG's OLED lineup. The Magic Remote — LG's point-and-click TV remote — remains uniquely intuitive, allowing cursor-based navigation that feels like using a computer mouse. Content Card home screen layout, Google Assistant and Amazon Alexa support, and ThinQ AI smart home integration are all present.
+webOS 24 is one of the best smart TV platforms around, and the QNED90 runs the same software as LG's OLEDs. The Magic Remote's point-and-click cursor still feels uniquely intuitive, almost like using a computer mouse. You also get the Content Card home screen, Google Assistant and Amazon Alexa support, and ThinQ AI smart home integration.
 
 ![LG QNED90 (2024)](/images/posts/tvs/lg_qned90/lg_qned90_angle4.avif)
 
 *LG Electronics / LG.com (Manufacturer product image)*
 
-App support covers all major streaming services. AirPlay 2 and Miracast enable wireless display mirroring from Apple and Android devices respectively. The webOS 24 interface is fast and responsive on the QNED90's hardware.
+Every major streaming service is covered, and AirPlay 2 and Miracast handle wireless mirroring from Apple and Android devices respectively. The interface is fast and responsive on this hardware.
 
-The main webOS criticism — LG's increasing home screen advertising — applies here as well. The default layout features promotional content and sponsored recommendations. This can be reduced in settings but not eliminated entirely.
+Our main webOS complaint applies here too: LG's growing home-screen advertising. The default layout carries promotional content and sponsored recommendations, which you can reduce in settings but not eliminate.
 
 ---
 
-## Design & Audio
+## Design & audio: tidy looks, thin sound
 
-The QNED90 shares LG's standard design language — slim bezel, clean back panel, aluminum-accented stand. It is attractive without being a statement piece. Build quality is solid and appropriate for the price.
+The QNED90 follows LG's standard design language, with a slim bezel, clean back panel and aluminum-accented stand. It's attractive without being a statement piece, and build quality is solid for the price.
 
 ![LG QNED90 (2024)](/images/posts/tvs/lg_qned90/lg_qned90_angle5.avif)
 
 *LG Electronics / LG.com (Manufacturer product image)*
 
-Built-in audio is the weakest link, as with most TVs in this category. The AI Sound Pro processing creates a creditable approximation of spatial audio from Dolby Atmos content, but the speaker drivers' physical limitations restrict bass extension and overall volume output. eARC on HDMI 2 enables correct Atmos passthrough to a connected soundbar or AV receiver.
+As with most TVs in this class, built-in audio is the weakest link. AI Sound Pro creates a creditable approximation of spatial audio from Dolby Atmos content, but the drivers' physical limits cap bass extension and overall volume. eARC on HDMI 2 passes Atmos correctly to a connected soundbar or AV receiver.
 
 ---
 
-## Verdict
+## Verdict: the best gaming TV under $750
 
-The LG QNED90 is the best gaming TV under $750 available in 2024. Its four full-bandwidth HDMI 2.1 ports, 144Hz native panel, sub-8ms input lag, and excellent webOS 24 platform deliver specifications and software quality that competing TVs charge significantly more to match. The picture quality is not as good as OLED in dark rooms, but for bright-room viewing or gaming priority use, the QNED90 is an exceptional choice.
-
+The LG QNED90 is the best gaming TV under $750 available in 2024. Four full-bandwidth HDMI 2.1 ports, a native 144Hz panel, sub-8ms input lag and webOS 24 match features rivals charge significantly more to provide. Its picture cannot match OLED in a dark room, but it is an exceptional choice for bright rooms and gaming.

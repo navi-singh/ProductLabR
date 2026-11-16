@@ -65,49 +65,49 @@ ratingBreakdown:
       score: 7.0
 ---
 
-## Introduction
+## Overview: Sony's smartest LED TV for bright rooms
 
-Not every buyer wants or needs OLED. For households with large windows, heavy daytime viewing habits, or a specific concern about OLED burn-in with static gaming HUDs and news tickers, a well-engineered LED television is the right choice. The Sony X90L is the best LED television Sony makes below the Z9K flagship, and it brings the Cognitive Processor XR — the same silicon driving the $2,799 A95L QD-OLED — to a full-array LED panel at $1,099.
+The Sony X90L suits households with large windows, heavy daytime viewing habits, or concerns about OLED burn-in from static gaming HUDs and news tickers. It is Sony's best LED television below the Z9K flagship, bringing the Cognitive Processor XR, also used in the $2,799 A95L QD-OLED, to a full-array LED panel at $1,099.
 
-The X90L is a television where Sony's software advantage is most apparent. Without the inherent hardware superiority of a self-emissive panel, the processor has to work harder to deliver a picture that can compete with OLEDs in its price range. The result of that work is impressive: a television that handles upscaling, motion processing, and HDR tone mapping with a sophistication that no competing LED panel in the category can match. It is also the best non-OLED gaming television for PS5 owners, thanks to Sony's exclusive Auto HDR Tone Mapping feature.
+The X90L shows Sony's processing strengths. Its processor works to make the full-array LED panel competitive with OLEDs in its price range, handling upscaling, motion processing and HDR tone mapping with a level of sophistication that competing LED panels in the category do not match. Sony's exclusive Auto HDR Tone Mapping feature also makes it the best non-OLED gaming television for PS5 owners.
 
-Against the Samsung QN90C Neo QLED and LG's QNED series, the XBR-55X90L holds its own on picture intelligence while the QN90C bests it on raw brightness. The right choice between them depends on how you prioritize different attributes.
-
----
-
-## Picture Quality & HDR
-
-The X90L's full-array local dimming system — Sony's XR Backlight Master Drive — divides the LED backlight into independently controlled zones behind the LCD panel. When dark areas of the image appear alongside bright areas, the corresponding zones dim or extinguish, improving local contrast. Sony's implementation uses the Cognitive Processor XR to drive zone assignments in a way that minimizes blooming (the halo of light that appears around bright objects against dark backgrounds) better than most competing local dimming systems.
-
-In practice, the X90L's contrast performance exceeds what you would expect from an LED panel. Dark room performance shows visible — but controlled — blooming on a white subtitle against a black background, a candle flame against a dark night scene, or stars on a space background. The halos are narrower and less luminous than on competing panels, and for non-critical viewing they register primarily as reduced shadow detail rather than distracting artifacts. For a dedicated dark-room home theater, any OLED remains definitively superior. For a moderately lit living room, the contrast difference becomes significantly less obvious.
-
-Where the X90L genuinely leads is brightness. Peak HDR brightness reaches approximately 950 nits on a 10% highlight window — comparable to the LG C4 — and, critically, sustained full-screen brightness runs to roughly 600 nits. This is where LED fundamentally outpaces OLED: in a scene that is predominantly bright (a snowy landscape, an outdoor daytime sequence), the X90L can sustain dramatically higher luminance than any OLED can maintain. In a room with sunlight coming through uncovered windows, the X90L will be visibly more watchable than the LG C4 or Samsung S90D.
-
-The Cognitive Processor XR provides the same scene-analysis-driven upscaling as the A95L. The 4K upscaling from 1080p sources is genuinely excellent — better than any competing LED television and approaching what you would see from an OLED driven by the same processor. XR TRILUMINOS PRO covers 100% of DCI-P3 with good accuracy in Calibrated Mode. Dolby Vision IQ uses ambient light sensing to adjust tone mapping dynamically, and reviewers commonly measure Filmmaker Mode calibration at Delta-E under 3.0 out of the box.
+Compared with the Samsung QN90C Neo QLED and LG's QNED series, the XBR-55X90L holds its own on picture processing, while the QN90C is brighter. The choice depends on which qualities matter most. Our verdict draws on Sony's published specifications and independent lab measurements, not our own testing.
 
 ---
 
-## Gaming Performance
+## Picture quality and HDR: brightness OLED can't match
 
-The X90L is a solid gaming television — particularly compelling for PS5 owners — but it is not the outright gaming benchmark in its class. Reviewers have measured input lag in Game Mode at approximately 8.5ms at 4K/120Hz. That figure is excellent for an LCD television and subjectively unnoticeable for casual and intermediate gaming. It is, however, roughly six times higher than the LG B4 OLED's ~1.6ms, and for competitive gaming where latency matters at the sub-10ms level, OLED remains the superior choice.
+The X90L's full-array local dimming system, Sony's XR Backlight Master Drive, divides the LED backlight into independently controlled zones behind the LCD panel. When dark areas of the image appear alongside bright areas, the corresponding zones dim or extinguish, improving local contrast. Sony's implementation uses the Cognitive Processor XR to drive zone assignments in a way that minimizes blooming, the halo of light around bright objects on dark backgrounds, better than most competing local-dimming systems.
 
-Two HDMI 2.1 ports (ports 3 and 4) support full 48Gbps bandwidth for 4K/120Hz connectivity. Ports 1 and 2 are HDMI 2.0, limited to 4K/60Hz. The configuration matches what Sony offers on the A95L and what LG offers on the B4 — two HDMI 2.1 is now effectively the baseline for any premium television, though it still limits simultaneous 4K/120Hz connections to two devices.
+The X90L's contrast performance is strong for an LED panel. In a dark room, blooming remains visible but controlled around a white subtitle on a black background, a candle flame in a night scene, or stars against space. The halos are narrower and less luminous than on competing panels. For casual viewing they tend to reduce shadow detail rather than appear as distracting artifacts. Any OLED remains definitively superior in a dedicated dark-room theater. In a moderately lit living room, the difference is less obvious.
 
-VRR support covers HDMI Forum VRR and AMD FreeSync in standard form — not the Premium or Premium Pro tiers — across a 48–120Hz range. ALLM switches Game Mode on automatically when a console handshake is detected. NVIDIA G-Sync Compatible is not supported.
+The X90L's brightness is a clear strength. Peak HDR brightness reaches approximately 950 nits on a 10% highlight window, comparable to the LG C4, while sustained full-screen brightness runs to roughly 600 nits. LED outpaces OLED in predominantly bright scenes, such as a snowy landscape or an outdoor daytime sequence, because the X90L can sustain dramatically higher luminance. In a room with sunlight coming through uncovered windows, the X90L will be visibly more watchable than the LG C4 or Samsung S90D.
 
-The X90L's most distinctive gaming feature is Auto HDR Tone Mapping for PS5. This feature, exclusive to Sony TVs and enabled via a simple setting on the PS5, allows the console to send real-time metadata to the TV describing each game's HDR characteristics, and the TV's processor maps HDR output precisely for its panel. Games that support Auto HDR Tone Mapping — the list now includes hundreds of titles — demonstrate measurably better HDR accuracy on Sony TVs than on any competing display. It is a meaningful differentiator for PlayStation-primary households.
+The Cognitive Processor XR provides the same scene-analysis-driven upscaling as the A95L. Its 4K upscaling from 1080p sources is excellent, better than any competing LED television and approaching that of an OLED driven by the same processor. XR TRILUMINOS PRO covers 100% of DCI-P3 with good accuracy in Calibrated Mode. Dolby Vision IQ uses ambient light sensing to adjust tone mapping dynamically, and Filmmaker Mode calibration lands at Delta-E under 3.0 out of the box in independent measurements.
 
 ---
 
-## Smart TV & Interface
+## Gaming performance: a PS5 favorite with mid-pack latency
 
-Google TV on the X90L is the same platform as on the A95L, delivering the same content aggregation, same voice control via Google Assistant, same Chromecast Built-in, and same Bravia Core access. For an overview of Google TV's capabilities, the A95L review covers the platform in detail — the experience is identical here.
+The X90L is a solid gaming television, particularly compelling for PS5 owners, but it is not the outright gaming benchmark in its class. Game Mode input lag comes in at approximately 8.5ms at 4K/120Hz in independent measurements. That figure is excellent for an LCD television and subjectively unnoticeable for casual and intermediate gaming. It is, however, roughly six times higher than the LG B4 OLED's ~1.6ms. For competitive gaming where latency matters at the sub-10ms level, OLED remains the superior choice.
+
+Two HDMI 2.1 ports (ports 3 and 4) support full 48Gbps bandwidth for 4K/120Hz connectivity. Ports 1 and 2 are HDMI 2.0, limited to 4K/60Hz. The configuration matches what Sony offers on the A95L and LG offers on the B4. Two HDMI 2.1 ports are now effectively the baseline for any premium television, though this still limits simultaneous 4K/120Hz connections to two devices.
+
+VRR support covers standard HDMI Forum VRR and AMD FreeSync, not the Premium or Premium Pro tiers, across a 48 to 120Hz range. ALLM switches Game Mode on automatically when a console handshake is detected. NVIDIA G-Sync Compatible is not supported.
+
+The X90L's most distinctive gaming feature is Auto HDR Tone Mapping for PS5. This feature, exclusive to Sony TVs and enabled via a simple setting on the PS5, allows the console to send real-time metadata describing each game's HDR characteristics, which the TV's processor uses to map the output for its panel. The list of games that support Auto HDR Tone Mapping now includes hundreds of titles, and they demonstrate measurably better HDR accuracy on Sony TVs than on any competing display. It is a meaningful differentiator for PlayStation-primary households.
+
+---
+
+## Smart TV and interface: the same Google TV as the flagship
+
+Google TV on the X90L is the same platform as on the A95L, delivering the same content aggregation, same voice control via Google Assistant, same Chromecast Built-in, and same Bravia Core access. Our A95L review covers the platform in detail; the experience is identical here.
 
 The X90L adds Sony's Bravia Cam support, a separately purchased accessory that mounts on top of the television and enables gesture control, automatic picture optimization based on viewer position, and video calling. For households interested in the smart camera integration, the X90L is a better platform for it than the A95L due to its lower price.
 
 ---
 
-## Audio
+## Audio: plan on a soundbar
 
 The X90L's 20W audio system is the weakest point of an otherwise strong television. Where the A95L uses Sony's Acoustic Surface Audio+ to turn the OLED panel itself into a speaker, the X90L uses conventional front-firing drivers with Acoustic Multi-Audio speaker placement. The result is functional but unimpressive: dialogue is clear, but the system lacks the wattage and driver excursion for large-room audio or cinematic dynamics.
 
@@ -115,20 +115,20 @@ A soundbar upgrade is essentially mandatory for serious viewing. The X90L's eARC
 
 ---
 
-## Who Should Buy It?
+## Who should buy it: bright rooms and PS5 households
 
 The Sony X90L occupies a specific and defensible position in the market:
 
-- **Bright-room viewers** who need sustained high brightness that OLED cannot deliver — the X90L's ~600 nits sustained performance versus OLED's ~130–220 nits is a decisive advantage in daylight conditions
+- **Bright-room viewers** who need sustained high brightness that OLED cannot deliver. The X90L's ~600 nits sustained performance, compared with OLED's ~130 to 220 nits, is a decisive advantage in daylight conditions.
 - **PS5-primary gamers** who will benefit from Auto HDR Tone Mapping, a feature that delivers measurably better PS5 HDR rendering than any competing TV can provide
 - **OLED burn-in-averse buyers** who watch static-heavy content (cable news, sports with persistent graphics, strategy games) and want to avoid any long-term retention risk
 - **Sony ecosystem households** who want Bravia Core access, Google TV, and eventual Bravia Cam integration in a mid-priced package
 
-For dark-room movie watching where contrast is the priority, any OLED — including the LG B4 at $900 — delivers a fundamentally more capable picture. For raw gaming credentials (lower input lag, FreeSync Premium Pro), the Samsung QN90C at the same price is a stronger choice. The X90L is the right television when the combination of Sony's processor intelligence, PS5 Auto HDR Tone Mapping, and daytime-viable brightness is the specific set of priorities.
+For dark-room movie watching where contrast is the priority, any OLED, including the LG B4 at $900, delivers a fundamentally more capable picture. For raw gaming credentials, such as lower input lag and FreeSync Premium Pro, the Samsung QN90C at the same price is a stronger choice. The X90L is the right television when Sony's processor intelligence, PS5 Auto HDR Tone Mapping and daytime-viable brightness are the priorities.
 
 ---
 
-## Verdict
+## Verdict: the best-rounded Sony LED in its class
 
-The Sony X90L is the best LED television in its class for buyers who prioritize Sony's ecosystem, PS5 gaming, and a picture quality that holds up in real-world lighting conditions. The Cognitive Processor XR's scene intelligence elevates it above competing LED panels in upscaling and HDR tone mapping. The exclusive Auto HDR Tone Mapping for PS5 is a genuine differentiator that Sony's competitors cannot replicate. The 20W audio and moderate input lag hold it back from being a more straightforward recommendation, and buyers for whom input lag is paramount or a dedicated dark room viewing is the priority will find better-suited options in the OLED category. For everyone else, the X90L makes a compelling case.
+The Sony X90L is the best LED television in its class for buyers who prioritize Sony's ecosystem, PS5 gaming and a picture that holds up in real-world lighting. The Cognitive Processor XR improves upscaling and HDR tone mapping, while the exclusive Auto HDR Tone Mapping for PS5 gives Sony an advantage competitors cannot replicate. Its 20W audio and moderate input lag make the recommendation less straightforward. Buyers who prioritize low latency or dedicated dark-room viewing will find better options in the OLED category. The X90L remains a compelling choice for everyone else.
 
