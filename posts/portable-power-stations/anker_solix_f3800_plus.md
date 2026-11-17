@@ -1,7 +1,7 @@
 ---
 title: "Anker SOLIX F3800 Plus: 3.2kW Solar Input Changes the Game"
 subtitle: "The F3800 Plus triples its predecessor's solar intake, adds a 6,000W inverter, and scales to 53.8kWh — a serious upgrade for off-grid and RV users"
-date: "2025-06-18"
+date: "2025-05-07"
 capacityWh: 3840
 features:
   - "30a-rv"

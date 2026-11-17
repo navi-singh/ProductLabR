@@ -1,7 +1,7 @@
 ---
 title: "Google Pixel Buds Pro 2: AI-Powered Earbuds Reimagined"
 subtitle: "Google's second-generation flagship earbuds pack Gemini AI integration, a custom Tensor A1 chip, and improved ANC into a smaller, more ergonomic design"
-date: "2026-04-05"
+date: "2024-11-22"
 category: "headphones"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

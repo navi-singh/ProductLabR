@@ -1,7 +1,7 @@
 ---
 title: "Pecron F5000LFP Review: A 240V Powerhouse With One Big Standby Cost"
 subtitle: "A 5,120Wh LiFePO4 power station with 7,200W split-phase output, 6,400W solar input, and unusually strong value for serious backup systems"
-date: "2026-09-19"
+date: "2026-11-12"
 category: "portable-power-stations"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

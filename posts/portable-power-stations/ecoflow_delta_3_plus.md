@@ -1,7 +1,7 @@
 ---
 title: "EcoFlow Delta 3 Plus: Premium Power Station with Uninterruptible UPS Technology"
 subtitle: "A comprehensive review of EcoFlow's flagship model featuring advanced UPS functionality and maximum capacity"
-date: "2024-12-27"
+date: "2024-10-08"
 capacityWh: 1024
 features:
   - "solar"

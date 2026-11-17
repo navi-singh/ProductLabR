@@ -4,7 +4,7 @@ subtitle: >-
   3,072Wh, a 7,200W surge, three-battery expansion and plug-and-play 240V
   pairing make the F3000 a system disguised as a power station — at 91.5lb and
   $1,399.99
-date: '2026-08-07'
+date: '2025-08-03'
 capacityWh: 3072
 features:
   - solar

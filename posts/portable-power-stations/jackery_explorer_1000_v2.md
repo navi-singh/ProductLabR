@@ -3,7 +3,7 @@ title: 'Jackery Explorer 1000 v2: The Reliable Workhorse of Portable Power'
 subtitle: >-
   Jackery's updated flagship trades smart features for a long-lived LiFePO4
   battery and enhanced performance
-date: '2024-12-27'
+date: '2024-08-19'
 capacityWh: 1070
 features:
   - solar

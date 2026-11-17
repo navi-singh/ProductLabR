@@ -1,7 +1,7 @@
 ---
 title: "DJI Osmo Action 4 Review: A Discount Camera, Not a Discount Workflow"
 subtitle: "Good stabilized 4K and useful D-Log M remain relevant, but close focus, card dependence and the published update horizon affect an older-model purchase."
-date: "2026-11-08"
+date: "2023-09-19"
 category: "action-cameras"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

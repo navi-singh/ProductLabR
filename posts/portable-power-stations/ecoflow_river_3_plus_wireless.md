@@ -1,7 +1,7 @@
 ---
 title: "EcoFlow RIVER 3 Plus Wireless Review: A Clever Phone-Charging Upgrade on a Small Power Station"
 subtitle: "The wireless bundle makes EcoFlow's compact 286Wh UPS easier to use outdoors, but it does not change the station's modest appliance limits"
-date: "2026-09-18"
+date: "2024-11-20"
 capacityWh: 286
 features:
   - "solar"

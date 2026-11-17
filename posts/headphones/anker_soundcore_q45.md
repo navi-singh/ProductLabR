@@ -1,7 +1,7 @@
 ---
 title: "Anker Soundcore Space Q45: Budget ANC That Punches Far Above Its Price"
 subtitle: "Anker's flagship budget ANC headphone delivers LDAC support, adaptive noise cancellation, and 50-hour battery at an almost implausible $79 price point"
-date: "2026-03-31"
+date: "2022-10-05"
 category: "headphones"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

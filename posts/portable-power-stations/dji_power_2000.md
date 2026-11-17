@@ -1,7 +1,7 @@
 ---
 title: "DJI Power 2000 Review: Built for Drone Pilots First, Everyone Else Second"
 subtitle: "The SDC ports that fast-charge DJI batteries are the real story at $1,299 — but the missing surge and solar specs show a company still learning the power-station game"
-date: "2026-08-07"
+date: "2025-08-27"
 capacityWh: 2048
 features:
   - "cpap"

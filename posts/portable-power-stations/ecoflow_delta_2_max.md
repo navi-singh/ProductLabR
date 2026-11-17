@@ -3,7 +3,7 @@ title: 'EcoFlow DELTA 2 Max Review: A Mature 2kWh Power Station With One Big Cav
 subtitle: >-
   EcoFlow's 2,048Wh station still makes a strong camping and outage-backup case
   in 2026, but its X-Boost promise should not guide your load planning
-date: '2026-09-19'
+date: '2023-07-27'
 category: portable-power-stations
 author: Verdict Hound Team
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

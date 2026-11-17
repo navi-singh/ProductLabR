@@ -1,7 +1,7 @@
 ---
 title: "EcoFlow Delta 3 Ultra Plus: 3kWh That Grows to 11kWh"
 subtitle: "Dual independent inverters, 1,600W solar input, and expandability to 11kWh make the Delta 3 Ultra Plus EcoFlow's most versatile mid-range unit yet"
-date: "2025-10-01"
+date: "2025-11-21"
 capacityWh: 3072
 features:
   - "solar"

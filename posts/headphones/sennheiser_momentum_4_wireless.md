@@ -1,7 +1,7 @@
 ---
 title: "Sennheiser Momentum 4 Wireless: 60 Hours of Audiophile Sound"
 subtitle: "Sennheiser's flagship wireless headphones deliver industry-leading 60-hour battery life paired with audiophile-grade acoustics and a refined folding design"
-date: "2026-04-03"
+date: "2022-10-19"
 category: "headphones"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

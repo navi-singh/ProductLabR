@@ -1,7 +1,7 @@
 ---
 title: "Pecron E3600LFP Review: More Capacity Than Most Budget Stations, But Not Without Trade-offs"
 subtitle: "A 3,072Wh LiFePO4 station with 3,600W output, strong solar charging, and a compelling price — if you are comfortable with a more utilitarian build and a less polished ecosystem"
-date: "2026-09-19"
+date: "2024-09-14"
 category: "portable-power-stations"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

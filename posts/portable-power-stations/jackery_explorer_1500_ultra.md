@@ -1,7 +1,7 @@
 ---
 title: "Jackery Explorer 1500 Ultra: The Toughest Power Station You Can Buy"
 subtitle: "IP65 dust/water resistance, 1-meter drop survival, and record 98% efficiency make the 1500 Ultra a genuine field workhorse"
-date: "2025-08-05"
+date: "2025-05-06"
 capacityWh: 1536
 features:
   - "solar"

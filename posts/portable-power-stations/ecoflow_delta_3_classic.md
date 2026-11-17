@@ -1,7 +1,7 @@
 ---
 title: "EcoFlow DELTA 3 Classic Review: The Cheapest Way Into the DELTA 3 Family"
 subtitle: "At roughly $459-$529 for 1,024Wh, the Classic trims the DELTA 3's price without touching its 1,800W inverter or 10ms UPS — the question is what EcoFlow left out to get there"
-date: "2026-08-07"
+date: "2025-11-27"
 capacityWh: 1024
 features:
   - "solar"

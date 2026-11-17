@@ -1,7 +1,7 @@
 ---
 title: "Bluetti Elite 400: Massive Battery, Modest Inverter — Runtime Over Raw Power"
 subtitle: "3,840Wh of LiFePO4 capacity in a surprisingly tough package, optimized for long-duration backup rather than peak power output"
-date: "2025-09-25"
+date: "2026-01-06"
 capacityWh: 3840
 features:
   - "solar"

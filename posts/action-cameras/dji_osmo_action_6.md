@@ -1,7 +1,7 @@
 ---
 title: "DJI Osmo Action 6 Review: More Useful After Sunset, Not Just More Pixels"
 subtitle: "A variable aperture and square sensor make mixed-format adventure footage easier, but processed night video and 8K workflow restrictions deserve attention."
-date: "2026-11-08"
+date: "2025-12-24"
 category: "action-cameras"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

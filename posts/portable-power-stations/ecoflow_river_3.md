@@ -1,7 +1,7 @@
 ---
 title: "EcoFlow RIVER 3 Review: A Small, Sensible Power Station for Devices"
 subtitle: "The RIVER 3 is easy to carry and quick to recharge, but its 245Wh battery and 300W inverter set a firm limit on what it can replace"
-date: "2026-09-18"
+date: "2024-10-30"
 capacityWh: 245
 features:
   - "solar"

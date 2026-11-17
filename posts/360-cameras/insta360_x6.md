@@ -1,7 +1,7 @@
 ---
 title: 'Insta360 X6 Review: Premium Images, With a Phone-Workflow Warning'
 subtitle: '8K/50fps, internal storage and strong reported runtime make the X6 a serious capture upgrade; launch-era editing instability weakens the effortless-creator pitch.'
-date: '2026-11-08'
+date: '2026-10-06'
 category: '360-cameras'
 author: 'Verdict Hound Team'
 authorBio: 'The Verdict Hound editorial team covers consumer products and buying guides.'

@@ -1,7 +1,7 @@
 ---
 title: "Bose QuietComfort Ultra Headphones: Best-in-Class ANC Reimagined"
 subtitle: "Bose's flagship over-ear headphones combine their most powerful noise cancellation yet with spatial Immersive Audio and a refined premium design"
-date: "2026-04-01"
+date: "2023-12-01"
 category: "headphones"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

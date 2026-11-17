@@ -1,7 +1,7 @@
 ---
 title: "Bluetti Elite 300: Compact 3kWh with a Built-In 30A RV Plug"
 subtitle: "At 58 lbs for 3,014Wh, the Elite 300 is one of the most portable 3kWh power stations on the market — and it has a 30A outlet most rivals skip"
-date: "2025-07-22"
+date: "2026-04-20"
 capacityWh: 3014
 features:
   - "30a-rv"

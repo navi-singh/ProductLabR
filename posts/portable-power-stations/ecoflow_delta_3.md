@@ -1,7 +1,7 @@
 ---
 title: "EcoFlow Delta 3: Next-Generation Power Station with Smart Home Integration"
 subtitle: "EcoFlow's 1kWh all-rounder pairs X-Boost with Smart Home Panel backup — a portable battery that doubles as home insurance"
-date: "2024-12-27"
+date: "2024-11-03"
 capacityWh: 1024
 features:
   - "solar"

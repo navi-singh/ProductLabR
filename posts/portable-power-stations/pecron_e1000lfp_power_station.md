@@ -1,7 +1,7 @@
 ---
 title: "Pecron E1000LFP Review: Excellent Output, But Mind the Idle Drain"
 subtitle: "A compact 1,024Wh LiFePO4 station with 1,800W output, unusually useful port selection, and a few budget-minded compromises"
-date: "2026-09-19"
+date: "2025-01-06"
 capacityWh: 1024
 features:
   - "solar"

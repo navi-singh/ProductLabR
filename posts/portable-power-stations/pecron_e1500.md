@@ -1,7 +1,7 @@
 ---
 title: "Pecron E1500 Review: Big Capacity, Useful Solar Input, and a Surge-Rating Catch"
 subtitle: "The 1,536Wh E1500LFP is a rugged, expandable power station with strong charging options, but its 4,400W surge rating doesn't survive independent measurement"
-date: "2026-09-19"
+date: "2024-02-05"
 category: "portable-power-stations"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

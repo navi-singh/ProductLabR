@@ -1,7 +1,7 @@
 ---
 title: "Anker SOLIX C1000: Premium Build Quality Meets Ultra-Fast Charging"
 subtitle: "A comprehensive review of Anker's flagship portable power station with HyperFlash technology"
-date: "2024-12-27"
+date: "2023-10-27"
 capacityWh: 1056
 features:
   - "solar"

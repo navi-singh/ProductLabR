@@ -1,7 +1,7 @@
 ---
 title: "Anker SOLIX C300X Review: A 288Wh Power Station That Fits in a Backpack"
 subtitle: "Three real AC outlets, a 140W USB-C port, and a one-hour recharge in a 9-pound box — the small station to beat under $250"
-date: "2026-09-14"
+date: "2024-10-22"
 capacityWh: 288
 features:
   - "camping"

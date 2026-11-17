@@ -1,7 +1,7 @@
 ---
 title: "GoPro HERO (2024) Review: Tiny Body, Big Editing Compromise"
 subtitle: "The 86g HERO is easy to mount and refreshingly simple, but app-only stabilization, a sealed battery and entry-level video make it a specialist rather than a cheaper HERO13."
-date: "2026-11-08"
+date: "2024-10-31"
 category: "action-cameras"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

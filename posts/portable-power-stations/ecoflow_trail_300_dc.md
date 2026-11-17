@@ -5,7 +5,7 @@ title: >-
 subtitle: >-
   At $159 and 5.69 lbs, the TRAIL 300 DC bets that campers and photographers
   want efficient DC power, not a wall socket they will rarely use
-date: '2026-08-07'
+date: '2025-09-13'
 capacityWh: 288
 features:
   - solar

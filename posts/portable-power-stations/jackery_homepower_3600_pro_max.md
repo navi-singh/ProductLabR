@@ -1,7 +1,7 @@
 ---
 title: "Jackery HomePower 3600 Pro Max Review: 240V Home Backup Without the ATS Bill"
 subtitle: "A UL 9540-certified, expandable 3,584Wh unit that delivers true 240V split-phase for $2,099 — but Jackery is oddly quiet about weight, solar input and its own output rating"
-date: "2026-08-07"
+date: "2026-08-19"
 capacityWh: 3584
 features:
   - "solar"

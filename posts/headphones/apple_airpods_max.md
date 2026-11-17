@@ -1,7 +1,7 @@
 ---
 title: "Apple AirPods Max: Premium Build, Premium Price"
 subtitle: "Apple's over-ear flagship combines extraordinary construction quality, powerful ANC, and the best Transparency mode in the category — at a price that demands commitment"
-date: "2026-03-31"
+date: "2024-11-17"
 image: "/images/posts/headphones/apple_airpods_max/apple_airpods_max_main.jpg"
 productImage: "/images/posts/headphones/apple_airpods_max/apple_airpods_max_main.jpg"
 category: "headphones"

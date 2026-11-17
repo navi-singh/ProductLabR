@@ -1,7 +1,7 @@
 ---
 title: "Pecron E300LFP Review: This Little Station Is Better at the Basics Than It Is at Real Power"
 subtitle: "A 288Wh LiFePO4 power station with an unusually handy flashlight and wireless pad, but weak inverter behavior that makes it hard to trust for anything beyond light, steady loads"
-date: "2026-09-19"
+date: "2023-12-31"
 capacityWh: 288
 features:
   - "solar"

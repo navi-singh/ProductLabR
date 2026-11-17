@@ -1,7 +1,7 @@
 ---
 title: "Pecron E2400LFP Review: Fast Charging, Strong Capacity, and a Heavy-Load Warning"
 subtitle: "A 2,048Wh LiFePO4 station with useful front-facing ports, but a real-world surge ceiling that falls short of its ratings"
-date: "2026-09-19"
+date: "2024-12-24"
 category: "portable-power-stations"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

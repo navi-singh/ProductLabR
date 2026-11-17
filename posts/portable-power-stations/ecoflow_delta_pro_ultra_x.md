@@ -1,7 +1,7 @@
 ---
 title: "EcoFlow Delta Pro Ultra X: 12kW Inverter, 184kWh Scalability — Whole-Home Power Redefined"
 subtitle: "EcoFlow's most powerful portable unit ever delivers 12,000W from a single inverter and scales to 184kWh — bridging portable and permanent solar backup"
-date: "2025-11-05"
+date: "2025-11-26"
 capacityWh: 6144
 features:
   - "solar"

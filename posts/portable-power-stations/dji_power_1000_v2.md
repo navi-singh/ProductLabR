@@ -1,7 +1,7 @@
 ---
 title: "DJI Power 1000 V2 Review: Quiet, Fast, and Frustratingly Proprietary"
 subtitle: "A 1,024Wh power station with a 2,600W inverter, excellent UPS behavior, and an accessory ecosystem that makes solar more complicated than it should be"
-date: "2026-09-16"
+date: "2025-08-31"
 capacityWh: 1024
 features:
   - "home-backup"

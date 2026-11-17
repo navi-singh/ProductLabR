@@ -1,7 +1,7 @@
 ---
 title: "Anker SOLIX F2600 Review: A 2.5kWh Home-Backup Unit With a Surprisingly Small Surge Margin"
 subtitle: "Anker packs 2,560Wh and a 30A RV outlet into a tower that expands to 5,120Wh — but the 2,800W surge ceiling and 69.7lb mass define who it suits"
-date: "2026-08-07"
+date: "2024-01-11"
 capacityWh: 2560
 features:
   - "solar"

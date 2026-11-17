@@ -1,7 +1,7 @@
 ---
 title: 'Insta360 X5 Review: The Adventure Upgrade That Matters After Sunset'
 subtitle: 'Better difficult-light footage and repairable lenses make the X5 a balanced choice, provided you budget for editing as well as capture.'
-date: '2026-11-08'
+date: '2025-06-20'
 category: '360-cameras'
 author: 'Verdict Hound Team'
 authorBio: 'The Verdict Hound editorial team covers consumer products and buying guides.'

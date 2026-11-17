@@ -1,7 +1,7 @@
 ---
 title: "Jackery HomePower 3600 Plus: 3.6kWh Built for Expandable Home Backup"
 subtitle: "3,584Wh with 7,200W surge, expandable to 21.5kWh — Jackery's best-designed unit yet delivers reliable home backup with wheels and 240V upgrade path"
-date: "2025-08-20"
+date: "2025-10-21"
 capacityWh: 3584
 features:
   - "30a-rv"

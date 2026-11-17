@@ -1,7 +1,7 @@
 ---
 title: "Jackery Explorer 5000 Plus Review: 5kWh That Grows Into a House"
 subtitle: "A 5,040Wh dual-voltage base rated at 7,200W, expandable to 60kWh — with a '0ms' transition claim that needs an asterisk"
-date: "2026-08-07"
+date: "2025-01-11"
 capacityWh: 5040
 features:
   - "240v"

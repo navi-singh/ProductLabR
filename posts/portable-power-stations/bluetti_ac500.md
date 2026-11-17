@@ -1,7 +1,7 @@
 ---
 title: "BLUETTI AC500 Review: A Serious Home-Backup Inverter That Still Needs a Battery"
 subtitle: "The 5,000W AC500 is powerful, expandable, and unusually honest about what it is: a large inverter and control unit, not a complete power station"
-date: "2026-09-19"
+date: "2023-01-17"
 specs:
   Capacity: "Battery-dependent; 3,072Wh with one B300S"
   Output: "5,000W AC; 10,000W peak"

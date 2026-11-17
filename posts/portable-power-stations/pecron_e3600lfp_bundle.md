@@ -1,7 +1,7 @@
 ---
 title: "Pecron E3600LFP Bundle Review: A Big, Solar-Ready Station That Makes Sense If You Want Capacity More Than Polish"
 subtitle: "A 3,072Wh LiFePO4 power station bundled with a 300W panel and trolley, priced as a value play for home backup, van life, and jobsite use — not as a premium appliance"
-date: "2026-09-19"
+date: "2024-09-02"
 category: "portable-power-stations"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

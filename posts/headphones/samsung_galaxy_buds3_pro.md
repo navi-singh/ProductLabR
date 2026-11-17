@@ -1,7 +1,7 @@
 ---
 title: "Samsung Galaxy Buds3 Pro: The Best Earbuds for Android"
 subtitle: "Samsung's redesigned flagship earbuds bring an open-fit blade aesthetic, intelligent ANC, and seamless Galaxy ecosystem integration to take on Apple's AirPods Pro"
-date: "2026-03-31"
+date: "2024-10-01"
 category: "headphones"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

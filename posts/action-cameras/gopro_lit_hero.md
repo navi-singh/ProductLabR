@@ -1,7 +1,7 @@
 ---
 title: "GoPro LIT HERO Review: A Tiny Camera With an Awkward Trade"
 subtitle: "The built-in light and 93-gram body are genuinely handy, but app-dependent stabilization and a fixed battery limit its appeal as a primary action camera."
-date: "2026-11-08"
+date: "2025-11-24"
 category: "action-cameras"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

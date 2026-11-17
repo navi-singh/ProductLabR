@@ -1,7 +1,7 @@
 ---
 title: "Anker SOLIX E10: Wireless Battery Stacking for Whole-Home Backup"
 subtitle: "7.6kW inverter, 30kWh scalability, passive cooling, and wireless battery connections make the E10 the most installer-friendly whole-home system Anker has ever made"
-date: "2025-12-10"
+date: "2026-04-01"
 capacityWh: 6144
 features:
   - "240v"

@@ -1,7 +1,7 @@
 ---
 title: "BLUETTI AC180: Versatile Mid-Range Power Station for Home and Outdoor Use"
 subtitle: "BLUETTI's balanced approach to portable power: fast charging, 1,152Wh of LiFePO4 and UPS functionality"
-date: "2024-12-27"
+date: "2023-07-27"
 capacityWh: 1152
 features:
   - "solar"

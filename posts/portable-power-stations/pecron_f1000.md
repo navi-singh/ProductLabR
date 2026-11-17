@@ -1,7 +1,7 @@
 ---
 title: "Pecron F1000LFP Review: Fast Charging in a Compact, Fixed-Capacity Package"
 subtitle: "A 960Wh, 1,500W portable power station that makes sense for actively managed camping and short outages, not expandable backup"
-date: "2026-09-19"
+date: "2026-10-03"
 capacityWh: 960
 features:
   - "solar"

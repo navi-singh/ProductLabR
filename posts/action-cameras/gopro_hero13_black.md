@@ -1,7 +1,7 @@
 ---
 title: "GoPro HERO13 Black Review: The Lens System Matters More Than a Sensor Upgrade"
 subtitle: "Strong daylight action, GPS and HB-Series optics favor existing GoPro users; low-light footage and stationary heat behavior need realistic expectations."
-date: "2026-11-08"
+date: "2024-10-28"
 category: "action-cameras"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

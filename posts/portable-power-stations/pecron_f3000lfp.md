@@ -1,7 +1,7 @@
 ---
 title: "Pecron F3000LFP Review: Serious Output and Solar Input at a Value Price"
 subtitle: "A 3,072Wh LiFePO4 power station with a genuine 3,600W inverter, 30A output, expandable storage, and one costly standby weakness"
-date: "2026-09-19"
+date: "2026-10-31"
 category: "portable-power-stations"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

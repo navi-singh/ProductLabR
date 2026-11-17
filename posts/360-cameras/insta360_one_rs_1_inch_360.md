@@ -1,7 +1,7 @@
 ---
 title: 'Insta360 ONE RS 1-Inch 360 Edition Review: A Controlled-Location Specialist'
 subtitle: 'Real dual 1-inch sensors favor careful panoramic work, but the older modular body, IPX3 protection and 6K workflow are not a shortcut to a modern action camera.'
-date: '2026-11-08'
+date: '2022-08-08'
 category: '360-cameras'
 author: 'Verdict Hound Team'
 authorBio: 'The Verdict Hound editorial team covers consumer products and buying guides.'

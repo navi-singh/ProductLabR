@@ -1,7 +1,7 @@
 ---
 title: "Bluetti Apex 300: Modular 120V/240V Power at a Disruptive Price"
 subtitle: "2,764Wh base capacity, split-phase 240V output, and expandability to 58kWh — the Apex 300 blurs the line between portable and permanent backup"
-date: "2025-09-10"
+date: "2025-09-24"
 capacityWh: 2764
 features:
   - "solar"

@@ -1,7 +1,7 @@
 ---
 title: 'Insta360 X4 Review: A Daylight 360 Camera That Needs the Right Discount'
 subtitle: '8K capture remains useful for travel and reframing, but newer low-light systems and replaceable lenses put a ceiling on what the X4 is worth paying.'
-date: '2026-11-08'
+date: '2024-05-29'
 category: '360-cameras'
 author: 'Verdict Hound Team'
 authorBio: 'The Verdict Hound editorial team covers consumer products and buying guides.'

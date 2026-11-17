@@ -3,7 +3,7 @@ title: 'Anker SOLIX F3800 Review: 6,000W and 240V Split-Phase in One Box'
 subtitle: >-
   The rare portable station that can start a well pump and back up 240V circuits
   — what its surge and split-phase output mean for whole-home use
-date: '2025-08-17'
+date: '2024-02-26'
 capacityWh: 3840
 features:
   - 30a-rv

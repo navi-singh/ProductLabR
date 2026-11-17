@@ -4,7 +4,7 @@ subtitle: >-
   A modular 6,144Wh base that stacks toward 90kWh with rare dual UL
   certification — priced from $4,199 and climbing past $7,899 before
   installation
-date: '2026-08-07'
+date: '2024-02-15'
 capacityWh: 6144
 features:
   - 240v

@@ -1,7 +1,7 @@
 ---
 title: "Pecron E3800: 3kW Solar + 4,200W Inverter at a Shocking $1,199"
 subtitle: "The best value in high-capacity home backup right now — 3,840Wh, 3,000W solar input, 240V-capable, and the lowest price in its class"
-date: "2025-07-30"
+date: "2025-12-03"
 capacityWh: 3840
 features:
   - "solar"

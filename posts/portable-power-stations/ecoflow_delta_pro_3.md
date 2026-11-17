@@ -1,7 +1,7 @@
 ---
 title: "EcoFlow Delta Pro 3: The Ultimate Power Station for Home, RV, and Off-Grid Adventures"
 subtitle: "A deep-dive review with performance analysis, real-world use cases, and our expert verdict"
-date: "2025-07-05"
+date: "2024-08-23"
 capacityWh: 4096
 features:
   - "30a-rv"

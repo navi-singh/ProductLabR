@@ -1,7 +1,7 @@
 ---
 title: "EcoFlow RIVER 3 Plus Review: A $299 LiFePO4 Starter That Grows Later"
 subtitle: "286Wh is small on paper, but a wire-free extra battery and a $299 sticker make the RIVER 3 Plus one of the easier first power stations to justify"
-date: "2026-08-07"
+date: "2024-10-31"
 capacityWh: 286
 features:
   - "solar"

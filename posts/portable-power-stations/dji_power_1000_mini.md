@@ -1,7 +1,7 @@
 ---
 title: "DJI Power 1000 Mini Review: A Featherweight Drone Charger With a Weak Inverter"
 subtitle: "A 25-pound, 1,008Wh travel unit whose single SDC port and retractable USB-C cable are clever — but the 800W continuous inverter is the smallest engine in its class"
-date: "2026-08-07"
+date: "2026-02-18"
 capacityWh: 1008
 features:
   - "solar"

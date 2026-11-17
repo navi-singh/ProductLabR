@@ -1,7 +1,7 @@
 ---
 title: "GoPro MISSION 1 PRO ILS Review: A Tiny Cinema Body With a Manual-Lens Catch"
 subtitle: "The MFT mount opens unusual high-speed shooting options, but no electronic lens contacts turn focus, exposure, and rigging into deliberate work."
-date: "2026-11-08"
+date: "2026-10-30"
 category: "action-cameras"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

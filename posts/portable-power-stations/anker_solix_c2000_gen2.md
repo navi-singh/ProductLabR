@@ -1,7 +1,7 @@
 ---
 title: "Anker SOLIX C2000 Gen 2: The All-Rounder That Does Everything Right"
 subtitle: "2,048Wh of expandable capacity, the best display in class, and a $799 price tag make the C2000 Gen 2 the easy recommendation for most buyers"
-date: "2025-03-28"
+date: "2025-12-18"
 capacityWh: 2048
 features:
   - "30a-rv"

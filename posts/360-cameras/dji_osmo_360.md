@@ -1,7 +1,7 @@
 ---
 title: 'DJI Osmo 360 Review: Strong Capture and Audio, With a Lens-Repair Catch'
 subtitle: 'Built-in storage and direct DJI microphone support make the first Osmo 360 useful, but non-replaceable lenses limit its appeal beside the sequel.'
-date: '2026-11-08'
+date: '2025-09-08'
 category: '360-cameras'
 author: 'Verdict Hound Team'
 authorBio: 'The Verdict Hound editorial team covers consumer products and buying guides.'

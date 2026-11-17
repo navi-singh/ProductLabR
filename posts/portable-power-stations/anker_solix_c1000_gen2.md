@@ -1,7 +1,7 @@
 ---
 title: "Anker SOLIX C1000 Gen 2 Review: Fast, Compact, and Deliberately Not Expandable"
 subtitle: "The 1,024Wh station trades expansion flexibility for a 2,000W inverter, 49-minute wall recharge claim, and a 24.9-pound carry"
-date: "2026-09-13"
+date: "2025-11-05"
 capacityWh: 1024
 features:
   - "solar"

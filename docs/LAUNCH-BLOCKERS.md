@@ -392,7 +392,7 @@ This matters for E-E-A-T, for AdSense review, and for anyone trying to report an
 | --- | --- | --- |
 | P2-1 | Raw ISO dates rendered to users — cards show `2026-09-19` instead of a formatted date | `components/ReviewCard.tsx:60` |
 | P2-2 | `/compare` has only 3 comparisons, all power stations — thin for a top-level nav item | `/compare` |
-| P2-3 | Bad slug containing both "review" and a price | `posts/portable-power-stations/dabbsson_600l_review_a_capable_power_station_for_under_300.md` |
+| P2-3 | Resolved 2026-11-16: removed the Dabbsson review with a slug containing both "review" and a price | `dabbsson_600l_review_a_capable_power_station_for_under_300` |
 | P2-4 | A brand opinion piece carries a `ratingBreakdown` and appears in the reviews feed as a product review | `bluetti_power_station_redemption` |
 | P2-5 | Unused components (0 references): `components/VerdictBox.tsx`, `components/ArticleReview.tsx`, `components/PostsList.tsx` | — |
 | P2-6 | Repo hygiene: stray `test.txt` at root, committed `logs/` directory, tracked `tsconfig.tsbuildinfo` (150KB) | — |

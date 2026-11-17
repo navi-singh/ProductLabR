@@ -1,7 +1,7 @@
 ---
 title: "DJI Osmo Action 5 Pro Review: Endurance Is the Reason to Buy"
 subtitle: "Independent 4K60 testing makes a stronger case than the four-hour headline, while OLED controls and internal storage help on actual trips."
-date: "2026-11-08"
+date: "2024-11-08"
 category: "action-cameras"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

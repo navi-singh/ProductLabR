@@ -1,7 +1,7 @@
 ---
 title: "EcoFlow Delta 3 Max: 2kWh Speed King at a Bargain Price"
 subtitle: "EcoFlow's 2,048Wh mid-range unit charges in 68 minutes and whispers quietly — but halved its solar input to get there"
-date: "2025-07-15"
+date: "2025-11-21"
 capacityWh: 2048
 features:
   - "solar"

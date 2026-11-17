@@ -1,7 +1,7 @@
 ---
 title: "EcoFlow DELTA 3 Ultra Review: A 3kWh Home Battery That Charges Absurdly Fast"
 subtitle: "For $1,399 EcoFlow pairs 3,072Wh with a 3,600W inverter and an 89-minute recharge — the whole-home ambitions are real, but the spec sheet has gaps"
-date: "2026-08-07"
+date: "2025-11-24"
 capacityWh: 3072
 features:
   - "solar"

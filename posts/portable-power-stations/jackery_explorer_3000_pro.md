@@ -1,7 +1,7 @@
 ---
 title: "Jackery Explorer 3000 Pro Review: Big Output, Old Battery Chemistry"
 subtitle: "The 2023 Explorer 3000 Pro still delivers 3,000W and fast charging, but its fixed 3,024Wh lithium-ion pack is a difficult sell against newer LiFePO4 stations"
-date: "2026-09-19"
+date: "2023-04-24"
 category: "portable-power-stations"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

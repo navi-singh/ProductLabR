@@ -1,7 +1,7 @@
 ---
 title: "Beats Studio Pro: The Cross-Platform Premium"
 subtitle: "Beats' flagship over-ear headphones deliver 40-hour battery, USB-C lossless audio, personalized spatial audio, and rare dual Apple/Android ecosystem compatibility"
-date: "2026-04-06"
+date: "2023-09-06"
 category: "headphones"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

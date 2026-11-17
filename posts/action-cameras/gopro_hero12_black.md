@@ -1,7 +1,7 @@
 ---
 title: "GoPro HERO12 Black Review: A Strong Camera, Not a New One"
 subtitle: "Excellent stabilization, 8:7 reframing and a much better mount are real upgrades; the unchanged sensor and missing GPS make the HERO11 comparison unavoidable."
-date: "2026-11-08"
+date: "2023-11-04"
 category: "action-cameras"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

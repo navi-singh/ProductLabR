@@ -1,7 +1,7 @@
 ---
 title: "Bluetti Elite 200 V2: Record-Breaking Efficiency in a Mid-Range Package"
 subtitle: "Bluetti's Elite 200 V2 achieves the highest efficiency ever recorded in a portable power station — 94% — while keeping the price under $1,100"
-date: "2025-04-02"
+date: "2025-01-01"
 capacityWh: 2073
 features:
   - "solar"

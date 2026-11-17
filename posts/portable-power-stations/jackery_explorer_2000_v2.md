@@ -1,7 +1,7 @@
 ---
 title: "Jackery Explorer 2000 v2 Review: The Lightest Way to Buy 2kWh"
 subtitle: "At 39.5 lbs and $999, the Explorer 2000 v2 undercuts almost every rival on weight — but you give up expandability to get there"
-date: "2026-08-07"
+date: "2024-12-15"
 capacityWh: 2042
 features:
   - "solar"

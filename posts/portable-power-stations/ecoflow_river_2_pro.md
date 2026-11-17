@@ -3,7 +3,7 @@ title: 'EcoFlow River 2 Pro: Compact Power Station That Punches Above Its Weight
 subtitle: >-
   A comprehensive review of EcoFlow's mid-tier portable power solution with
   impressive charging speeds
-date: '2024-12-27'
+date: '2023-05-24'
 capacityWh: 768
 features:
   - van-life

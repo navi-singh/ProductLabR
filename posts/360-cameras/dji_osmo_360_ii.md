@@ -1,7 +1,7 @@
 ---
 title: 'DJI Osmo 360 II Review: The Repairable 8K Creator Upgrade, With a Heat Limit'
 subtitle: 'Replaceable lenses, native 8K/60fps and useful DJI audio integration make the sequel compelling, but high-frame-rate indoor recording needs a realistic plan.'
-date: '2026-11-08'
+date: '2026-10-24'
 category: '360-cameras'
 author: 'Verdict Hound Team'
 authorBio: 'The Verdict Hound editorial team covers consumer products and buying guides.'

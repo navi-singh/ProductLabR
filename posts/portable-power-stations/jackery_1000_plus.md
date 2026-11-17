@@ -1,7 +1,7 @@
 ---
 title: "Jackery Explorer 1000 Plus: A Portable Station With Serious Expansion Headroom"
 subtitle: "The 2023 Jackery Explorer 1000 Plus remains appealing for camping and outage backup, but its weight and modest display matter more than the headline capacity"
-date: "2026-09-19"
+date: "2023-10-30"
 category: "portable-power-stations"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

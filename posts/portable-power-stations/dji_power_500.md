@@ -1,7 +1,7 @@
 ---
 title: "DJI Power 500 Review: A 512Wh Station Built Around the Drone Bag"
 subtitle: "16.1 lb, 1,000W, and an SDC Lite port that fast-charges DJI drone batteries — but with no published surge rating and no clear US price"
-date: "2026-08-07"
+date: "2024-06-14"
 capacityWh: 512
 features:
   - "solar"

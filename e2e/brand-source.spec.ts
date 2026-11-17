@@ -249,8 +249,8 @@ test('the sitemap and static params retain published pre-rebrand routes and redi
     if (route.startsWith('/articles/')) {
       const slug = route.slice('/articles/'.length, -1);
       const category = sourceCategory(slug);
-      expect(category, route).toBeTruthy();
-      const published = isCategoryPublished(category!);
+      expect(Boolean(category), route).toBe(!routeBaseline.removedArticleSlugs.includes(slug));
+      const published = category !== undefined && isCategoryPublished(category);
       expect(urlSet.has(`${SITE_URL}${route}`), route).toBe(published);
       expect(staticSlugs.has(slug), route).toBe(published);
     } else {

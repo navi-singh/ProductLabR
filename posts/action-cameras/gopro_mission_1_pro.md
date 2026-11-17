@@ -1,7 +1,7 @@
 ---
 title: "GoPro MISSION 1 PRO Review: Stronger 4K Endurance, Expensive Extreme Modes"
 subtitle: "More than two hours of sustained 4K60 backs up the larger-sensor upgrade; 8K60 and 4K240 still have thermal limits and a heavier production workflow."
-date: "2026-11-08"
+date: "2026-07-16"
 category: "action-cameras"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

@@ -1,7 +1,7 @@
 ---
 title: "BLUETTI Pioneer Na+: A Cold-Weather Power Station With a Sodium-Ion Twist"
 subtitle: "A practical look at BLUETTI's 900Wh, 1,500W sodium-ion power station for off-grid and backup use"
-date: "2025-09-05"
+date: "2025-11-28"
 price: "MSRP not publicly listed; prices vary by retailer and region"
 specs:
   Battery Capacity: "900Wh"

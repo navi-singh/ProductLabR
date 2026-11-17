@@ -1,7 +1,7 @@
 ---
 title: "DJI Power 1000: Compact Powerhouse for Content Creators"
 subtitle: "DJI enters the portable power station market with a whisper-quiet, creator-focused unit that punches above its weight class"
-date: "2025-03-12"
+date: "2024-06-13"
 capacityWh: 1024
 features:
   - "van-life"

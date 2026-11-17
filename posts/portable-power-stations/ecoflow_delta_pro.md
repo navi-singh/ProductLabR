@@ -1,7 +1,7 @@
 ---
 title: "EcoFlow DELTA Pro Review: Serious Backup Power That Is Portable in Name Only"
 subtitle: "The original 3.6kWh DELTA Pro still offers unusual output and expansion, but its 99-pound base unit makes the word portable a careful qualification"
-date: "2026-09-19"
+date: "2021-09-11"
 category: "portable-power-stations"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

@@ -1,7 +1,7 @@
 ---
 title: "Anker PowerCore 26800 PD Review: A 96Wh USB Power Bank, Not a Power Station"
 subtitle: "No AC outlet, 30W USB-C, and airline-legal capacity — a straightforward charger for phones, tablets, and thin laptops"
-date: "2025-08-17"
+date: "2017-06-09"
 capacityWh: 99
 features: []
 

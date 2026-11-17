@@ -1,7 +1,7 @@
 ---
 title: "GoPro MISSION 1 Review: The Sensible Cinema Upgrade Has an Evidence Caveat"
 subtitle: "The Type 1 sensor and 4K120 Open Gate offer a strong buying case, but most of its performance evidence comes from its Pro sibling."
-date: "2026-11-08"
+date: "2026-07-23"
 category: "action-cameras"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

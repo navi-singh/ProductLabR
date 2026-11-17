@@ -1,7 +1,7 @@
 ---
 title: "Jabra Elite 10: The Call Quality Champion"
 subtitle: "Jabra's flagship earbuds blend MultiSensor Voice technology, Dolby Atmos spatial audio, and a supremely comfortable fit for work and play"
-date: "2026-04-02"
+date: "2023-10-30"
 category: "headphones"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

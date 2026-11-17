@@ -1,7 +1,7 @@
 ---
 title: "Jackery HomePower 3000 Review: 3kWh of Fixed Backup at a Sharp Price"
 subtitle: "At $1,499 for 3,072Wh and a 3,600W inverter, the HomePower 3000 is aggressively priced — provided you accept a sealed pack with no path to expand"
-date: "2026-08-07"
+date: "2025-08-20"
 capacityWh: 3072
 features:
   - "solar"

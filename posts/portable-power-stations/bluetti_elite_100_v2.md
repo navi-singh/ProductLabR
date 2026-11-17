@@ -1,7 +1,7 @@
 ---
 title: "Bluetti Elite 100 V2 Review: A 1kWh Backup That Charges in 45 Minutes"
 subtitle: "At $499 with 1,024Wh, an 1,800W inverter and a claimed 45-minute recharge to 80%, the Elite 100 V2 is aimed squarely at the fridge-and-devices blackout buyer"
-date: "2026-08-07"
+date: "2025-08-24"
 capacityWh: 1024
 features:
   - "solar"

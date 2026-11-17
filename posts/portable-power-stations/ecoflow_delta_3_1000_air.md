@@ -1,7 +1,7 @@
 ---
 title: "EcoFlow DELTA 3 1000 Air Review: A 960Wh UPS with One Big Compromise"
 subtitle: "The compact Air variant prioritizes a large battery, 500W output, and efficient backup charging over ports, expansion, and quiet operation"
-date: "2026-09-19"
+date: "2025-12-30"
 capacityWh: 960
 features:
   - "solar"

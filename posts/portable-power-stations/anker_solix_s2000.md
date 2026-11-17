@@ -1,7 +1,7 @@
 ---
 title: "Anker SOLIX S2000 Review: A Fridge-First Backup Station With One Big Limit"
 subtitle: "The 2,010Wh S2000 keeps idle draw low and fits a 1,500W inverter into a 35.7-pound tower, but its 400W solar input narrows the off-grid case"
-date: "2026-09-18"
+date: "2026-09-26"
 capacityWh: 2010
 features:
   - "solar"

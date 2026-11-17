@@ -1,7 +1,7 @@
 ---
 title: 'Insta360 X3 Review: An Affordable Route to Reframing, Not to Night Video'
 subtitle: 'The X3 still teaches the creative appeal of spherical capture, but 5.7K detail and aging exposed-lens hardware make price and condition decisive.'
-date: '2026-11-08'
+date: '2022-10-29'
 category: '360-cameras'
 author: 'Verdict Hound Team'
 authorBio: 'The Verdict Hound editorial team covers consumer products and buying guides.'

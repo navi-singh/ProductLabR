@@ -34,16 +34,6 @@ const stations: StationEntry[] = [
   },
   {
     rank: 2,
-    name: 'RAVPower 90W AC Power Bank',
-    href: '/articles/ravpower_90w_ac',
-    summary: 'Actual AC outlet for laptops with multiple charging options and a clear capacity display.',
-    score: 8.8,
-    price: '$199',
-    badge: 'best-value' as const,
-    specs: { Capacity: '88.8Wh', Output: '90W AC', Weight: '1.5 lbs', Display: 'Digital' },
-  },
-  {
-    rank: 3,
     name: 'Goal Zero Sherpa 100AC',
     href: '/articles/goal_zero_sherpa_100ac',
     summary: 'Wireless charging convenience with rugged outdoor construction and reliable brand reputation.',
@@ -56,7 +46,6 @@ const stations: StationEntry[] = [
 
 const quickPicks = [
   { label: 'Best Overall', name: 'Anker PowerCore 26800', href: '/articles/anker_powercore_26800_pd', score: 9.0, price: '$129' },
-  { label: 'Best Value', name: 'RAVPower 90W AC', href: '/articles/ravpower_90w_ac', score: 8.8, price: '$199' },
   { label: 'Premium Pick', name: 'Goal Zero Sherpa 100AC', href: '/articles/goal_zero_sherpa_100ac', score: 8.5, price: '$299' },
 ];
 
@@ -100,7 +89,7 @@ export default function BestCarryOnPowerStations() {
                 {stations.map((station, i) => (
                   <div key={station.rank}>
                     <RankedProductCard {...station} />
-                    {i === 2 && (
+                    {i === stations.length - 1 && (
                       <div className="mt-4">
                         <AdBanner adSlot={ADSENSE_CONFIG.adSlots.categoryBottom} adFormat="auto" className="rounded-lg" />
                       </div>

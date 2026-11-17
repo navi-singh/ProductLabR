@@ -1,7 +1,7 @@
 ---
 title: "Goal Zero Yeti 500X Review: A 505Wh Camping Station That Costs Too Much"
 subtitle: "Solid build and a clean app, undercut by a 300W inverter, older lithium chemistry, and a stubborn $699 price"
-date: "2025-08-17"
+date: "2020-07-02"
 capacityWh: 500
 features:
   - "solar-kit"

@@ -247,6 +247,14 @@
     "/privacy/",
     "/reviews/"
   ],
+  "removedArticleSlugs": [
+    "aferiy_p210_power_station",
+    "dabbsson_600l_review_a_capable_power_station_for_under_300",
+    "dabbsson_dsb2100_pro_power_station",
+    "oupes_guardian_6000",
+    "oupes_mega_5",
+    "ravpower_90w_ac_power_bank"
+  ],
   "retiredArticleRedirects": {
     "anker_f3000": "anker_solix_f3000",
     "camping_ecoflow_delta_2_max": "ecoflow_delta_2_max",

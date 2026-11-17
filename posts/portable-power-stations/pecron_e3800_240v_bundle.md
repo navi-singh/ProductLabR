@@ -1,7 +1,7 @@
 ---
 title: "Pecron E3800 240V Bundle Review: Big Battery Capacity, Real Solar Headroom, and a Price That Forces a Trade-Off"
 subtitle: "A 3,840Wh LiFePO4 system with a 4,200W inverter and modular 240V pairing that makes sense for off-grid backup and heavier loads — if you accept a more utilitarian experience"
-date: "2026-09-19"
+date: "2025-10-22"
 category: "portable-power-stations"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

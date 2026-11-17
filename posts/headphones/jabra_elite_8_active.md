@@ -1,7 +1,7 @@
 ---
 title: "Jabra Elite 8 Active: Military-Grade Earbuds for Serious Athletes"
 subtitle: "Jabra's sport-focused flagship earbuds combine MIL-STD-810H military durability, IP68 water resistance, a secure athletic fit, and a 6-microphone call system at a competitive price"
-date: "2026-04-07"
+date: "2023-10-01"
 image: "/images/posts/headphones/jabra_elite_8_active/jabra_elite_8_active_main.jpg"
 productImage: "/images/posts/headphones/jabra_elite_8_active/jabra_elite_8_active_main.jpg"
 category: "headphones"

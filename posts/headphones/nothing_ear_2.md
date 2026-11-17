@@ -1,7 +1,7 @@
 ---
 title: "Nothing Ear (2): Style and Substance at the Right Price"
 subtitle: "Nothing's second-generation earbuds combine the brand's signature transparent design with genuinely competitive ANC, LHDC 5.0 hi-res audio, and impressive sound quality at $149"
-date: "2026-03-31"
+date: "2023-05-13"
 image: "/images/posts/headphones/nothing_ear_2/nothing_ear_2_main.jpg"
 productImage: "/images/posts/headphones/nothing_ear_2/nothing_ear_2_main.jpg"
 category: "headphones"

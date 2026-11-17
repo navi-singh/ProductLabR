@@ -1,7 +1,7 @@
 ---
 title: "Sony WH-1000XM5: Still the ANC King, Refined"
 subtitle: "Sony's fifth-generation flagship over-ear headphones set the standard for noise cancellation and audio quality in a sleeker, more comfortable package"
-date: "2026-03-31"
+date: "2022-06-29"
 category: "headphones"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."

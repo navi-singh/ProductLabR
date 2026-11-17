@@ -1,7 +1,7 @@
 ---
 title: "Bose QuietComfort 45: The Comfort Champion Returns"
 subtitle: "Bose's legendary QC series gets a modern update with USB-C charging, improved sound, and the plush long-wear comfort that the brand has built its reputation on"
-date: "2026-03-31"
+date: "2021-11-21"
 category: "headphones"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."
