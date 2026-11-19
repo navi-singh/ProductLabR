@@ -180,7 +180,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           '@type': 'Rating',
           ratingValue: starRating,
           bestRating: 5,
-          worstRating: 0,
+          worstRating: 1,
         }
       : undefined,
     itemReviewed: {

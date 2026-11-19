@@ -37,6 +37,7 @@ retailerLinks:
   Amazon: "https://www.amazon.com/s?k=anker+solix+f1500"
   Anker: "https://www.anker.com/search?q=SOLIX%20F1500"
   BestBuy: "https://www.bestbuy.com/site/searchpage.jsp?st=anker+solix+f1500"
+  Anker SOLIX: "https://www.ankersolix.com/products/f1500"
 ratingBreakdown:
   metrics:
     - name: "Performance"

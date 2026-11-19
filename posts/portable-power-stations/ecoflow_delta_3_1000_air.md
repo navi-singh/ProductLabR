@@ -40,7 +40,6 @@ price: "The Solar Lab reported $293 with its discount code; EcoFlow's current US
 retailerLinks:
   EcoFlow: "https://www.ecoflow.com/us/delta-3-series-portable-power-station"
   Amazon: "https://www.amazon.com/s?k=EcoFlow+DELTA+3+1000+Air"
-  The Solar Lab: "https://www.thesolarlab.com/review/ecoflow-delta-3-1000-air"
 ratingBreakdown:
   metrics:
     - name: "Portability"

@@ -21,7 +21,7 @@ const COMPANY_LINKS = [
   { label: 'Privacy policy', href: '/privacy' },
   { label: 'All reviews', href: '/reviews' },
   { label: 'Comparisons', href: '/compare' },
-  { label: 'Buying advice', href: '/learn' },
+  { label: 'Contact', href: '/contact' },
 ];
 
 export function Footer() {

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Breadcrumb } from '@/components/Breadcrumb';
 import { PUBLISHED_CATEGORIES } from '@/lib/taxonomy';
+import { CONTACT_EMAIL } from '@/lib/contact';
 import { canonicalUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
@@ -75,7 +76,15 @@ export default function AboutPage() {
           <h2 className="text-xl font-bold text-neutral-900">Get in touch</h2>
           <p className="mt-2 text-sm leading-relaxed text-neutral-600">
             Corrections, product suggestions and questions about a review are all welcome. If
-            something in a review is wrong, tell us and we will fix it in place.
+            something in a review is wrong, tell us and we will fix it in place: email{' '}
+            <a href={`mailto:${CONTACT_EMAIL}`} className="text-primary hover:underline">
+              {CONTACT_EMAIL}
+            </a>{' '}
+            or see the{' '}
+            <a href="/contact" className="text-primary hover:underline">
+              contact page
+            </a>
+            .
           </p>
         </section>
       </article>

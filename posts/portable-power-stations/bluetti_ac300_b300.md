@@ -34,6 +34,7 @@ retailerLinks:
   Amazon: "https://www.amazon.com/s?k=bluetti%20ac300%20b300"
   BestBuy: "https://www.bestbuy.com/site/searchpage.jsp?st=bluetti%20ac300%20b300"
   Walmart: "https://www.walmart.com/search?q=bluetti%20ac300%20b300"
+  Bluetti: "https://www.bluettipower.com/products/ac300-b300"
   
 ratingBreakdown:
   metrics:

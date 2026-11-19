@@ -1,4 +1,5 @@
 import { marked, Renderer } from 'marked';
+import { withAffiliateTag } from './affiliate';
 import { withBasePath } from './basePath';
 import { getAllPostSlugs } from './Posts';
 import { getArticleRedirect } from './redirects';
@@ -117,6 +118,13 @@ export function processMarkdownContent(content: string): string {
         (article && !publicSlugs.has(getArticleRedirect(article[1]) ?? article[1]))
       ) {
         return this.parser.parseInline(link.tokens);
+      }
+      if (/^https?:\/\//i.test(link.href)) {
+        const href = withAffiliateTag(link.href);
+        // Google requires outbound commercial links to be marked; tagged retailer links are sponsored.
+        const rel = href !== link.href ? 'sponsored noopener noreferrer' : 'nofollow noopener noreferrer';
+        const title = link.title ? ` title="${escapeAttr(link.title)}"` : '';
+        return `<a href="${escapeAttr(href)}"${title} target="_blank" rel="${rel}">${this.parser.parseInline(link.tokens)}</a>`;
       }
       return renderLink.call(this, link);
     };

@@ -30,6 +30,7 @@ cons:
   - '10-bit and HDR workflows still require deliberate delivery choices'
 retailerLinks:
   Amazon: 'https://www.amazon.com/s?k=insta360+x6'
+  Insta360: 'https://www.insta360.com/product/insta360-x6'
 ratingBreakdown:
   metrics:
     - { name: 'Image Quality', score: 9.8 }

@@ -30,6 +30,7 @@ cons:
   - 'Launch price is no longer a compelling value reference'
 retailerLinks:
   Amazon: 'https://www.amazon.com/s?k=insta360+x3'
+  Insta360: 'https://www.insta360.com/product/insta360-x3'
 ratingBreakdown:
   metrics:
     - { name: 'Image Quality', score: 6.8 }

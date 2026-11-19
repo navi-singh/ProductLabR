@@ -33,6 +33,7 @@ retailerLinks:
   Amazon: "https://www.amazon.com/s?k=goal%20zero%20yeti%20500x"
   BestBuy: "https://www.bestbuy.com/site/searchpage.jsp?st=goal%20zero%20yeti%20500x"
   Walmart: "https://www.walmart.com/search?q=goal%20zero%20yeti%20500x"
+  Goal Zero: "https://goalzero.com/products/goal-zero-yeti-500x-portable-power-station"
   
 ratingBreakdown:
   metrics:

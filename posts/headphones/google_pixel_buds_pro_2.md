@@ -45,6 +45,7 @@ retailerLinks:
   Amazon: "https://www.amazon.com/s?k=google%20pixel%20buds%20pro%202"
   BestBuy: "https://www.bestbuy.com/site/searchpage.jsp?st=google%20pixel%20buds%20pro%202"
   Walmart: "https://www.walmart.com/search?q=google%20pixel%20buds%20pro%202"
+  Google: "https://store.google.com/us/product/pixel_buds_pro_2?hl=en-US"
 
 ratingBreakdown:
   metrics:

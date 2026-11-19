@@ -54,6 +54,7 @@ retailerLinks:
   Amazon: "https://www.amazon.com/s?k=nothing%20ear%202"
   BestBuy: "https://www.bestbuy.com/site/searchpage.jsp?st=nothing%20ear%202"
   Walmart: "https://www.walmart.com/search?q=nothing%20ear%202"
+  Nothing: "https://us.nothing.tech/products/ear-2"
 
 ratingBreakdown:
   metrics:

@@ -31,6 +31,7 @@ retailerLinks:
   Amazon: "https://www.amazon.com/s?k=goal%20zero%20sherpa%20100ac"
   BestBuy: "https://www.bestbuy.com/site/searchpage.jsp?st=goal%20zero%20sherpa%20100ac"
   Walmart: "https://www.walmart.com/search?q=goal%20zero%20sherpa%20100ac"
+  Goal Zero: "https://goalzero.com/products/new-sherpa-100ac-wireless-power-bank"
   
 ratingBreakdown:
   metrics:

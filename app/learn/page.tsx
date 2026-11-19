@@ -11,6 +11,8 @@ export const metadata: Metadata = {
   description:
     'Verdict Hound buying advice explains the specs, testing signals, and trade-offs that matter before you choose a product.',
   alternates: { canonical: canonicalUrl('/learn') },
+  // Kept out of search and navigation until the explainers exist (LAUNCH-BLOCKERS P1-11).
+  robots: { index: false, follow: true },
 };
 
 const learningCards = [

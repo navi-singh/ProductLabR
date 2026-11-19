@@ -29,6 +29,7 @@ retailerLinks:
   Amazon: "https://www.amazon.com/s?k=BLUETTI+AC500+B300S"
   BestBuy: "https://www.bestbuy.com/site/searchpage.jsp?st=BLUETTI%20AC500"
   Walmart: "https://www.walmart.com/search?q=BLUETTI%20AC500"
+  Bluetti: "https://www.bluettipower.com/products/home-backup-power-ac500"
 ratingBreakdown:
   metrics:
     - name: "Performance"

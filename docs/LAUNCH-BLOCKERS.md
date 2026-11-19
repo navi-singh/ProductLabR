@@ -319,7 +319,9 @@ Worst case (`allpowers_s2000_pro`):
 
 **Fix:** separate a numeric `priceUsd` from an optional `priceNote`, and render the note outside the "Street price:" label.
 
-## P1-11. `/learn` is a stub in the primary navigation
+## P1-11. `/learn` is a stub in the primary navigation — resolved
+
+Resolved 2026-11-18: removed from the header and footer, marked `noindex`, and excluded from the sitemap until the explainers exist.
 
 `app/learn/page.tsx` (`learningCards`, ~lines 15–45): four cards whose "Read more →" links go to `/best/power-stations` (×2), `/methodology`, and `/compare`.
 
@@ -343,7 +345,9 @@ So the site ships a prominent trust module that conveys no information, while si
 
 **Fix:** populate the fields, or hide the module when it has no data.
 
-## P1-14. 21 in-body commercial links carry no `rel` disclosure
+## P1-14. 21 in-body commercial links carry no `rel` disclosure — resolved
+
+Resolved 2026-11-18: the markdown renderer opens external links in a new tab with `nofollow`, or `sponsored` when an affiliate tag is applied.
 
 Markdown body links bypass `lib/affiliate.ts` entirely — it only tags links rendered through `PriceButton` and the retailer components. 21 in-body links to manufacturer/retailer product pages therefore ship with neither `nofollow` nor `sponsored`.
 
@@ -351,7 +355,9 @@ Examples: `anker_solix_f1500`, `bluetti_ac500`, `camping_ecoflow_delta_2_max`, `
 
 **Fix:** apply `rel` in the markdown renderer for external commercial hosts.
 
-## P1-15. Two reviews cite a competing review site as a source
+## P1-15. Two reviews cite a competing review site as a source — partly resolved
+
+2026-11-18: removed the competitor retailer link from `ecoflow_delta_3_1000_air`. The Pecron citation stays because it attributes the measurements used; replace it when primary data exists.
 
 - `posts/portable-power-stations/pecron_f1000.md:77`
 - `posts/portable-power-stations/ecoflow_delta_3_1000_air.md:43`
@@ -360,7 +366,9 @@ Both link to **thesolarlab.com**, a competing review site, as a cited source / r
 
 **Fix:** replace with a primary source (manufacturer spec sheet or retailer listing).
 
-## P1-16. No contact route anywhere on the site
+## P1-16. No contact route anywhere on the site — resolved
+
+Resolved 2026-11-18: `/contact` page, footer link and About link. The address defaults to `contact@verdicthound.com` (`NEXT_PUBLIC_CONTACT_EMAIL` overrides it); *owner*: route that mailbox, e.g. Cloudflare Email Routing.
 
 `/about` has a "Get in touch" section inviting corrections, but there is **no email address, contact form, or contact link anywhere on the site**, and no contact page in the footer.
 
@@ -378,7 +386,9 @@ This matters for E-E-A-T, for AdSense review, and for anyone trying to report an
 
 **Fix:** make the whole `RankedProductCard` a link target (that one is user-facing and should be treated as near-P0); resolve the imagery failure via P0-10; adjust the hero height or the assertion.
 
-## P1-18. `worstRating: 0` in Review JSON-LD
+## P1-18. `worstRating: 0` in Review JSON-LD — resolved
+
+Resolved 2026-11-18: set to `1`.
 
 `app/articles/[slug]/page.tsx:142`. Google's convention for a star rating is `worstRating: 1`. A `0` floor can cause the rich result to be dropped.
 

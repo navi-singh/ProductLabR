@@ -225,6 +225,17 @@ test('markdown keeps text but removes links to unpublished reviews and guides', 
   expect(html).toContain('Hidden guide');
 });
 
+test('markdown outbound links include safe relationship attributes', () => {
+  const html = processMarkdownContent(
+    '[External **source**](https://example.com/path "Source")\n\n[Internal](/about/)',
+  );
+
+  expect(html).toContain(
+    'href="https://example.com/path" title="Source" target="_blank" rel="nofollow noopener noreferrer">External <strong class="font-bold">source</strong></a>',
+  );
+  expect(html).toContain('href="/about/"');
+});
+
 test('postbuild prunes unpublished static exports but leaves server output intact', () => {
   const cases = [
     { output: 'export', headphones: true, cameras: false },

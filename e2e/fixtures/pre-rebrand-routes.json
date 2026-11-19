@@ -263,5 +263,8 @@
     "jackery_1000_v2": "jackery_explorer_1000_v2",
     "testing_the_anker_f3800": "anker_solix_f3800",
     "testing_the_ecoflow_delta_pro_ultra": "ecoflow_delta_pro_ultra"
-  }
+  },
+  "noindexRoutes": [
+    "/learn/"
+  ]
 }

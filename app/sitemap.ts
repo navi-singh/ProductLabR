@@ -7,6 +7,9 @@ import { PUBLISHED_CATEGORIES, isPublishedGuidePath } from '../lib/taxonomy';
 
 export const dynamic = 'force-static';
 
+// Pages that render but carry `robots: noindex`.
+const NOINDEX_ROUTES = new Set(['/learn']);
+
 /**
  * Walks the App Router tree for statically rendered pages.
  *
@@ -60,7 +63,9 @@ function getStaticRoutes(): string[] {
     routes.push(`/best/${category.slug}`);
   }
 
-  return Array.from(new Set(routes)).sort();
+  return Array.from(new Set(routes))
+    .filter((route) => !NOINDEX_ROUTES.has(route))
+    .sort();
 }
 
 function priorityFor(route: string): number {

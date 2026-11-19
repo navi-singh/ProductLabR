@@ -30,6 +30,7 @@ cons:
   - 'Launch pricing is difficult to justify beside newer generations'
 retailerLinks:
   Amazon: 'https://www.amazon.com/s?k=insta360+x4'
+  Insta360: 'https://www.insta360.com/product/insta360-x4'
 ratingBreakdown:
   metrics:
     - { name: 'Image Quality', score: 8.0 }

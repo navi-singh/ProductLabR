@@ -28,6 +28,7 @@ cons:
   - 'Waterproof depth does not remove underwater stitching problems'
 retailerLinks:
   Amazon: 'https://www.amazon.com/s?k=insta360+x5'
+  Insta360: 'https://www.insta360.com/product/insta360-x5'
 ratingBreakdown:
   metrics:
     - { name: 'Image Quality', score: 8.5 }

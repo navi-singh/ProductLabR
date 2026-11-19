@@ -45,6 +45,7 @@ retailerLinks:
   Amazon: "https://www.amazon.com/s?k=bose%20qc%20ultra%20headphones"
   BestBuy: "https://www.bestbuy.com/site/searchpage.jsp?st=bose%20qc%20ultra%20headphones"
   Walmart: "https://www.walmart.com/search?q=bose%20qc%20ultra%20headphones"
+  Bose: "https://www.bose.com/p/headphones/bose-quietcomfort-ultra-headphones/QCUH-HEADPHONEARN.html"
 
 ratingBreakdown:
   metrics:

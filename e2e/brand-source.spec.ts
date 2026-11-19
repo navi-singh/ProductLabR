@@ -254,7 +254,9 @@ test('the sitemap and static params retain published pre-rebrand routes and redi
       expect(urlSet.has(`${SITE_URL}${route}`), route).toBe(published);
       expect(staticSlugs.has(slug), route).toBe(published);
     } else {
-      expect(urlSet.has(`${SITE_URL}${route}`), route).toBe(isPublishedGuidePath(route));
+      expect(urlSet.has(`${SITE_URL}${route}`), route).toBe(
+        isPublishedGuidePath(route) && !routeBaseline.noindexRoutes.includes(route),
+      );
     }
   }
   expect(Object.keys(routeBaseline.retiredArticleRedirects)).toHaveLength(7);
