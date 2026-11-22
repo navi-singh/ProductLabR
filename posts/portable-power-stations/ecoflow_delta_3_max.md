@@ -134,11 +134,11 @@ For whole-circuit backup in a small home or apartment, the 2,400W ceiling is rar
 
 ### 27W Idle Draw: A Real Cost
 
-The 27W idle draw deserves attention.
+An independent tester calculated about 27W with the AC inverter on and no load connected.
 
-Left plugged in all day, the Delta 3 Max consumes about 648Wh daily in grid standby, or 31.6% of its total capacity, just to stay on and ready.
+At that constant rate, idle drain uses about 648Wh per day, or roughly 31.6% of nominal capacity, before appliances draw power.
 
-For AC-connected home backup, include this ongoing draw in long-term electricity cost calculations.
+The measurement does not establish consumption while connected to the grid, where operating mode and charging losses may differ.
 
 ### EcoFlow Ecosystem Integration
 
@@ -271,9 +271,6 @@ In practice, the fast charge rate has minimal impact on longevity — daily fast
 A: No — unlike the Delta 3 Ultra Plus (expandable to 11kWh), the Delta 3 Max has a fixed 2,048Wh capacity with no expansion option.
 If future capacity growth is important, this is a meaningful limitation.
 
-**Q: How does the 27W idle draw affect operating cost?**
+**Q: How does the 27W idle draw affect backup runtime?**
 
-A: At average US electricity rates ($0.15/kWh), 27W continuous idle costs approximately $35/year if left on continuously.
-The Anker C2000 Gen 2 at 18W idle costs about $24/year.
-The Bluetti Elite 200 V2 at 9.5W costs about $12/year.
-For frequently-used backup power kept on standby, these differences accumulate.
+A: At a constant 27W, the inverter uses roughly 648Wh in a day before powering an appliance. Actual runtime depends on the load, settings, and usable capacity.

@@ -1,6 +1,6 @@
 ---
-title: "Bluetti Elite 200 V2: Record-Breaking Efficiency in a Mid-Range Package"
-subtitle: "Bluetti's Elite 200 V2 achieves the highest efficiency ever recorded in a portable power station — 94% — while keeping the price under $1,100"
+title: "Bluetti Elite 200 V2: High Efficiency in a Mid-Range Package"
+subtitle: "Bluetti's Elite 200 V2 combines high reported efficiency and low idle draw with a price under $1,100"
 date: "2025-01-01"
 capacityWh: 2073
 features:
@@ -14,13 +14,13 @@ specs:
   Solar Input: "1,000W maximum (XT60 connector)"
   AC Charging: "1,800W (full charge ~1 hour)"
   Weight: "53.4 lbs (24.2kg)"
-  Efficiency: "94% — highest ever recorded in class"
-  Idle Consumption: "9.5W per hour"
+  Efficiency: "94% in independent testing"
+  Idle Consumption: "About 9.5W in independent testing"
   Grounding Terminal: "Yes"
   App Control: "Yes"
   Battery Chemistry: "LiFePO4 (Lithium Iron Phosphate)"
 pros:
-  - "94% efficiency — the highest ever recorded in a portable power station"
+  - "94% reported efficiency at a moderate load"
   - "Exceptionally low idle draw at 9.5W — great for overnight use"
   - "Fast 1-hour AC recharge via 1,800W input"
   - "1,000W solar input on standard XT60 — no proprietary connectors"
@@ -79,9 +79,9 @@ gallery:
     license: "Manufacturer product image"
 ---
 
-## Introduction: the efficiency champion of its class
+## Introduction: efficiency in a mid-range station
 
-Efficiency affects how much stored energy reaches your devices, and the Bluetti Elite 200 V2 scored **94% efficiency** in independent testing, the highest figure ever measured in the category. Most competitors in this size class land between 79–89%, so the difference means more usable energy per charge cycle and less wasted heat.
+Efficiency affects how much stored energy reaches your devices, and the Bluetti Elite 200 V2 scored **94% efficiency** in independent testing at a moderate load. Efficiency varies with load and test conditions, so comparisons are not necessarily directly equivalent.
 
 In practical terms, at 94% efficiency the Elite 200 V2 converts 1,949Wh of its 2,073Wh battery into usable output. A comparable 85%-efficient unit of the same capacity delivers only 1,762Wh — 187Wh less per cycle. Over 300 cycles of regular use, that adds up to 56,100Wh more usable energy than the 85%-efficient competitor, despite identical battery capacities.
 
@@ -107,7 +107,7 @@ The grounding terminal is an unusual inclusion at this price point, and a useful
 
 ## Key features: where the Elite 200 V2 earns its price
 
-### 94% efficiency: the record that matters
+### 94% efficiency: getting more from a charge
 
 At 94% efficiency, a typical 2,073Wh charge loses only about 124Wh to heat.
 
@@ -117,7 +117,7 @@ At 94% efficiency, a typical 2,073Wh charge loses only about 124Wh to heat.
 
 At 87% efficiency (a common competitor figure), the same charge loses roughly 270Wh. That's nearly 150Wh more usable energy per cycle — and over 500 cycles, 75kWh of additional real-world capacity at zero additional cost.
 
-Its 9.5W idle consumption is also low. Most rivals idle at 15–27W, so the Elite 200 V2 can keep a fridge running through the night with barely a dent in the battery compared with units drawing 3x as much at idle.
+An independent tester reported about 9.5W at idle, without detailing every output setting. Fridge runtime also depends on the appliance's energy consumption and cycling, not idle draw alone.
 
 ### 1,000W solar on standard XT60 connectors
 
@@ -198,7 +198,7 @@ Jackery has even higher efficiency (98% vs 94%) with IP65 durability, but 537Wh 
 
 The Bluetti Elite 200 V2 performs well on capacity, efficiency, and charging speed. Its 94% efficiency measurement means more of each charge reaches connected devices than with less efficient alternatives.
 
-The app is dated, the display washes out outdoors, and the weight is higher than competitors'. Those are real trade-offs. But if you're making a long-term decision about a power station you'll use daily, we think the efficiency advantage outweighs them. Over 500 cycles, the Elite 200 V2 delivers more usable energy from the same battery chemistry and capacity than any other unit in the category.
+The app is dated, the display washes out outdoors, and the weight is higher than competitors'. Those are real trade-offs. For daily use, its reported efficiency is a strength, although actual savings depend on load and usage.
 
 ---
 
@@ -232,4 +232,4 @@ For standard home appliances, it's optional but harmless.
 
 A: The 9.5W idle is among the lowest in the 2kWh category.
 EcoFlow Delta 3 Max idles at 27W; Anker SOLIX C2000 Gen 2 at 18W.
-At 9.5W, leaving the Elite 200 V2 on overnight (8 hours) consumes only 76Wh — less than 4% of its capacity — making it excellent for overnight CPAP or medical device backup.
+At 9.5W, eight hours of idle draw would consume about 76Wh, less than 4% of its nominal capacity. That excludes the device's own consumption; check equipment requirements and consult the device manufacturer before relying on any power station for medical backup.

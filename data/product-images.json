@@ -6629,6 +6629,18 @@
       "license": "CC BY-SA 4.0",
       "credit": "Gannu03",
       "alt": "Front view of the DJI Osmo Action 5 Pro camera"
+    },
+    {
+      "category": "headphones",
+      "slug": "airpods_5",
+      "role": "main",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Fifth-generation_AirPods_in_their_charging_case.jpg/1280px-Fifth-generation_AirPods_in_their_charging_case.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Fifth-generation_AirPods_in_their_charging_case.jpg",
+      "sourceName": "Wikimedia Commons",
+      "sourceTier": "free",
+      "license": "CC BY-SA 4.0",
+      "credit": "Cheeseburgahhh",
+      "alt": "Fifth generation AirPods in their charging case"
     }
   ]
 }

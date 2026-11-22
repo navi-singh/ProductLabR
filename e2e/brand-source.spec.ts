@@ -9,6 +9,7 @@ import { metadata as monitorMetadata } from '../app/best/monitors/page';
 import sitemap from '../app/sitemap';
 import { AuthorBio } from '../components/article/AuthorBio';
 import { Footer } from '../components/Footer';
+import { decodeEntities } from '../components/TableOfContents';
 import { getAllPostSlugs, getPostBySlug } from '../lib/Posts';
 import { getArticleRedirect } from '../lib/redirects';
 import { rootMetadata } from '../lib/site-metadata';
@@ -18,6 +19,40 @@ import routeBaseline from './fixtures/pre-rebrand-routes.json';
 
 const root = path.join(__dirname, '..');
 const read = (file: string) => fs.readFileSync(path.join(root, file), 'utf8');
+
+test('table of contents decodes heading entities without a browser', () => {
+  expect(decodeEntities('Power &amp; output &#38; &#x26; &unknown;')).toBe(
+    'Power & output & & &unknown;',
+  );
+});
+
+test('the AirPods image credit includes its source, licence and modifications', () => {
+  const footer = read('components/Footer.tsx');
+  expect(footer).toContain('Fifth-generation_AirPods_in_their_charging_case.jpg');
+  expect(footer).toContain('Cheeseburgahhh');
+  expect(footer).toContain('https://creativecommons.org/licenses/by-sa/4.0/');
+  expect(footer).toContain('resized and converted to WebP');
+});
+
+test('review articles retain independent power measurements without naming the source', () => {
+  const posts = path.join(root, 'posts');
+  for (const category of fs.readdirSync(posts, { withFileTypes: true })) {
+    if (!category.isDirectory()) continue;
+    const directory = path.join(posts, category.name);
+    for (const file of fs.readdirSync(directory).filter((entry) => entry.endsWith('.md'))) {
+      expect(
+        fs.readFileSync(path.join(directory, file), 'utf8'),
+        `${category.name}/${file}`,
+      ).not.toMatch(/solar\s*lab|thesolarlab\.com/i);
+    }
+  }
+  const s2000 = read('posts/portable-power-stations/anker_solix_s2000.md');
+  expect(s2000).toContain('about 6W with the AC inverter on and no load');
+  expect(s2000).toContain('not a measured continuous refrigerator run');
+  expect(read('posts/portable-power-stations/ecoflow_trail_300_dc.md')).toContain(
+    'DC-only standby, not an AC-inverter measurement',
+  );
+});
 
 function sourcePost(category: string, slug: string) {
   return matter(read(`posts/${category}/${slug}.md`));
@@ -187,7 +222,7 @@ test('review biographies stay generic while bodies keep source distinctions', as
     {
       slug: 'ecoflow_delta_3_1000_air',
       category: 'portable-power-stations',
-      body: ["The Solar Lab's independent measurements", 'The Solar Lab measured 88% overall efficiency'],
+      body: ['independent measurements', 'An independent tester measured 88% overall efficiency'],
     },
     {
       slug: 'pecron_e300lfp',
@@ -212,7 +247,7 @@ test('review biographies stay generic while bodies keep source distinctions', as
     {
       slug: 'anker_solix_s2000',
       category: 'portable-power-stations',
-      body: ['not an independent laboratory result'],
+      body: ['not our own testing'],
     },
     {
       slug: 'samsung_s95h_oled',

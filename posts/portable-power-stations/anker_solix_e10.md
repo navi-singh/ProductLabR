@@ -174,6 +174,8 @@ A 5-ton central AC unit (approximately 20,000W startup, 5,000W running) falls wi
 
 ### Efficiency and runtime
 
+An independent tester reported an idle draw of about 40W, without detailing every output setting for that measurement. At a constant rate, that is approximately 960Wh per day before appliances draw energy.
+
 At 87% efficiency, each 6,144Wh battery module provides approximately 5,345Wh of usable energy. Two batteries provide approximately 10,690Wh usable from the 12.2kWh total.
 
 With a typical home's essential circuits drawing approximately 600W on average, the starter configuration runs for approximately 17.8 hours.

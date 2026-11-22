@@ -8,6 +8,7 @@ features:
   - "van-life"
   - "cpap"
 specs:
+  Independent Idle Draw: "About 10W with AC inverter on; independent testing"
   Battery Capacity: "1,008Wh LFP (typical)"
   Inverter Power: "800W continuous, 1,000W max; 1,440W in bypass (no separate surge figure published)"
   AC Ports: "4 x AC output (US/JP), 1 x AC input"
@@ -209,6 +210,10 @@ and backs the unit with a default five-year warranty. The one asterisk: the
 retractable cable module is explicitly excluded from that five-year coverage, so the
 part most likely to see mechanical wear is also the part with the shortest
 guarantee.
+
+### Idle drain
+
+An independent tester measured approximately 10W with the AC inverter on and no active load. It estimates about four days of no-load runtime; an appliance cycling on and off will use additional energy.
 
 ## Expandability and Software
 

@@ -18,7 +18,7 @@ specs:
   Connectivity: "EcoFlow app over Wi-Fi or Bluetooth"
   Expansion: "Not supported"
   Alternator Charging: "Compatible with EcoFlow 500W and 800W Alternator Chargers"
-  Independent Efficiency Test: "88% reported by The Solar Lab"
+  Independent Efficiency Test: "88% reported by an independent tester"
   Independent Idle Draw Test: "Approximately 14W with inverter and screen on"
   Launch Status: "No separate official DELTA 3 1000 Air launch date published by EcoFlow; the standard DELTA 3 was scheduled for November 1, 2024"
 pros:
@@ -26,7 +26,7 @@ pros:
   - "500W inverter is well matched to a computer, router, refrigerator cycling load, or single appliance"
   - "500W solar input and 650W AC input make the small station practical to recharge"
   - "10ms UPS mode and charging under load suit unstable-grid backup"
-  - "88% measured efficiency (The Solar Lab) is strong for a compact station"
+  - "88% measured efficiency (an independent tester) is strong for a compact station"
   - "Wi-Fi and Bluetooth app control add monitoring without requiring a large feature set"
   - "Compatibility with EcoFlow's 500W and 800W Alternator Chargers helps vehicle users"
 cons:
@@ -36,7 +36,7 @@ cons:
   - "14W measured idle draw is high when the inverter and screen are left on"
   - "Charging and output at the same time can be noticeably loud"
   - "EcoFlow does not publish a separate official product page or launch date for this Air variant"
-price: "The Solar Lab reported $293 with its discount code; EcoFlow's current US catalog does not list a price for this Air variant"
+price: "$293 previously reported as a promotional price; EcoFlow's current US catalog does not list a price for this Air variant"
 retailerLinks:
   EcoFlow: "https://www.ecoflow.com/us/delta-3-series-portable-power-station"
   Amazon: "https://www.amazon.com/s?k=EcoFlow+DELTA+3+1000+Air"
@@ -95,7 +95,7 @@ The EcoFlow DELTA 3 1000 Air is easiest to understand as a large battery attache
 
 The trade is sensible if the job is keeping one important load alive: a router and modem, a desktop computer, a refrigerator during cycling, a CPAP machine after compatibility testing, or a modest camping setup. It is frustrating if the buyer expects a general-purpose station with several outlets, USB-C laptop charging, a 12V socket, or a path to more battery capacity. The Air has none of those extras.
 
-Our verdict draws on our analysis of EcoFlow's published specifications and The Solar Lab's independent measurements.
+Our verdict draws on our analysis of EcoFlow's published specifications and independent measurements.
 
 The standard DELTA 3 was scheduled for release on November 1, 2024, but EcoFlow's current US catalog and downloads page have no separate product page or launch date for the 1000 Air. That date is context for the family, not the Air's own launch; the Air is a distinct, stripped-down variant.
 
@@ -125,17 +125,17 @@ The 500W continuous inverter is the central constraint. It is enough for a route
 
 The limit is easier to manage when the load is predictable. A computer or network cabinet does not need 1,800W of headroom, and a single low-wattage appliance can run for a useful period from 960Wh. The battery capacity, rather than the output rating, is the reason to choose the Air. Check the wattage of essential devices instead of assuming the DELTA name implies whole-home capability.
 
-The Solar Lab measured 88% overall efficiency, and that independent figure is one of the Air's strongest practical numbers. Higher conversion efficiency means more of the stored energy reaches the connected device instead of disappearing in the inverter and conversion electronics. It does not mean a 960Wh battery will deliver 960Wh at the wall: cables, inverter overhead, temperature, and the load itself still matter.
+An independent tester measured 88% overall efficiency, and that independent figure is one of the Air's strongest practical numbers. Higher conversion efficiency means more of the stored energy reaches the connected device instead of disappearing in the inverter and conversion electronics. It does not mean a 960Wh battery will deliver 960Wh at the wall: cables, inverter overhead, temperature, and the load itself still matter.
 
-The Solar Lab also measured about 14W of idle consumption with the inverter and screen left on. That is high for a compact station. At that rate, leaving the Air powered on with nothing attached can waste a meaningful part of the battery over a day or two. The ownership rule is simple: turn the AC output off when the load is gone, and do not treat the display as a permanent clock.
+An independent tester also measured about 14W of idle consumption with the inverter and screen left on. That is high for a compact station. At that rate, leaving the Air powered on with nothing attached can waste a meaningful part of the battery over a day or two. The ownership rule is simple: turn the AC output off when the load is gone, and do not treat the display as a permanent clock.
 
-The 10ms UPS mode is useful for computers, routers, and networking equipment. In The Solar Lab's runs it switched over reliably for those loads. The station can also charge under load; with a 500W load and AC input connected, total input ran around 1,200W. That can help it recover between short outages on an unstable grid.
+The 10ms UPS mode is useful for computers, routers, and networking equipment. In an independent tester's runs it switched over reliably for those loads. The station can also charge under load; with a 500W load and AC input connected, total input ran around 1,200W. That can help it recover between short outages on an unstable grid.
 
 UPS behavior still depends on the exact device. A 10ms transfer is not a universal medical or data-center certification, and EcoFlow does not publish a compatibility promise for every motor, compressor, NAS, or laboratory instrument. Test the actual computer, router, or CPAP setup before making it the only backup for something safety-critical.
 
 ## Solar, alternator charging, and everyday ownership
 
-The Air accepts up to 500W of solar input, and The Solar Lab clocked a full solar recharge at around two hours in suitable conditions. That is a useful system ceiling for a folding panel or a modest pair of panels, but it is not a weather guarantee. Shade, cloud, panel angle, cable losses, and the battery's state of charge can make the real day much longer.
+The Air accepts up to 500W of solar input, and an independent tester clocked a full solar recharge at around two hours in suitable conditions. That is a useful system ceiling for a folding panel or a modest pair of panels, but it is not a weather guarantee. Shade, cloud, panel angle, cable losses, and the battery's state of charge can make the real day much longer.
 
 ![EcoFlow DELTA 3 1000 Air powering a refrigerator in a kitchen](/images/posts/portable-power-stations/ecoflow_delta_3_1000_air/ecoflow_delta_3_1000_air_angle5.webp)
 
@@ -185,7 +185,7 @@ Usually not. The inverter is rated for 500W continuous output, while space heate
 
 ### Does it have an uninterruptible-power-supply mode?
 
-Yes. The station is specified with 10ms UPS switching, and it behaved reliably with computers, routers, and networking equipment in The Solar Lab's runs. Test the exact equipment before relying on it for a critical application.
+Yes. The station is specified with 10ms UPS switching, and it behaved reliably with computers, routers, and networking equipment in an independent tester's runs. Test the exact equipment before relying on it for a critical application.
 
 ### Can I expand the battery later?
 
@@ -201,20 +201,20 @@ The USB-C port is rated at 18W, which is below the charging requirement of many 
 
 ### Can it charge from solar panels?
 
-Yes. Solar input is rated up to 500W. The Solar Lab clocked roughly two hours for a full solar recharge in suitable conditions; weather, panel size, shade, and wiring can make that substantially longer.
+Yes. Solar input is rated up to 500W. An independent tester clocked roughly two hours for a full solar recharge in suitable conditions; weather, panel size, shade, and wiring can make that substantially longer.
 
 ### Can I charge it from a vehicle?
 
-Yes. The Air works with EcoFlow's 500W and 800W Alternator Chargers, according to The Solar Lab. These are separate accessories with their own installation and vehicle requirements.
+Yes. The Air works with EcoFlow's 500W and 800W Alternator Chargers, according to an independent tester. These are separate accessories with their own installation and vehicle requirements.
 
 ### Does it work while charging?
 
-Yes. In The Solar Lab's runs the Air kept charging while powering a load, including at the 500W inverter limit. That is useful for short outages and unstable grids, but simultaneous charging and output can increase fan noise and should not be assumed to work identically with every input source.
+Yes. In an independent tester's runs the Air kept charging while powering a load, including at the 500W inverter limit. That is useful for short outages and unstable grids, but simultaneous charging and output can increase fan noise and should not be assumed to work identically with every input source.
 
 ### Is it quiet enough for a bedroom?
 
-Don't count on it. The Solar Lab found the Air noticeably loud when charging and outputting at the same time. For overnight use, test it in the intended room and turn off unnecessary output groups.
+Don't count on it. An independent tester found the Air noticeably loud when charging and outputting at the same time. For overnight use, test it in the intended room and turn off unnecessary output groups.
 
 ### What is the $293 price?
 
-That's the deal The Solar Lab listed with its discount code. EcoFlow's current US catalog shows no price for this Air variant, so treat $293 as a dated promotional price, not a permanent list price.
+That was a reported promotional deal. EcoFlow's current US catalog shows no price for this Air variant, so treat $293 as a dated promotional price, not a permanent list price.

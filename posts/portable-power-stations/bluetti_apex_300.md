@@ -157,7 +157,7 @@ At current pricing, building to 20kWh costs roughly $5,000–$6,000 total — si
 
 At 85% efficiency, you lose approximately 415Wh per full cycle to heat — worse than the Bluetti Elite 200 V2 (94%) but competitive with most mid-range units.
 
-The 20W idle draw is excellent for standby.
+An independent tester reported about 20W at idle for one Apex 300 and estimated approximately six days without an appliance load. The source does not detail every enabled output for the idle measurement.
 
 Left on 24/7, the Apex 300 consumes only 480Wh per day from idle — far lower than the OUPES Guardian 6000's 1,800Wh/day idle.
 

@@ -7,6 +7,7 @@ features:
   - "solar"
   - "ups"
 specs:
+  Independent Idle Draw: "About 13.8W with inverter on and no load; independent testing"
   Battery Capacity: "1,024Wh"
   Inverter Power: "2,000W continuous (3,000W peak)"
   AC Recharging: "1,600W maximum; 100% in 49 minutes with UltraFast Charging enabled"
@@ -123,6 +124,10 @@ Solar input is rated at 600W with a 60V maximum, and Anker quotes about 1.8 hour
 The 10ms UPS mode suits a router, modem, small desktop, NAS, or CPAP machine that needs continuity through a brief interruption. It is not a medical-grade or data-center UPS certification. Sensitive equipment can react differently to transfer behavior, and no compatibility list covers every motor, compressor, or laboratory instrument. Test the exact load before making it the only backup for expensive or safety-critical equipment.
 
 Anker rates the pack to retain at least 80% capacity after 4,000 cycles, which it describes as up to a decade of daily use. That is useful for planning, but it is not an independent degradation curve. Battery life depends on temperature, charge limits, storage state, and how often the pack is run hard. Keep firmware current, avoid storing it empty, and follow Anker's temperature guidance: discharge from -4°F to 104°F and charge from 32°F to 104°F.
+
+### Idle drain
+
+An independent tester observed about 13.8W with the inverter on and no load. That is roughly 331Wh over 24 hours at a constant rate, leaving less energy for intermittent appliances.
 
 ## Battery capacity: living without expansion
 

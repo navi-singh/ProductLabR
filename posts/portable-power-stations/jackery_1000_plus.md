@@ -73,7 +73,7 @@ The Jackery Explorer 1000 Plus launched on **August 24, 2023**, according to Jac
 
 It still fits buyers who want a substantial station for a car, garage, or emergency cupboard that can be taken to a campsite when needed. It is less suitable for frequent carrying, and its three AC outlets and basic display reflect its practical 2023 design.
 
-Our verdict draws on our analysis of Jackery's published specifications and SolarLab's independent field testing rather than our own testing. That evidence matters here: SolarLab ran a 45W portable fridge off the unit, pulled up to 180W from two SolarSaga 100 panels in less-than-ideal conditions, and saw a full wall charge in under two hours. Those results make the station more credible than a spec sheet alone, though they don't erase the caveats that matter in real ownership.
+Our verdict draws on our analysis of Jackery's published specifications and independent field testing rather than our own testing. That evidence matters here: an independent tester ran a 45W portable fridge off the unit, pulled up to 180W from two SolarSaga 100 panels in less-than-ideal conditions, and saw a full wall charge in under two hours. Those results make the station more credible than a spec sheet alone, though they don't erase the caveats that matter in real ownership.
 
 ## Design, ports, and setup: practical, with a bare-bones screen
 
@@ -85,9 +85,9 @@ At 32lb (14.5kg), the Explorer 1000 Plus is manageable rather than light. That's
 
 The layout is straightforward: three 120V AC outlets, two USB-C ports rated up to 100W each, two USB-A ports rated up to 18W, and a 12V/10A car port. Three AC sockets will cover a refrigerator, a charger, and a light, but a family running several small appliances will quickly reach for a power strip. The two high-output USB-C ports earn their place over a row of low-wattage phone ports — they charge modern laptops and other USB-C gear without tying up an AC outlet.
 
-SolarLab found the handle comfortable and the enclosure sturdy, while noting that the display covers only the essentials. It shows battery level and input/output activity; consumption history, runtime estimates, and deeper configuration are available in the Jackery app.
+An independent tester found the handle comfortable and the enclosure sturdy, while noting that the display covers only the essentials. It shows battery level and input/output activity; consumption history, runtime estimates, and deeper configuration are available in the Jackery app.
 
-Setup is simple. The station works fine from its local controls, and Wi-Fi or Bluetooth app control adds remote monitoring and settings. SolarLab found the app responsive, with controls for fast or quiet charging plus display brightness and timeout. It's a useful app — just not, on its own, a reason to pick the Jackery over every rival.
+Setup is simple. The station works fine from its local controls, and Wi-Fi or Bluetooth app control adds remote monitoring and settings. An independent tester found the app responsive, with controls for fast or quiet charging plus display brightness and timeout. It's a useful app — just not, on its own, a reason to pick the Jackery over every rival.
 
 ## Battery and charging performance: long-lived cells, quick wall refills
 
@@ -99,13 +99,13 @@ The 1,264.64Wh battery uses LiFePO4 chemistry, and Jackery rates it for 4,000 cy
 
 The 2,000W rated pure-sine inverter is its second major strength. Jackery quotes a 4,000W surge peak, which gives starting headroom for some motors and compressors, but a surge figure is no promise that every high-startup appliance will run. Check both running and starting wattage for a refrigerator, pump, or power tool before you count on it in an outage.
 
-AC charging takes 1.7 hours by Jackery's rating, and SolarLab's under-two-hour wall charge backs that up. That's quick enough for ordinary turnaround between trips, if not as dramatic as the newest stations promising sub-hour charging. We'd call the Explorer 1000 Plus a capable all-rounder rather than a charging-speed specialist.
+AC charging takes 1.7 hours by Jackery's rating, and an independent tester's under-two-hour wall charge backs that up. That's quick enough for ordinary turnaround between trips, if not as dramatic as the newest stations promising sub-hour charging. We'd call the Explorer 1000 Plus a capable all-rounder rather than a charging-speed specialist.
 
-The 800W solar ceiling supports off-grid use. SolarLab's paired 100W panels produced 180W in conditions it called less than ideal, though that result is not a forecast for every roof, campsite, or season. Panel angle, cloud cover, shade, cable losses, and the final charging phase all affect the result. Treat 800W as the input limit, not a daily energy guarantee.
+The 800W solar ceiling supports off-grid use. An independent tester's paired 100W panels produced 180W in conditions it called less than ideal, though that result is not a forecast for every roof, campsite, or season. Panel angle, cloud cover, shade, cable losses, and the final charging phase all affect the result. Treat 800W as the input limit, not a daily energy guarantee.
 
 ## Real-world use: camping, fridges, and backup loads
 
-SolarLab's 45W ICECO portable-fridge run is exactly the use case we'd expect owners to care about. A load in that range is what a car camper wants to run without ice, and it sits far below the inverter ceiling. SolarLab also logged more than 10 hours of LED-light use. Read those as one outlet's observations rather than a universal runtime: a fridge cycles, lights vary in wattage, and inverter losses shrink the energy reaching the outlet.
+An independent tester's 45W ICECO portable-fridge run is exactly the use case we'd expect owners to care about. A load in that range is what a car camper wants to run without ice, and it sits far below the inverter ceiling. An independent tester also logged more than 10 hours of LED-light use. Read those as one outlet's observations rather than a universal runtime: a fridge cycles, lights vary in wattage, and inverter losses shrink the energy reaching the outlet.
 
 At a campsite, the Explorer 1000 Plus strikes the right balance of capacity and output. It handles lights, cameras, laptops, a fridge, and modest countertop appliances without forcing anyone to calculate whether a small power bank will survive the weekend. The tradeoff is that 32lb is still serious kit, so the station belongs near the vehicle or base camp.
 
@@ -153,7 +153,7 @@ The battery is rated at 1,264.64Wh. You'll get less at the AC outlets because th
 
 ### Can it power a refrigerator?
 
-It's a good fit for a compatible refrigerator — SolarLab ran a 45W portable fridge on it without trouble. Check your refrigerator's startup demand and try the exact model if it's essential during an outage.
+It's a good fit for a compatible refrigerator — an independent tester ran a 45W portable fridge on it without trouble. Check your refrigerator's startup demand and try the exact model if it's essential during an outage.
 
 ### Can it run a microwave?
 
@@ -161,11 +161,11 @@ The 2,000W rated inverter gives it a reasonable chance with many countertop micr
 
 ### How long does AC charging take?
 
-Jackery rates it at 1.7 hours, and SolarLab's full wall charge in under two hours lines up with that figure.
+Jackery rates it at 1.7 hours, and an independent tester's full wall charge in under two hours lines up with that figure.
 
 ### How useful is the 800W solar input?
 
-Very — it's a strong replenishment ceiling for a 1kWh-class unit. SolarLab's two 100W panels produced 180W in less-than-ideal conditions, but real-world input varies with sun, shade, temperature, panel orientation, and wiring.
+Very — it's a strong replenishment ceiling for a 1kWh-class unit. An independent tester's two 100W panels produced 180W in less-than-ideal conditions, but real-world input varies with sun, shade, temperature, panel orientation, and wiring.
 
 ### Can the capacity really reach 5,000Wh?
 
@@ -177,7 +177,7 @@ It has a bypass mode, but bypass operation isn't automatically equivalent to a d
 
 ### Is the Jackery app required?
 
-No. Local controls handle basic operation, while Wi-Fi or Bluetooth app access adds remote monitoring and settings. SolarLab found the app responsive and useful for charging-mode and display controls.
+No. Local controls handle basic operation, while Wi-Fi or Bluetooth app access adds remote monitoring and settings. An independent tester found the app responsive and useful for charging-mode and display controls.
 
 ### Is 32lb too heavy for camping?
 
@@ -185,7 +185,7 @@ It's reasonable for car camping and moving between a vehicle and a campsite. It'
 
 ### Does the display show detailed energy history?
 
-No. SolarLab called the display basic — essential input and output information rather than the detailed readouts some app-heavy rivals offer. The phone app gives you more control.
+No. An independent tester called the display basic — essential input and output information rather than the detailed readouts some app-heavy rivals offer. The phone app gives you more control.
 
 ### Should I buy the 1000 Plus in 2026?
 

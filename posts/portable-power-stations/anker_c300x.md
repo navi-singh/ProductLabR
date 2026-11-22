@@ -64,7 +64,7 @@ At 9 pounds and roughly the size of a lunch cooler, the Anker SOLIX C300X is sma
 
 The C300X pairs a 288Wh lithium iron phosphate battery with a 300-watt AC inverter. That is enough to charge laptops, phones, cameras, and drone batteries, run a CPAP or small fan overnight, and keep a router alive through a short outage. It cannot run a refrigerator, microwave, or other high-wattage appliance. With that limit in mind, it is a useful small station, especially at a price that usually lands around $200. Buyers looking for household backup need a larger size class.
 
-Our verdict draws on our analysis of Anker's published specifications and The Solar Lab's independent bench measurements.
+Our verdict draws on our analysis of Anker's published specifications and independent bench measurements.
 
 Anker kept a useful feature set at this price. The C300X has three grounded AC outlets, a 140-watt bidirectional USB-C port, app control, a built-in light, and a one-hour wall recharge, features that would have looked premium two years ago.
 
@@ -72,7 +72,7 @@ Anker kept a useful feature set at this price. The C300X has three grounded AC o
 
 The C300X is a compact upright block with a molded top handle that clears the surrounding shell, leaving room for your fingers. Anker also added strap rings and includes a shoulder strap. Carried on one shoulder, the 9-pound cube swings awkwardly against your hip, so the top handle is usually the better way to move it.
 
-Fit and finish are strong for the price. The two-tone gray shell is dense and rattle-free, the seams are tight, and the unit resembles a scaled-down version of Anker's larger SOLIX stations. The Solar Lab describes it as a purpose-built replacement for the older Anker 525 Power Station. The C300X is slimmer, lighter, and more travel-friendly than the boxy units it succeeds. It still feels like a small version of a full station, rather than a power bank with an inverter added as an afterthought.
+Fit and finish are strong for the price. The two-tone gray shell is dense and rattle-free, the seams are tight, and the unit resembles a scaled-down version of Anker's larger SOLIX stations. An independent tester describes it as a purpose-built replacement for the older Anker 525 Power Station. The C300X is slimmer, lighter, and more travel-friendly than the boxy units it succeeds. It still feels like a small version of a full station, rather than a power bank with an inverter added as an afterthought.
 
 The front panel has a "unibrow" LED light bar across the top, bright enough to light a tent or work area during a blackout while using only about 3 watts. Below it, the status display reports charge percentage, input and output wattage, and a running time-to-empty estimate. The three AC outlets are spaced to fit three wall plugs at once without crowding.
 
@@ -86,11 +86,11 @@ App support is another useful feature at this price. The C300X connects to the A
 
 ## Performance and real-world runtime: small tank, efficient pipe
 
-The 288 watt-hours of stored energy is a modest reserve. Through the inverter, roughly 250 watt-hours reach the AC outlets, consistent with the 87 percent efficiency The Solar Lab measured under a continuous 300-watt load. The station lasted about 50 minutes against a theoretical 57. For a unit this small, 87 percent is a strong result; even large stations are often praised for clearing 80 percent. USB-C output avoids the inverter's conversion loss and preserves more energy.
+The 288 watt-hours of stored energy is a modest reserve. Through the inverter, roughly 250 watt-hours reach the AC outlets, consistent with the 87 percent efficiency an independent tester measured under a continuous 300-watt load. The station lasted about 50 minutes against a theoretical 57. For a unit this small, 87 percent is a strong result; even large stations are often praised for clearing 80 percent. USB-C output avoids the inverter's conversion loss and preserves more energy.
 
 For typical devices, a 60-watt laptop runs roughly four hours from the AC outlet and longer over USB-C. A phone holding about 15 watt-hours can be topped up around a dozen to sixteen times. A 40-watt CPAP without heated humidification should last a full night with some margin. Check your machine's draw and leave the humidifier off, since heating the air can double the load and cut runtime. Camera batteries, drone packs, LED lights, a router, and a small fan are also within its range. That mix makes the C300X useful for keeping personal electronics going while traveling, but not for running a refrigerator or several appliances together. Buyers who need one larger load should check its startup demand as well as its running wattage.
 
-The 300-watt inverter is the practical limit. On The Solar Lab's bench, the C300X tolerated brief pushes slightly above its rating, and sustained loads near 300 watts ran cleanly. It will not start or run appliances that spike well beyond 300 watts, such as kettles, hair dryers, space heaters, and full-size refrigerators. Plan around that number to avoid tripping the inverter. The station suits electronics and small draws measured in tens of watts.
+The 300-watt inverter is the practical limit. On an independent tester's bench, the C300X tolerated brief pushes slightly above its rating, and sustained loads near 300 watts ran cleanly. It will not start or run appliances that spike well beyond 300 watts, such as kettles, hair dryers, space heaters, and full-size refrigerators. Plan around that number to avoid tripping the inverter. The station suits electronics and small draws measured in tens of watts.
 
 ## Everyday use: quiet, bright, and always topped up
 
@@ -132,7 +132,7 @@ Laptops, phones, tablets, cameras, drone batteries, LED lights, fans, routers, a
 
 ### How long does it take to recharge?
 
-About an hour from a standard wall outlet — The Solar Lab clocked a full 0-to-100 percent charge in roughly one hour and eight minutes, close to Anker's rating. A single 100-watt solar panel takes around three hours in good sun. You can also recharge it over the 140-watt USB-C port from a laptop-style charger, though you need a cable rated for that wattage to hit full speed.
+About an hour from a standard wall outlet — an independent tester clocked a full 0-to-100 percent charge in roughly one hour and eight minutes, close to Anker's rating. A single 100-watt solar panel takes around three hours in good sun. You can also recharge it over the 140-watt USB-C port from a laptop-style charger, though you need a cable rated for that wattage to hit full speed.
 
 ### What is the difference between the C300X and the C300 DC?
 

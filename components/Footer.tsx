@@ -102,6 +102,19 @@ export function Footer() {
         </div>
         <div className="mt-10 border-t border-neutral-800 pt-6 text-center text-xs text-neutral-500">
           © {new Date().getFullYear()} Verdict Hound. All rights reserved.
+          <p className="mt-2">
+            <a
+              href="https://commons.wikimedia.org/wiki/File:Fifth-generation_AirPods_in_their_charging_case.jpg"
+              className="underline"
+            >
+              Fifth-generation AirPods photo
+            </a>{' '}
+            by Cheeseburgahhh,{' '}
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/" className="underline">
+              CC BY-SA 4.0
+            </a>
+            ; resized and converted to WebP.
+          </p>
         </div>
       </div>
     </footer>

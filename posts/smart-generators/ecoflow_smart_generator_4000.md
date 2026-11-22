@@ -51,21 +51,21 @@ ratingBreakdown:
 
 ## Introduction: a generator for an EcoFlow system, not a standalone bargain
 
-The EcoFlow Smart Generator 4000 makes the most sense as a backup engine for an EcoFlow power station. Through its dedicated connection to compatible EcoFlow batteries, the power station can request a recharge, start the generator, and stop it once the battery reaches a level you choose. For a solar-heavy setup that needs an automatic fallback, that's a compelling idea. Our verdict draws on our analysis of EcoFlow's published specifications and The Solar Lab's independent testing.
+The EcoFlow Smart Generator 4000 makes the most sense as a backup engine for an EcoFlow power station. Through its dedicated connection to compatible EcoFlow batteries, the power station can request a recharge, start the generator, and stop it once the battery reaches a level you choose. For a solar-heavy setup that needs an automatic fallback, that's a compelling idea. Our verdict draws on our analysis of EcoFlow's published specifications and independent testing.
 
 EcoFlow's US product record dates the Smart Generator 4000 (Dual Fuel) to **June 24, 2024** — the US launch/listing date, not the date of any later independent review. So this is a 2024 design judged in 2026, when newer power stations and ordinary inverter generators give you more alternatives.
 
 Our thesis is narrow. Buy this generator if you already own compatible EcoFlow equipment, need automatic battery replenishment, and can park an 83lb gasoline-and-propane machine outside. Skip it if you want quiet neighborhood backup, a product that ships to California, or the cheapest watts per dollar. The Smart Generator 4000 solves a specific systems problem well, but it carries every compromise of a real combustion engine.
 
-EcoFlow rates it at up to 4,000W with X-Boost, but the same product record lists 3,200W DC output, and The Solar Lab's testing treated 3,200W on gasoline and 2,900W on propane as the practical running figures. Those are the numbers we'd build a load plan around.
+EcoFlow rates it at up to 4,000W with X-Boost, but the same product record lists 3,200W DC output, and independent testing treated 3,200W on gasoline and 2,900W on propane as the practical running figures. Those are the numbers we'd build a load plan around.
 
 ## Design, fuel choices, and setup: flexible, heavy, and engine-first
 
 At 83lb, it's portable only in the qualified sense a large power station is: movable, not casual. The wheels and suitcase-style handle are real improvements over a bare-frame generator, because one person can roll it across a driveway or garage. They don't make it pleasant to lift into a vehicle, carry up steps, or reposition on uneven ground. Decide where it will live before you buy, rather than assuming the handle solves every transport problem.
 
-The dual-fuel design takes gasoline or LPG/propane. You get a 6L gasoline tank, while propane runs from a standard barbecue-style tank and the included hose. Switching fuels took under 30 seconds in The Solar Lab's run. That flexibility pays off in an outage: gasoline is familiar and easy to find in some areas, while propane stores more predictably and proved the better cold-weather fuel.
+The dual-fuel design takes gasoline or LPG/propane. You get a 6L gasoline tank, while propane runs from a standard barbecue-style tank and the included hose. Switching fuels took under 30 seconds in an independent tester's run. That flexibility pays off in an outage: gasoline is familiar and easy to find in some areas, while propane stores more predictably and proved the better cold-weather fuel.
 
-The front panel has standard 120V outlets and a 30-amp receptacle — but per The Solar Lab, it isn't a true 30-amp source in the sense of sustaining 3,600W continuously. Then there's the dedicated EcoFlow power-station connection. That split tells you what it's built for: feeding an EcoFlow battery is the main job, and the front outlets are a secondary convenience.
+The front panel has standard 120V outlets and a 30-amp receptacle — but per an independent tester, it isn't a true 30-amp source in the sense of sustaining 3,600W continuously. Then there's the dedicated EcoFlow power-station connection. That split tells you what it's built for: feeding an EcoFlow battery is the main job, and the front outlets are a secondary convenience.
 
 Starting options are unusually broad: a pull cord, an electric start button, app-based remote start, and Smart Start triggered by a connected power station. Having choices helps when one method is inconvenient, but no number of start modes removes the need for maintenance, safe fuel storage, ventilation, and a sensible outdoor spot. A smart generator is still an engine producing exhaust and heat.
 
@@ -73,11 +73,11 @@ The product is not CARB-approved and cannot be shipped to California. For a buye
 
 ## Real-world performance: automation works, acoustics don't
 
-Automation is the Smart Generator 4000's best feature. In The Solar Lab's testing, it paired successfully with the DELTA Pro 3, DELTA 3 Plus, DELTA 2, and original DELTA Pro. The connected station could request charging, and the app exposed start/stop thresholds, fuel level, and output monitoring. That's the difference between an engine you have to remember to run and a backup component that refills a battery while you're away.
+Automation is the Smart Generator 4000's best feature. In independent testing, it paired successfully with the DELTA Pro 3, DELTA 3 Plus, DELTA 2, and original DELTA Pro. The connected station could request charging, and the app exposed start/stop thresholds, fuel level, and output monitoring. That's the difference between an engine you have to remember to run and a backup component that refills a battery while you're away.
 
 Compatibility isn't perfect, though. The same testing couldn't pair the generator with the DELTA Pro Ultra, even though EcoFlow said the existing adapter should work. Don't buy on the assumption that "EcoFlow" is one universal connector standard. Confirm the exact power-station model, adapter, firmware, and supported automation path before you treat this as hands-free.
 
-Cold weather is the biggest operational caveat. After The Solar Lab froze the unit for 24 hours, gasoline starts were difficult: Smart Start often failed, and manual pull starts took several attempts because the engine has no choke. Propane did better after a few primes and ran consistently. One freeze test doesn't prove every cold start will fail, but it does establish a meaningful risk in exactly the outage conditions where backup power matters most.
+Cold weather is the biggest operational caveat. After an independent tester froze the unit for 24 hours, gasoline starts were difficult: Smart Start often failed, and manual pull starts took several attempts because the engine has no choke. Propane did better after a few primes and ran consistently. One freeze test doesn't prove every cold start will fail, but it does establish a meaningful risk in exactly the outage conditions where backup power matters most.
 
 Noise and vibration are the other hard compromise. It's loud, with substantial vibration — especially in the first 10 minutes after starting. Eco-Mode trimmed the noise somewhat and propane helped, but neither turns it into a quiet, neighbor-friendly appliance. Run it outside, away from living spaces and bedrooms, and factor in cable distance when you pick the spot.
 
@@ -91,7 +91,7 @@ For load planning, stick to the independently measured running figures: 3,200W o
 
 The dedicated 3,200W DC output gives the system an advantage. The generator feeds the battery through EcoFlow's intended path instead of generating AC and converting it inside a power station, losing energy along the way. That can help stretch solar storage through a long storm or a run of poor weather. It matters much less if you only need occasional direct AC power and don't own an EcoFlow station.
 
-The front outlets add flexibility, but running direct loads while charging a battery tripped up prioritization in The Solar Lab's testing and sometimes shut down the output ports. We'd treat it primarily as a battery charger, not a perfect hybrid power center that runs direct loads while charging a station at full speed.
+The front outlets add flexibility, but running direct loads while charging a battery tripped up prioritization in independent testing and sometimes shut down the output ports. We'd treat it primarily as a battery charger, not a perfect hybrid power center that runs direct loads while charging a station at full speed.
 
 ## EcoFlow Smart Generator 4000 vs. the alternatives
 
@@ -127,7 +127,7 @@ Yes. It runs on gasoline or LPG/propane, with a 6L gasoline tank and a propane c
 
 ### How much power does it produce?
 
-Plan around 3,200W on gasoline and 2,900W on propane — the running figures The Solar Lab measured and planned around. EcoFlow rates it at up to 4,000W with X-Boost, but don't treat that as a continuous 4,000W output.
+Plan around 3,200W on gasoline and 2,900W on propane — the running figures an independent tester measured and planned around. EcoFlow rates it at up to 4,000W with X-Boost, but don't treat that as a continuous 4,000W output.
 
 ### Can it start automatically?
 
@@ -135,7 +135,7 @@ Yes, when paired with a compatible EcoFlow power station. It also has a pull cor
 
 ### Does it work with the DELTA Pro Ultra?
 
-Not reliably yet: The Solar Lab's unit failed to pair with the DELTA Pro Ultra even after EcoFlow said the existing adapter should work. Treat DELTA Pro Ultra compatibility as unresolved until EcoFlow confirms the current adapter and firmware path for your setup.
+Not reliably yet: an independent tester's unit failed to pair with the DELTA Pro Ultra even after EcoFlow said the existing adapter should work. Treat DELTA Pro Ultra compatibility as unresolved until EcoFlow confirms the current adapter and firmware path for your setup.
 
 ### Is it quiet enough for residential use?
 
@@ -147,11 +147,11 @@ It weighs 83lb. The wheels and suitcase-style handle make rolling easier, but li
 
 ### Is propane better than gasoline?
 
-It depends. Gasoline is familiar and easy for many owners, while propane stored better and started more reliably in The Solar Lab's extreme-cold test. Having both options is the main advantage.
+It depends. Gasoline is familiar and easy for many owners, while propane stored better and started more reliably in an independent tester's extreme-cold test. Having both options is the main advantage.
 
 ### Can it power appliances directly?
 
-It has 120V outlets and a 30-amp receptacle, but its strongest use is charging a compatible EcoFlow station through the dedicated connection. Direct loads and battery charging competed badly in The Solar Lab's testing, so don't assume both will run at full output together.
+It has 120V outlets and a 30-amp receptacle, but its strongest use is charging a compatible EcoFlow station through the dedicated connection. Direct loads and battery charging competed badly in independent testing, so don't assume both will run at full output together.
 
 ### Can it be shipped to California?
 

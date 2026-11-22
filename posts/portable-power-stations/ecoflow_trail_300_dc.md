@@ -10,6 +10,7 @@ capacityWh: 288
 features:
   - solar
 specs:
+  Independent Idle Consumption: About 2Wh per day with the unit on and no load; independent testing
   Battery Capacity: 288Wh LFP / LiFePO4
   AC Output: None - this is a DC-only unit
   Total DC Output: 300W maximum discharge
@@ -177,6 +178,10 @@ full refill from a compatible panel or a vehicle takes several hours in good con
 USB-C is faster: each port accepts up to 140W in, so a strong USB-C charger can top the
 unit up quicker than the solar ceiling suggests. Buyers planning to rely on solar should
 set expectations accordingly: 110W into 288Wh is a leisurely charge, not a fast one.
+
+### Idle drain
+
+With the unit on and no device drawing power, an independent tester reported approximately 2Wh used over 24 hours. This is DC-only standby, not an AC-inverter measurement; the review also notes a 12-hour automatic shutoff when unattended.
 
 ## Competitive comparison: pay for AC only if you'll use it
 

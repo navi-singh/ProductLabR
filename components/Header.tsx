@@ -23,7 +23,11 @@ export function Header({ posts = [] }: HeaderProps) {
   const [isMobileSearchOpen, setIsMobileSearchOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-primary text-white shadow-[0_1px_12px_rgba(10,37,64,0.16)]">
+    <header
+      data-astryx-theme="neutral"
+      style={{ colorScheme: 'light' }}
+      className="sticky top-0 z-50 border-b border-white/10 bg-primary text-white shadow-[0_1px_12px_rgba(10,37,64,0.16)]"
+    >
       <div className="mx-auto flex max-w-content items-center justify-between gap-5 px-4 py-3 sm:px-6">
         <div className="flex min-w-0 items-center gap-7">
           <Link

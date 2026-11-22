@@ -42,3 +42,5 @@ Edit [`data/category-publication.json`](data/category-publication.json) to set e
 Disabled categories and reviews are removed from navigation, search, sitemaps, and public routes. Their source files remain in the repository. This is a publishing control, not a way to make repository content or previously cached copies private.
 
 Changes take effect when the site is rebuilt and deployed. A push to `main` triggers the GitHub Pages workflow; there is no live admin toggle or per-review setting. Use `npm run build` for static exports so the postbuild step removes unpublished pages before deployment.
+
+The header uses Astryx search and menu controls with its neutral theme scoped to the header. Image credits for the licensed AirPods photo appear in the site footer.

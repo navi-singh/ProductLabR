@@ -61,7 +61,7 @@ authorBio: "The Verdict Hound editorial team covers consumer products and buying
 
 The Anker SOLIX C800X is built for portable use, with a 768Wh LiFePO4 pack, a 1,200W inverter, a 300W solar input, and two detachable camping lights in a 24-pound box. That combination suits a weekend campsite, a road trip, or a short outage where you need to keep essentials running.
 
-Anker's SOLIX listing for the C800X went live on December 30, 2025. At the time of our check, Anker priced the C800X with a 100W solar-panel bundle at $449.99; station-only and promotional prices vary by region and date. Our verdict draws on our analysis of Anker's published specifications and The Solar Lab's independent review.
+Anker's SOLIX listing for the C800X went live on December 30, 2025. At the time of our check, Anker priced the C800X with a 100W solar-panel bundle at $449.99; station-only and promotional prices vary by region and date. Our verdict draws on our analysis of Anker's published specifications and independent review.
 
 Capacity is fixed at 768Wh, even though the inverter can handle larger loads for a short time. That makes the C800X a good fit for laptops, lights, fans, a small cooler, networking gear, and carefully managed CPAP use. A 2,000Wh-class station is a better choice for running a refrigerator or cooking appliance through a long outage.
 
@@ -83,7 +83,7 @@ At a more representative 60W laptop load, raw capacity works out to roughly 12.8
 
 That makes the C800X a good match for steady, modest loads. A router, a few LED lamps, phones, and a laptop can cover a workday or an evening. A 12V cooler runs for a useful stretch, though compressor cycling, ambient temperature, and insulation decide whether that's one night or longer. A CPAP may make it through the night, but humidifier and heated-tube settings can raise consumption substantially — check your machine's wattage before relying on it.
 
-Charging is where the independent numbers land. The Solar Lab clocked a full AC recharge in 58 minutes from the 750W input, and its 300W solar setup refilled the station in a little over two hours under favorable conditions. Treat those as strong reference points, not a guarantee for every outlet, panel, temperature, or sun angle. Add the 300W solar ceiling and the 3,000-cycle LiFePO4 rating and you have a genuinely good camping package: one sunny afternoon can restore much of the pack, though a 100W bundle panel will naturally take longer than the 300W maximum.
+Charging is where the independent numbers land. An independent tester clocked a full AC recharge in 58 minutes from the 750W input, and its 300W solar setup refilled the station in a little over two hours under favorable conditions. Treat those as strong reference points, not a guarantee for every outlet, panel, temperature, or sun angle. Add the 300W solar ceiling and the 3,000-cycle LiFePO4 rating and you have a genuinely good camping package: one sunny afternoon can restore much of the pack, though a 100W bundle panel will naturally take longer than the 300W maximum.
 
 ## Charging, app control, and ownership limits
 
@@ -137,7 +137,7 @@ Often, yes, depending on the machine and settings. Heated humidification and hea
 
 ### How long does it take to charge?
 
-The Solar Lab measured 58 minutes for a full AC recharge from the 750W input. Solar input tops out at 300W. Wall and solar times vary with temperature, state of charge, panel output, and charging mode.
+An independent tester measured 58 minutes for a full AC recharge from the 750W input. Solar input tops out at 300W. Wall and solar times vary with temperature, state of charge, panel output, and charging mode.
 
 ### Is the C800X expandable?
 

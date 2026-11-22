@@ -11,6 +11,7 @@ features:
   - 30a-rv
   - 240v
 specs:
+  Independent Idle Draw: "About 20.5W with AC inverter on and no load; independent testing"
   Battery Capacity: '3,072Wh LiFePO4 (expandable to 12,288Wh with 3 x BP3000)'
   Inverter Power: '3,600W continuous (7,200W surge)'
   AC Output: '4 x 1,800W 120V outlets, 1 x 3,600W 30A TT-30R (120V)'
@@ -193,6 +194,10 @@ to, not a seamless UPS for a desktop or a NAS. Second, the 240V capability is re
 conditional: it requires pairing two F3000 units, which Anker describes as plug-and-play
 with no electrician needed. That unlocks 240V appliances and higher combined output, but
 it doubles the purchase.
+
+### Idle drain
+
+An independent tester calculated approximately 20.5W with only the AC inverter on and no load. At a constant rate, that is about 492Wh per day before connected appliances consume power.
 
 ## Compared with rivals: the DELTA 3 Ultra is nearly a twin
 

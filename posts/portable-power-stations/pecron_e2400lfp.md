@@ -6,6 +6,7 @@ category: "portable-power-stations"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."
 specs:
+  Independent Idle Draw: "About 13.6W with AC inverter on; independent testing"
   Battery Capacity: "2,048Wh LiFePO4 (51.2V/40Ah)"
   Inverter Output: "2,400W continuous pure sine wave"
   Surge Rating: "4,000W brief surge (Pecron claim)"
@@ -81,7 +82,7 @@ gallery:
 
 The Pecron E2400LFP combines a 2,048Wh LiFePO4 battery, a 2,400W inverter, fast AC charging, and an 800W solar ceiling. It can cover a campsite, worksite, short outage, and many charging needs without a second battery bank. Its heavy-load behavior does not always match the headline ratings.
 
-Pecron's storefront dates the product record to August 25, 2025, making the E2400 a 2025 product. It remains relevant in 2026 if its strengths outweigh its shortcomings. Our verdict draws on our analysis of Pecron's published specifications, The Solar Lab's independent measurements, and owner reports.
+Pecron's storefront dates the product record to August 25, 2025, making the E2400 a 2025 product. It remains relevant in 2026 if its strengths outweigh its shortcomings. Our verdict draws on our analysis of Pecron's published specifications, independent measurements, and owner reports.
 
 The E2400 is a budget workhorse with a large battery and front-facing outputs, though some details make ownership less convenient than the headline specs suggest. At a sensible price, it can be worthwhile. Buyers expecting a smooth, carefree 3kW inverter experience may overestimate it.
 
@@ -109,7 +110,7 @@ The battery is the E2400's strongest feature. Pecron rates it at 2,048Wh with a 
 
 *Pecron product page (Manufacturer product image)*
 
-Pecron rates 1,800W AC charging and a full charge in 1.5 hours. The Solar Lab measured about 1 hour and 21 minutes from a drained battery, a strong result for a 2kWh unit. That charging speed makes the E2400 more useful for work than a slower battery bank.
+Pecron rates 1,800W AC charging and a full charge in 1.5 hours. An independent tester measured about 1 hour and 21 minutes from a drained battery, a strong result for a 2kWh unit. That charging speed makes the E2400 more useful for work than a slower battery bank.
 
 The 800W solar ceiling can support daytime charging, though the input uses a proprietary 700W plug plus an MC3 port for 100W. Building an array means working around Pecron's connectors. Consider whether that product-specific setup fits your solar plans.
 
@@ -119,17 +120,17 @@ Confirm the exact battery model, cabling, and compatibility with Pecron's curren
 
 ## Performance under load: where the E2400 overheats
 
-Pecron rates the inverter at 2,400W continuous with a 4,000W surge. The Solar Lab's runs exposed the limits: with a 2,275W load, the battery lasted about 36 minutes before overheating and shutting off. A second run reached 40.5 minutes with 75% efficiency. That efficiency is respectable, but the E2400 is not forgiving when asked to run near its limit for a sustained period.
+Pecron rates the inverter at 2,400W continuous with a 4,000W surge. An independent tester's runs exposed the limits: with a 2,275W load, the battery lasted about 36 minutes before overheating and shutting off. A second run reached 40.5 minutes with 75% efficiency. That efficiency is respectable, but the E2400 is not forgiving when asked to run near its limit for a sustained period.
 
 ![Pecron E2400LFP stacked on two expansion batteries from the front](/images/posts/portable-power-stations/pecron_e2400lfp/pecron_e2400lfp_angle4.webp)
 
 *Pecron product page (Manufacturer product image)*
 
-The E2400 struggles thermally under sustained heavy demand. The Solar Lab recorded overheating when the battery was low, with the fans running hard as the inverter maintained output. A station may be expected to handle a serious appliance load without stopping mid-task, but the E2400 does not offer that confidence near the top of its rating.
+The E2400 struggles thermally under sustained heavy demand. An independent tester recorded overheating when the battery was low, with the fans running hard as the inverter maintained output. A station may be expected to handle a serious appliance load without stopping mid-task, but the E2400 does not offer that confidence near the top of its rating.
 
-The 4,000W surge figure warrants caution. A rating does not prove the station can start a difficult refrigerator, compressor, pump, or tool. In The Solar Lab's run, the station struggled under a load close to the continuous ceiling. The E2400 is better suited to managed loads than full-throttle inverter use.
+The 4,000W surge figure warrants caution. A rating does not prove the station can start a difficult refrigerator, compressor, pump, or tool. In an independent tester's run, the station struggled under a load close to the continuous ceiling. The E2400 is better suited to managed loads than full-throttle inverter use.
 
-Idle consumption is a secondary concern. With the AC inverter on, The Solar Lab measured about 16% battery loss over 24 hours, or roughly 13.6W of idle draw. That may matter if you leave the station powered in a cabin, van, or overnight backup setup, a cost Pecron does not clearly state.
+Idle consumption is a secondary concern. With the AC inverter on, an independent tester observed the charge fall from 98% to 82% over 24 hours, estimating roughly 13.6W of idle draw. That matters if you leave the station powered in a cabin, van, or overnight backup setup.
 
 The E2400 is better suited to planned use than to always-on backup. Run a few devices, recharge from the wall or solar array, and switch the station off when the job is done. It is less convincing if you need it to sit idle with the inverter active and then take on a heavy load without thermal problems.
 
@@ -183,7 +184,7 @@ Treat it as a rating, not a promise. The E2400's real-world behavior under heavy
 
 ### How fast does it charge from AC?
 
-Fast. Pecron rates 1,800W AC charging and a full charge in 1.5 hours, and The Solar Lab measured about 1 hour and 21 minutes — strong for a 2,048Wh station and one of the E2400's most convincing features.
+Fast. Pecron rates 1,800W AC charging and a full charge in 1.5 hours, and an independent tester measured about 1 hour and 21 minutes — strong for a 2,048Wh station and one of the E2400's most convincing features.
 
 ### How much solar can it accept?
 

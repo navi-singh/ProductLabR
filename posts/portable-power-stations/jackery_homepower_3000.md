@@ -9,6 +9,7 @@ features:
   - "cpap"
   - "solar-kit"
 specs:
+  Independent Idle Draw: "About 8W; independent testing"
   Battery Capacity: "3,072Wh LiFePO4 (60Ah/51.2V, not expandable)"
   Inverter Power: "3,600W continuous (7,200W surge peak)"
   AC Output: "4 x 120V/20A outlets plus 1 x 120V/30A outlet"
@@ -181,6 +182,10 @@ failure mode, and a unit you can charge and forget for a year addresses it direc
 Paired with a manual transfer switch, the HomePower 3000 can also feed up to six
 essential home circuits, moving it from a plug-in appliance toward a semi-permanent
 backup fixture.
+
+### Idle drain
+
+An independent tester reported an idle draw of about 8W. At that rate the station itself uses roughly 192Wh per day; appliance consumption, settings, and operating conditions change total runtime.
 
 ## How it compares: EcoFlow is the one to beat
 

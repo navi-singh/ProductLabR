@@ -122,6 +122,10 @@ With an 800W+ solar array, a full recharge on a single sunny day is realistic. C
 
 *Capacity scales by docking extra batteries to the rear expansion ports; EcoFlow rates the full stack at up to 48kWh. Image: EcoFlow.*
 
+### Independent load test
+
+An independent tester reported 60 minutes at a sustained 3,650W load and calculated approximately 89% efficiency. A cycling refrigerator or a different load will have a different runtime.
+
 ## Competitive analysis: how it compares
 
 There are several strong high-capacity stations, but the Delta Pro 3 stands out on power delivery, charging speed and smart integration:

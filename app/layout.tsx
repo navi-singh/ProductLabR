@@ -9,6 +9,7 @@ import { CookieConsent } from '@/components/CookieConsent';
 import { rootMetadata } from '@/lib/site-metadata';
 import { SITE_URL } from '@/lib/site-url';
 import getPostMetadata from '@/components/getPostMetadata';
+import '../styles/layers.css';
 import '../styles/global.css';
 
 const inter = Inter({

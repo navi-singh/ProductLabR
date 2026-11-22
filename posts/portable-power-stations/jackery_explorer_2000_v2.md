@@ -7,6 +7,7 @@ features:
   - "solar"
   - "cpap"
 specs:
+  Independent Idle Draw: "About 17W with inverter on and no load; independent testing"
   Battery Capacity: "2,042Wh LiFePO4 (not expandable)"
   Inverter Power: "2,200W continuous (4,000W surge)"
   AC Output: "3 x 120V outlets"
@@ -186,6 +187,10 @@ Jackery rates the v2 to hold approximately 95% of its charge after twelve months
 storage. Backup power that has silently drained itself to nothing by the time you need
 it is a well-known frustration, and a pack you can charge and genuinely forget about
 for a year is worth something.
+
+### Idle drain
+
+An independent tester reported approximately 17W at idle and roughly five days from a full charge with the inverter on and no load connected. Appliance use reduces that duration.
 
 ## Competitive comparison: lighter, but out-specced
 

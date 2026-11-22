@@ -164,6 +164,10 @@ With 1,400W of panels connected, actual input in solid sun should be around 1,18
 
 Under those conditions, a full solar recharge from 20% takes about 2.8 hours.
 
+### Idle drain
+
+An independent tester measured about 24W at idle with both inverters active and 22W with the 30A side switched off. The difference matters when comparing standby figures: the same unit can draw different amounts depending on which outputs are enabled.
+
 ## Competitive comparison: how it stacks up
 
 ### vs. Jackery HomePower 3600 Plus ($1,699)

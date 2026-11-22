@@ -75,10 +75,8 @@ class. Still, it is too heavy for carefree transport and too small for a multi-d
 whole-home plan. Given the uncertainty around its current support, a newer model with a
 live product page may be worth more than a nominal bargain.
 
-Our verdict draws on our analysis of Anker's published specifications and support
-documentation rather than our own testing. Nobody has published a trustworthy independent
-capacity or noise measurement for the exact F1500, so treat every runtime figure below as
-an estimate, not a result.
+Our verdict draws on Anker's published specifications and support documentation, along with
+independent testing, rather than our own testing.
 
 ## Design and build: dense, but 55lb redefines portable
 
@@ -112,9 +110,11 @@ description is not.
 ## Performance and charging: built for essentials, not electric heat
 
 The F1500's 1,536Wh rating describes battery-side energy. AC devices receive less
-because the inverter uses energy to convert the pack's DC power to household AC. No
-independent discharge result is available for the exact F1500, so leave a margin rather
-than treating 1,536Wh as wall-outlet capacity. A 100W average load does not
+because the inverter uses energy to convert the pack's DC power to household AC.
+An independent tester ran a
+1,585W load for 42 minutes and calculated about 73% efficiency in that test. Efficiency
+varies with load and conditions, so leave a margin rather than treating 1,536Wh as
+wall-outlet capacity. A 100W average load does not
 automatically run for 15.36 hours. A cycling load such as a refrigerator also cannot be
 predicted accurately from its nameplate alone.
 
@@ -132,7 +132,8 @@ reduce real input. Size the array for local weather and use the manual's electri
 window rather than simply buying panels that total 600W on their boxes.
 
 For mains charging, Anker rates roughly 0–80% in 1.4 hours under its own charging
-conditions; no independent test has confirmed that figure. It still indicates how the
+conditions. An independent tester separately reported about 1 hour 50 minutes from empty to full
+at a 1,000W AC input. That still indicates how the
 station could fit into intermittent outages: regaining most of its charge during a
 short period of grid availability is easier than waiting overnight.
 

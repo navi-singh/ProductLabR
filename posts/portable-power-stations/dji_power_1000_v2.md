@@ -8,6 +8,7 @@ features:
   - "solar"
   - "van-life"
 specs:
+  Independent Idle Draw: "About 18W; independent testing"
   Battery Capacity: "1,024Wh LFP"
   Continuous Output: "2,600W"
   AC Outlets: "4 x AC"
@@ -123,7 +124,7 @@ DJI specifies a 0.01-second UPS transition when the station is powered and conne
 
 Noise is another strength. DJI lists a 26dB measurement in standard recharge mode, and independent coverage consistently calls the station unusually quiet in ordinary use. The fans can become audible under sustained heavy load, as they must to move heat, but quiet baseline operation matters when the station is beside a microphone, a bed, or a campsite.
 
-Efficiency is less exceptional. DroneXL measured roughly 80% efficiency at about 195W output — respectable for this class, but not a reason to buy the DJI over every rival. Low-load operation also has an idle draw, so leaving AC output enabled for days wastes energy even when the connected devices barely consume anything.
+Efficiency is less exceptional. DroneXL measured roughly 80% efficiency at about 195W output — respectable for this class, but not a reason to buy the DJI over every rival. An independent tester reported around 18W of idle consumption, though it does not specify all port settings or whether an expansion battery was connected for that measurement. That baseline matters when a load cycles on and off.
 
 ## Solar, drones, and expansion: powerful but proprietary
 

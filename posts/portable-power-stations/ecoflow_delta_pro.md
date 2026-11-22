@@ -7,6 +7,7 @@ author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."
 
 specs:
+  Independent Idle Draw: "About 21W; independent testing"
   Battery Capacity: "3,600Wh LiFePO4"
   Inverter Output: "3,600W continuous, 7,200W surge"
   X-Boost: "Up to 4,500W (EcoFlow claim)"
@@ -133,6 +134,10 @@ This matters for home backup. A refrigerator may run comfortably once its compre
 EcoFlow positions the DELTA Pro as an emergency backup system. Its approximately 20ms EPS transfer specification can keep many household electronics powered when the grid drops, but it does not guarantee zero interruption and is not a substitute for a certified medical UPS. Test computers, network equipment, and sensitive devices in the configuration you intend to rely on.
 
 TechRadar, PCMag, and Tom's Guide share our view of the tradeoff: the DELTA Pro supplies unusually high output and capacity for a consumer station, but its weight and price make it equipment for planned deployment. That assessment is about use cases, not a promise that every appliance will run for a fixed number of hours.
+
+### Idle drain
+
+In an independent retest, the original DELTA Pro drew about 21W at idle. That is approximately 504Wh over 24 hours if the draw remains constant, before any appliance uses energy.
 
 ## Expansion and home backup: a platform that grows, at a price
 

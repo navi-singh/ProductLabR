@@ -88,7 +88,7 @@ The Pecron E1000LFP pairs a 1,024Wh LiFePO4 pack and 1,800W pure-sine inverter w
 
 Pecron's product record is dated November 12, 2024, and no earlier launch event is on file, so this is a listing date rather than a formal announcement. The E1000LFP remains relevant in 2026 because Pecron's store lists the base unit at $399; solar-panel bundles cost more. Check the current price before ordering rather than relying on older promotions.
 
-Our verdict draws on Pecron's published specifications, the Solar Lab's independent measurements, and owner reports. The E1000LFP is a strong budget choice for camping, vehicle-based work, and short outages where several devices need power. Its idle draw makes it less suitable for always-on backup or as a substitute for a dedicated UPS.
+Our verdict draws on Pecron's published specifications, independent measurements, and owner reports. The E1000LFP is a strong budget choice for camping, vehicle-based work, and short outages where several devices need power. Its idle draw makes it less suitable for always-on backup or as a substitute for a dedicated UPS.
 
 ## Design and ports: five outlets is the headline
 
@@ -110,7 +110,7 @@ Owners describe the protective outlet flaps as flimsy, and the station has no bu
 
 ## Performance and charging: fast to fill, short on surge
 
-Pecron rates the inverter at 1,800W with a 3,000W surge figure. In the Solar Lab's independent test, the station sustained a 1,556W load and delivered about 84% efficiency. That is a respectable result for a compact station, but it means the usable energy from the 1,024Wh pack will be materially below the nameplate once inverter losses and the station's own consumption are included.
+Pecron rates the inverter at 1,800W with a 3,000W surge figure. In independent test, the station sustained a 1,556W load and delivered about 84% efficiency. That is a respectable result for a compact station, but it means the usable energy from the 1,024Wh pack will be materially below the nameplate once inverter losses and the station's own consumption are included.
 
 ![Pecron E1000LFP shown with two folding solar panels behind it](/images/posts/portable-power-stations/pecron_e1000lfp_power_station/pecron_e1000lfp_power_station_angle3.webp)
 
@@ -118,7 +118,7 @@ Pecron rates the inverter at 1,800W with a 3,000W surge figure. In the Solar Lab
 
 The surge rating needs caution. In the same run, a 2,200W load lasted about five seconds before the unit shut down. That is some headroom above 1,800W, but not a guarantee that a 3,000W motor-starting event will succeed. It should run ordinary refrigerators, small kitchen appliances, CPAP machines, and many tools. Check high-startup appliances rather than relying on the headline surge number.
 
-Charging is the E1000LFP's strongest technical story. AC input is 1,000W, and Pecron rates it at 80% in one hour. Solar input tops out at 600W, which is unusually generous for a 1,024Wh station and makes a properly sized panel array useful for daytime replenishment. The Solar Lab's run completed a full AC charge in almost exactly one hour, beating Pecron's own 1.3-hour full-charge estimate. Pass-through charging also worked, allowing the station to charge while powering connected equipment.
+Charging is the E1000LFP's strongest technical story. AC input is 1,000W, and Pecron rates it at 80% in one hour. Solar input tops out at 600W, which is unusually generous for a 1,024Wh station and makes a properly sized panel array useful for daytime replenishment. An independent tester's run completed a full AC charge in almost exactly one hour, beating Pecron's own 1.3-hour full-charge estimate. Pass-through charging also worked, allowing the station to charge while powering connected equipment.
 
 Idle consumption is the trade-off. With the AC inverter on and no load attached, the battery fell from 87% to 45% over 24 hours, roughly 430Wh or 18W. With the DC side active, consumption was about 9.5W over 24 hours. This is less of a concern when the inverter runs only as needed, but it makes the unit a poor fit for backup that sits ready all week. Turn it off when finished.
 

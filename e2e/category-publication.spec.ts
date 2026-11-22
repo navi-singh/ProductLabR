@@ -59,7 +59,7 @@ test('search and the review archive exclude unpublished categories', async ({ pa
       visible ? 1 : 0,
     );
   }
-  const archiveSearch = page.getByRole('searchbox', { name: 'Search reviews', exact: true });
+  const archiveSearch = page.locator('#reviews-search');
   await archiveSearch.fill('DJI Osmo Pocket 3');
   await expect(page.locator('a[href*="/articles/dji_osmo_pocket_3"]')).toHaveCount(
     isCategoryPublished('cameras') ? 1 : 0,
@@ -67,6 +67,36 @@ test('search and the review archive exclude unpublished categories', async ({ pa
   await archiveSearch.fill('DJI Osmo Action 6');
   await expect(page.locator('a[href*="/articles/dji_osmo_action_6"]')).toHaveCount(
     isCategoryPublished('action-cameras') ? 1 : 0,
+  );
+});
+
+test('header search supports keyboard navigation and dismissal', async ({ page }) => {
+  test.skip(!isCategoryPublished('action-cameras'), 'Action cameras are unpublished');
+  await page.goto('./');
+  if (test.info().project.name === 'mobile') {
+    await page.getByRole('button', { name: 'Search reviews', exact: true }).click();
+  }
+  const header = page.locator('header');
+  const search = header.locator('input[placeholder="Search reviews..."]:visible');
+  await search.fill('DJI Osmo Action 6');
+  const result = header.locator('a[href*="/articles/dji_osmo_action_6"]');
+  await expect(result).toBeVisible();
+  await search.press('ArrowDown');
+  await expect(result).toBeFocused();
+  await page.keyboard.press('Escape');
+  await expect(search).toBeFocused();
+  await expect(result).toHaveCount(0);
+  await search.fill('no-such-product-xyz');
+  await expect(header.getByRole('status').filter({ hasText: 'No results' })).toBeVisible();
+});
+
+test('desktop category menu exposes navigable links', async ({ page }) => {
+  test.skip(test.info().project.name === 'mobile', 'Desktop navigation only');
+  await page.goto('./');
+  await page.getByRole('button', { name: 'All Categories' }).click();
+  await expect(page.getByRole('menuitem', { name: 'Headphones' })).toHaveAttribute(
+    'href',
+    /\/best\/headphones\/?$/,
   );
 });
 

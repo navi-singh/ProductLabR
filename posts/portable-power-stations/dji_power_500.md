@@ -143,6 +143,10 @@ it to accept add-on batteries. Treat it as a fixed-capacity field station rather
 expandable backup system, and verify with DJI if either capability is central to your
 plan.
 
+### Independent load test
+
+An independent tester ran a 905W load for about 27 minutes and calculated 79% efficiency. This high-load result does not predict refrigerator runtime, which depends on compressor cycling and idle draw.
+
 ## Competitive Comparison
 
 **vs. DJI Power 2000 ($1,299, 2,048Wh).** DJI's own larger station is the natural

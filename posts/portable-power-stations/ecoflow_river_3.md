@@ -90,9 +90,9 @@ The EcoFlow RIVER 3 is a compact device battery with an AC inverter, not a minia
 
 EcoFlow announced the RIVER 3 Series on September 3, 2024, and put the RIVER 3 on sale from September 10, 2024. In 2026, that makes it an older entry-level model, but its small size and LiFePO4 chemistry still give it a clear use case.
 
-The RIVER 3 works best as a quick-to-recharge reserve for low-wattage essentials. The series uses EcoFlow's X-GaNPower technology, designed to extend runtime for appliances drawing under 100W. Solar Lab measured 83% efficiency at a 273W load and a 58-minute full recharge once the unit was warmed to normal operating temperature. Those are good results for this class, while also showing the limits of a small station.
+The RIVER 3 works best as a quick-to-recharge reserve for low-wattage essentials. The series uses EcoFlow's X-GaNPower technology, designed to extend runtime for appliances drawing under 100W. An independent tester measured 83% efficiency at a 273W load and a 58-minute full recharge once the unit was warmed to normal operating temperature. Those are good results for this class, while also showing the limits of a small station.
 
-Our verdict draws on EcoFlow's published specifications and Solar Lab's independent measurements. Buy it as a carryable reserve for devices, not as appliance backup.
+Our verdict draws on EcoFlow's published specifications and independent measurements. Buy it as a carryable reserve for devices, not as appliance backup.
 
 ## Design, build and everyday carry: a genuine one-hand station
 
@@ -110,7 +110,7 @@ The display and physical controls keep basic operation understandable: turn on t
 
 ## Performance and charging: fast refills, firm limits
 
-The RIVER 3 stores 245Wh, but the energy available to an AC appliance is lower after inverter and system losses. Solar Lab ran a 273W load for 45 minutes, which works out to roughly 83% efficiency. That's a respectable result for a small station, and it gives a more useful picture than treating 245Wh as a promise of 245 watt-hours at the wall outlet.
+The RIVER 3 stores 245Wh, but the energy available to an AC appliance is lower after inverter and system losses. An independent tester ran a 273W load for 45 minutes, which works out to roughly 83% efficiency. That's a respectable result for a small station, and it gives a more useful picture than treating 245Wh as a promise of 245 watt-hours at the wall outlet.
 
 ![EcoFlow RIVER 3 straight front view with display and AC outlet](/images/posts/portable-power-stations/ecoflow_river_3/ecoflow_river_3_angle2.webp)
 
@@ -118,7 +118,7 @@ The RIVER 3 stores 245Wh, but the energy available to an AC appliance is lower a
 
 The 300W inverter is enough for a laptop, monitor, router, camera chargers, lights and many small fans. It isn't enough for most kettles, hair dryers, induction cookers or power tools. EcoFlow rates X-Boost at up to 600W, but don't confuse that with a 600W clean-output inverter. X-Boost manages the load by reducing voltage so some higher-rated resistive appliances can operate at reduced power. A device may run, but not at the performance it gets from a wall outlet. Sensitive electronics should be kept on the normal 300W budget.
 
-Charging is the RIVER 3's strongest practical trait. The 320W AC input is rated for a full charge in under an hour. Solar Lab's first run took about 80 minutes with the station cold, then 58 minutes once it had warmed up. That gap is worth remembering: charge time depends on conditions, and the fastest result is not a universal guarantee.
+Charging is the RIVER 3's strongest practical trait. The 320W AC input is rated for a full charge in under an hour. An independent tester's first run took about 80 minutes with the station cold, then 58 minutes once it had warmed up. That gap is worth remembering: charge time depends on conditions, and the fastest result is not a universal guarantee.
 
 The 110W solar input is well matched to the battery. A compatible folding panel can meaningfully refill a 245Wh pack during a good day, though clouds, panel angle, temperature and cable losses will reduce the harvest. This is a sensible small-camp configuration, not a substitute for a larger solar array.
 
@@ -183,7 +183,7 @@ The regular RIVER 3 is the fixed-capacity model. EcoFlow's expandable option is 
 
 ### How fast does it charge from a wall outlet?
 
-EcoFlow claims under one hour using its AC input. Solar Lab clocked 58 minutes with the unit warmed up, but a cold unit took about 80 minutes on its first attempt.
+EcoFlow claims under one hour using its AC input. An independent tester clocked 58 minutes with the unit warmed up, but a cold unit took about 80 minutes on its first attempt.
 
 ### Is LiFePO4 worth choosing?
 

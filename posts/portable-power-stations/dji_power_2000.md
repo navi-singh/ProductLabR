@@ -7,6 +7,7 @@ features:
   - "cpap"
   - "van-life"
 specs:
+  Independent Idle Draw: "About 17W with AC inverter on; independent testing"
   Battery Capacity: "2,048Wh LFP"
   Inverter Power: "3,000W continuous (no surge figure published by DJI)"
   AC Ports: "4 x AC output, 1 x AC input"
@@ -180,6 +181,10 @@ recharge setup cannot size an array to a published ceiling, and has to work from
 the raw voltage and current limits instead. It is another sign of a spec sheet
 written by a company still adjusting to power-station buyers, who expect a clean
 solar-input number.
+
+### Idle drain
+
+An independent tester measured roughly 17W with the AC inverter enabled at idle. Its estimate of around five days is for the station waiting without an appliance load, not a refrigerator-runtime measurement.
 
 ## Expandability
 

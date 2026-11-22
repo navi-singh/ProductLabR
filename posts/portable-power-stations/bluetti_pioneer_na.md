@@ -4,6 +4,7 @@ subtitle: "A practical look at BLUETTI's 900Wh, 1,500W sodium-ion power station 
 date: "2025-11-28"
 price: "MSRP not publicly listed; prices vary by retailer and region"
 specs:
+  Independent Idle Draw: "About 8.6W with AC inverter on; independent testing"
   Battery Capacity: "900Wh"
   Battery Chemistry: "Sodium-ion"
   Continuous Output: "1,500W"
@@ -113,6 +114,10 @@ Cold-weather operation is the main selling point. BLUETTI rates the unit to deli
 The 1,500W continuous rating makes it a usable all-rounder. It covers plenty of “useful but not heavy-duty” devices: a television, laptop docks, routers, phone battery packs, a power tool or two, and small kitchen equipment. It's not a 3kW+ off-grid beast, and it doesn't pretend to be. We see it as a practical answer for people who need flexibility without the bulk and cost of a large home backup system.
 
 If the cold-weather ratings hold up, the Pioneer Na+ suits buyers who spend time outdoors in winter and need more than a fair-weather convenience item. It is less suitable for high-draw loads that need long runtimes or for buyers comparing it with large-capacity lithium units that have longer track records and more complete documentation.
+
+### Idle drain
+
+An independent tester measured approximately 8.6W with the AC inverter enabled and estimated about 4.5 days at idle. That is a no-load estimate, not the runtime of a refrigerator or other connected device.
 
 ## Against the field: chemistry is the edge, track record is the gap
 

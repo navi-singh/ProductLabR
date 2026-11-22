@@ -8,6 +8,7 @@ features:
   - "solar-kit"
   - "cpap"
 specs:
+  Independent Idle Draw: "About 22W with inverter on; independent testing"
   Battery Capacity: "3,072Wh LFP (automotive-grade full-tab cells)"
   Inverter Power: "3,600W continuous (7,200W surge)"
   X-Boost Mode: "Runs heavy appliances up to 4,600W"
@@ -171,6 +172,10 @@ does not publish the DELTA 3 Ultra's maximum solar input wattage. Without that
 ceiling, buyers cannot size an array with confidence or match third-party panels
 to a known limit. They must rely on EcoFlow's own kit instead. For a product
 pitched as resilient, self-sufficient power, this is a significant omission.
+
+### Idle drain
+
+An independent tester reported roughly 22W of idle draw with the inverter running and estimated about 5.7 days with no appliance load. A refrigerator or other connected device will reduce that estimate.
 
 ## Software and home integration: smart features that earn the name
 

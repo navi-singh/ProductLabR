@@ -78,9 +78,9 @@ The Jackery Explorer 3000 Pro is a large, capable power station whose battery ch
 
 *Jackery product page (Manufacturer product image)*
 
-The rest of the package holds up. Jackery rates the Explorer 3000 Pro for 3,000W of continuous AC output, a 6,000W surge, 1,800W wall input, and up to 1,400W of solar input. SolarLab's independent run showed it sustaining the full 3,000W, charging at the advertised 1,800W rate, and drawing only about 7W with the inverter on and no load. Those are practical strengths for an RV, workshop, cabin, or home-outage kit.
+The rest of the package holds up. Jackery rates the Explorer 3000 Pro for 3,000W of continuous AC output, a 6,000W surge, 1,800W wall input, and up to 1,400W of solar input. independent run showed it sustaining the full 3,000W, charging at the advertised 1,800W rate, and drawing only about 7W with the inverter on and no load. Those are practical strengths for an RV, workshop, cabin, or home-outage kit.
 
-Our verdict draws on our analysis of Jackery's published specifications and SolarLab's independent measurements rather than our own testing.
+Our verdict draws on our analysis of Jackery's published specifications and independent measurements rather than our own testing.
 
 Our recommendation is narrow. Buy one at a substantial discount if you need high output now, value fast charging, and will mostly move it on its wheels. Skip it if you plan to cycle the battery daily, want a system that can grow, or are paying anything close to its original $2,799 price. The Explorer 3000 Pro remains capable equipment, but newer options are easier to recommend at full price.
 
@@ -104,17 +104,17 @@ The 3,024Wh battery can cover meaningful outage loads or several days of moderat
 
 *Jackery product page (Manufacturer product image)*
 
-Charging is much easier to praise. It takes up to 1,800W from AC and up to 1,400W from solar through two inputs. SolarLab hit the full 1,800W wall rate and estimated a full AC charge in roughly 1.2 to 1.5 hours under normal conditions, plus a full solar refill in about two hours with a sufficiently large array. Those are good results, not promises for a cloudy roof, a partially shaded campsite, or an aged battery.
+Charging is much easier to praise. It takes up to 1,800W from AC and up to 1,400W from solar through two inputs. An independent tester hit the full 1,800W wall rate and estimated a full AC charge in roughly 1.2 to 1.5 hours under normal conditions, plus a full solar refill in about two hours with a sufficiently large array. Those are good results, not promises for a cloudy roof, a partially shaded campsite, or an aged battery.
 
 The 1,400W solar ceiling can help in an outage plan. A 3kWh station may take a long time to replenish from a small portable array, forcing a household to ration loads. In practice, sunlight and panel size are more likely to limit input than the station's electronics. Solar charging tapers near full, and the maximum input is not a forecast of daily energy production.
 
-SolarLab measured inverter efficiency at about 80% and idle draw at approximately 7W. Use that efficiency when estimating AC runtime: the 3,024Wh label is stored energy, not what reaches the outlet. The low idle draw is the more encouraging number for backup use, because leaving the inverter ready doesn't drain the battery at the alarming rate some large stations manage.
+An independent tester measured inverter efficiency at about 80% and idle draw at approximately 7W. Use that efficiency when estimating AC runtime: the 3,024Wh label is stored energy, not what reaches the outlet. The low idle draw is the more encouraging number for backup use, because leaving the inverter ready doesn't drain the battery at the alarming rate some large stations manage.
 
 ## Real-world output and surge behavior: trust 3,000W, not 6,000W
 
-The 3,000W continuous rating is credible. SolarLab ran sustained loads at the rated output without overheating or unexpected shutdowns. That's enough headroom for a refrigerator, freezer, lights, networking gear, chargers, and a countertop appliance, as long as their combined running demand stays within the limit.
+The 3,000W continuous rating is credible. An independent tester ran sustained loads at the rated output without overheating or unexpected shutdowns. That's enough headroom for a refrigerator, freezer, lights, networking gear, chargers, and a countertop appliance, as long as their combined running demand stays within the limit.
 
-The 6,000W surge figure deserves less confidence. SolarLab reached about 4,500W reliably, while higher short bursts tripped the unit. That's still useful starting headroom for many motors and compressors, but it isn't the same as a 6,000W inverter. Check both running and startup wattage for pumps, air conditioners, large tools, and refrigerators before building the station into an emergency plan.
+The 6,000W surge figure deserves less confidence. An independent tester reached about 4,500W reliably, while higher short bursts tripped the unit. That's still useful starting headroom for many motors and compressors, but it isn't the same as a 6,000W inverter. Check both running and startup wattage for pumps, air conditioners, large tools, and refrigerators before building the station into an emergency plan.
 
 The 30A-style outlet has a similar expectation gap. It's convenient for an RV hookup, but the 25A practical limit means it can't deliver a full 30A load from this inverter. That won't matter to every camper; it matters a lot if you're buying specifically to replace a true 30A shore-power source.
 
@@ -138,7 +138,7 @@ Skip it if you want daily cycling, long-term expansion, or the best battery chem
 
 ## Verdict: capable hardware, only at a deep discount
 
-The Jackery Explorer 3000 Pro remains capable despite its age. It charges quickly, sustains 3,000W, offers a useful port mix, and rolls more easily than its 64lb weight suggests. SolarLab's measurements support those performance claims.
+The Jackery Explorer 3000 Pro remains capable despite its age. It charges quickly, sustains 3,000W, offers a useful port mix, and rolls more easily than its 64lb weight suggests. An independent tester's measurements support those performance claims.
 
 But its weaknesses are structural. The battery is older lithium-ion, the 6,000W surge headline overstates what independent testing could reproduce, the RV outlet is really a 25A connection, and the capacity can't grow. Those compromises are acceptable only when the price reflects the model's age. At the original $2,799 MSRP, buy a newer LiFePO4 platform instead. At a deep discount, we still rate the Explorer 3000 Pro a capable single-box power source for occasional heavy loads.
 
@@ -154,11 +154,11 @@ A 3,024Wh lithium-ion battery. AC runtime will be lower than that figure because
 
 ### Can it really output 3,000W continuously?
 
-Yes. It's rated at 3,000W, and SolarLab sustained that level without overheating or unexpected shutdowns. Appliance startup requirements still matter.
+Yes. It's rated at 3,000W, and an independent tester sustained that level without overheating or unexpected shutdowns. Appliance startup requirements still matter.
 
 ### Is the 6,000W surge rating reliable?
 
-Treat it as a ceiling on paper, not a guaranteed working limit. SolarLab reached about 4,500W reliably, and higher surges could trip the station.
+Treat it as a ceiling on paper, not a guaranteed working limit. An independent tester reached about 4,500W reliably, and higher surges could trip the station.
 
 ### Is the battery LiFePO4?
 
@@ -170,7 +170,7 @@ No. The unit isn't expandable, so its capacity is fixed when you buy it.
 
 ### How fast does it charge from the wall?
 
-Up to 1,800W AC input. SolarLab estimated roughly 1.2 to 1.5 hours for a full wall charge; actual time varies with temperature, starting charge, outlet limits, and the final charging taper.
+Up to 1,800W AC input. An independent tester estimated roughly 1.2 to 1.5 hours for a full wall charge; actual time varies with temperature, starting charge, outlet limits, and the final charging taper.
 
 ### How much solar input can it accept?
 

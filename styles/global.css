@@ -1,7 +1,28 @@
 @import './theme.css';
-@tailwind base;
+@import '@astryxdesign/core/reset.css';
+@import '@astryxdesign/core/astryx.css';
+@import '@astryxdesign/theme-neutral/theme.css';
+@layer tw-preflight {
+  @tailwind base;
+}
 @tailwind components;
 @tailwind utilities;
+
+html {
+  color-scheme: normal;
+}
+
+.vh-header-search input {
+  color: white;
+}
+
+.vh-header-search input::placeholder {
+  color: rgb(255 255 255 / 0.7);
+}
+
+.vh-header-search button {
+  color: white;
+}
 
 /* ── Global display typography ──────────────────────────────────────────── */
 h1,

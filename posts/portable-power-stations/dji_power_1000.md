@@ -167,7 +167,7 @@ The case in particular is a meaningful inclusion: it protects the unit on the wa
 
 ### Efficiency: the honest trade-off
 
-Real-world efficiency is approximately 76% under full load.
+An independent tester ran a 1,615W load for about 29 minutes and calculated roughly 76% efficiency. Results at other loads can differ.
 
 ![DJI Power 1000](/images/posts/portable-power-stations/dji_power_1000/dji_power_1000_angle4.jpg)
 

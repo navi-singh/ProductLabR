@@ -214,9 +214,9 @@ At $7,699, the inconsistency warrants firmware fixes before deployment in critic
 
 ### Idle Draw Efficiency
 
-An idle draw of 36W is low for a 12kW system.
+An independent tester reported an average idle draw of about 36W in its test. The review does not specify every enabled output for that result.
 
-As a permanent home energy system connected to grid power, its standby draw of 36W × 24 = 864Wh/day is an acceptable operating cost for the capability it provides.
+At a constant 36W, idle consumption amounts to roughly 864Wh per day before connected loads. That calculation does not establish grid-connected standby consumption or electricity cost.
 
 ## Competitive analysis: Anker, Tesla and the value question
 

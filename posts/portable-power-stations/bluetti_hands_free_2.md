@@ -5,6 +5,7 @@ date: "2025-04-03"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."
 specs:
+  Independent Idle Draw: "About 8.3W with AC inverter on; independent testing"
   Battery Capacity: "512Wh LiFePO4"
   Inverter Output: "700W continuous"
   Storage Volume: "60L backpack capacity"
@@ -104,6 +105,10 @@ For a day on the move, the station can cover phones, laptop charging, lights, ca
 Five output ports is a reasonable count for a station of this size and can run a few devices at once without an extension-cord setup. The 512Wh capacity is not enough for multi-day off-grid living or heavy, continuous use from demanding appliances. Think of it as portable power for a day or weekend out, not a full-room backup solution.
 
 The Handsfree 2 makes the most sense when you carry gear and need power while moving. For a battery that stays in one place and runs power-hungry loads for a long time, the backpack format is less useful.
+
+### Idle drain
+
+An independent tester measured about 8.3W with the AC inverter on and nothing connected. It estimates roughly two and a half days of no-load operation; connected equipment would shorten that time.
 
 ## Where the Handsfree 2 makes sense
 

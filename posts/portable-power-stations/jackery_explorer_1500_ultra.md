@@ -182,6 +182,10 @@ Reviewers documented three independent 1-meter drops onto concrete. The unit rem
 
 During extended independent use in light to moderate rain, the port covers sealed against horizontal rain, the display remained functional and readable, and the unit showed no signs of moisture ingress after being toweled off. These observations were consistent with the IP65 water-jet rating.
 
+### Idle drain
+
+An independent tester measured approximately 21W at idle and estimated about three days without a load. Its article does not specify every output setting for the idle result; connected devices reduce runtime.
+
 ## Competitive analysis: the only rugged pick at this price
 
 ### vs. Anker SOLIX C1000 ($449 for 1,056Wh)

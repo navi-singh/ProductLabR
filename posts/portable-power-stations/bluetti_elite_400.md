@@ -149,6 +149,10 @@ Independent testing confirms the 2h 27m AC charge time. At 1,800W input, filling
 
 The unit sustained a 2,400W load near the inverter ceiling for 45 minutes without thermal throttling. An air-compressor startup surge that briefly exceeded 2,600W tripped the inverter, confirming the continuous rating is a firm limit.
 
+### Idle drain
+
+An independent tester found an AC-inverter idle draw of about 20W and estimated nearly eight days without an appliance load. A fridge or other connected device consumes additional energy, so this is not an appliance-runtime result.
+
 ## Competitive analysis: tough rivals at every price
 
 ### vs. Pecron E3800 ($1,199)

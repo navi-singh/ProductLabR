@@ -8,6 +8,7 @@ features:
   - "cpap"
   - "solar-kit"
 specs:
+  Independent Idle Draw: "About 17W with inverter on; independent testing"
   Battery Capacity: "1,024Wh (51.2V, 20Ah) LFP / LiFePO4"
   Inverter Power: "1,800W continuous (3,600W surge)"
   X-Boost: "Up to 2,600W for resistive loads (voltage-reduced)"
@@ -192,6 +193,10 @@ this unit plugged in permanently. Ten milliseconds is fast enough that a desktop
 computer, a router, a network-attached storage box or a CPAP machine will ride through a
 grid cut without rebooting. For anyone who works from home, that behaviour is arguably
 worth more than a few hundred extra watt-hours of capacity.
+
+### Idle drain
+
+An independent tester measured approximately 17W at idle with the inverter running. If sustained, that consumes about 408Wh over a day before any connected appliance draws power.
 
 ## Competitive Comparison
 

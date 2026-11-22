@@ -93,9 +93,9 @@ The EcoFlow DELTA 2 Max launched on **May 25, 2023, at 11:30 a.m. EDT**, per the
 
 The DELTA 2 Max suits car campers, buyers who want refrigerator-and-networking backup, and anyone considering a modular system that can grow later. Its 2kWh capacity and weight make it inconvenient to carry far from a vehicle, and the 3,400W X-Boost figure should not be mistaken for a larger inverter.
 
-EcoFlow rates the station at 2,048Wh and 2,400W of continuous pure-sine output. In Solar Lab's later lab run it sustained that rated output, hit 86% inverter efficiency, and drew about 13.6W with the AC inverter on and no load. Those are meaningful ownership numbers: the DELTA 2 Max is more than a large battery on a spec sheet, but it is no magic replacement for a higher-output system.
+EcoFlow rates the station at 2,048Wh and 2,400W of continuous pure-sine output. In an independent tester's later lab run it sustained that rated output, hit 86% inverter efficiency, and drew about 13.6W with the AC inverter on and no load. Those are meaningful ownership numbers: the DELTA 2 Max is more than a large battery on a spec sheet, but it is no magic replacement for a higher-output system.
 
-Our verdict draws on EcoFlow's published specifications and The Solar Lab's independent measurements.
+Our verdict draws on EcoFlow's published specifications and independent measurements.
 
 ## Design, Ports, and Setup: heavy, but well laid out
 
@@ -119,25 +119,25 @@ The 2,048Wh LiFePO4 pack suits repeated cycling better than the older lithium-io
 
 *EcoFlow product page (Manufacturer product image)*
 
-Charging is unusually flexible for this size class. EcoFlow specifies up to 1,800W from AC and up to 1,000W from solar. Solar Lab measured roughly 1.2 to 1.5 hours for a full AC charge and about 2 hours from a 1,000W panel setup in strong sun. Your clock will vary — panel orientation, temperature, shading, and the final balancing phase all move it — but the station clearly refills fast when the input is there.
+Charging is unusually flexible for this size class. EcoFlow specifies up to 1,800W from AC and up to 1,000W from solar. An independent tester measured roughly 1.2 to 1.5 hours for a full AC charge and about 2 hours from a 1,000W panel setup in strong sun. Your clock will vary — panel orientation, temperature, shading, and the final balancing phase all move it — but the station clearly refills fast when the input is there.
 
-Solar Lab measured approximately 13.6W of idle draw with the AC inverter enabled and no load, a modest figure for a station of this size. The 86% inverter-efficiency measurement also compares favorably with the energy lost when converting stored DC power to AC. Turning off unused output sections still preserves more energy for connected devices.
+An independent tester measured approximately 13.6W of idle draw with the AC inverter enabled and no load, a modest figure for a station of this size. The 86% inverter-efficiency measurement also compares favorably with the energy lost when converting stored DC power to AC. Turning off unused output sections still preserves more energy for connected devices.
 
 The DELTA 2 Max can accept solar while powering devices, which is valuable for longer stays away from the grid. In ideal conditions, a 1,000W array can make a 2,048Wh recharge a same-day proposition. In clouds, shade, or winter sun, that estimate stretches quickly. Treat the solar input as a ceiling, not a daily guarantee.
 
 ## Real-World Use: plan around 2,400W, not X-Boost
 
-The rated 2,400W inverter is the number to plan around. Solar Lab's load testing found stable operation at that continuous rating and no excessive fan noise or cut-outs under steady resistive loads. That is enough for the ordinary combination of a microwave, lights, a medium refrigerator, and device charging, provided the combined demand stays within the inverter's limits.
+The rated 2,400W inverter is the number to plan around. An independent tester's load testing found stable operation at that continuous rating and no excessive fan noise or cut-outs under steady resistive loads. That is enough for the ordinary combination of a microwave, lights, a medium refrigerator, and device charging, provided the combined demand stays within the inverter's limits.
 
 ![EcoFlow DELTA 2 Max AC outlet panel and front display](/images/posts/portable-power-stations/ecoflow_delta_2_max/ecoflow_delta_2_max_angle5.webp)
 
 *EcoFlow product page (Manufacturer product image)*
 
-EcoFlow rates X-Boost at up to 3,400W for running many high-wattage household appliances. The feature can be useful with compatible resistive loads, but it does not create the surge headroom of a genuinely larger inverter. Solar Lab found that the unit struggled when a load exceeded 2,400W, even with X-Boost enabled. Motors, compressors, air conditioners, well pumps, and demanding power tools are the wrong reason to buy this station.
+EcoFlow rates X-Boost at up to 3,400W for running many high-wattage household appliances. The feature can be useful with compatible resistive loads, but it does not create the surge headroom of a genuinely larger inverter. An independent tester found that the unit struggled when a load exceeded 2,400W, even with X-Boost enabled. Motors, compressors, air conditioners, well pumps, and demanding power tools are the wrong reason to buy this station.
 
 For reliable load planning, use the DELTA 2 Max's rated inverter output rather than the best-case X-Boost headline. If an appliance has a difficult startup surge, check its measured running and starting wattage against the 2,400W ceiling and leave margin.
 
-For camping, the profile is stronger. Solar Lab's two-night car-camping test used it for LED lighting, phones, cameras, and a small griddle, and reported quiet operation with substantial charge remaining. That is a believable use case for this design: the station stays in the car or campsite, solar can extend the stay, and the app makes it easy to see whether a load is consuming more than expected.
+For camping, the profile is stronger. An independent tester's two-night car-camping test used it for LED lighting, phones, cameras, and a small griddle, and reported quiet operation with substantial charge remaining. That is a believable use case for this design: the station stays in the car or campsite, solar can extend the stay, and the app makes it easy to see whether a load is consuming more than expected.
 
 The 20ms UPS mode also gives the DELTA 2 Max a useful home-backup role. EcoFlow pitches it for keeping a refrigerator or CPAP running through a blackout, but a 20ms transfer is not the same as a dedicated medical-grade UPS. Test the exact equipment you depend on, and never treat a portable station as the only safeguard for life-support equipment.
 
@@ -175,11 +175,11 @@ It launched in the US on May 25, 2023, at 11:30 a.m. EDT. The pre-launch campaig
 
 ### Can it really output 3,400W?
 
-X-Boost is rated up to 3,400W, but that is not equivalent to a 3,400W inverter. In Solar Lab's load runs the unit struggled beyond its 2,400W rated output, so use 2,400W as the planning limit.
+X-Boost is rated up to 3,400W, but that is not equivalent to a 3,400W inverter. In an independent tester's load runs the unit struggled beyond its 2,400W rated output, so use 2,400W as the planning limit.
 
 ### How long does it take to charge?
 
-EcoFlow specifies up to 1,800W AC input and 1,000W solar input. Solar Lab measured about 1.2 to 1.5 hours for a full AC charge and about 2 hours from a 1,000W solar setup in strong sunlight.
+EcoFlow specifies up to 1,800W AC input and 1,000W solar input. An independent tester measured about 1.2 to 1.5 hours for a full AC charge and about 2 hours from a 1,000W solar setup in strong sunlight.
 
 ### Can it power a refrigerator during an outage?
 
@@ -187,7 +187,7 @@ Usually, yes, provided the refrigerator's startup surge stays within the inverte
 
 ### Can it run an air conditioner?
 
-Do not assume it can. Air conditioners often have demanding compressor startup surges, and Solar Lab's load runs showed little useful surge headroom beyond 2,400W. A larger inverter is the safer choice.
+Do not assume it can. Air conditioners often have demanding compressor startup surges, and an independent tester's load runs showed little useful surge headroom beyond 2,400W. A larger inverter is the safer choice.
 
 ### How heavy is the DELTA 2 Max?
 

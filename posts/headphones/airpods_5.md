@@ -64,6 +64,12 @@ ratingBreakdown:
       score: 8.7
     - name: "Value"
       score: 7.9
+image: "/images/posts/headphones/airpods_5/airpods_5_main.webp"
+productImage: "/images/posts/headphones/airpods_5/airpods_5_main.webp"
+imageCredit: "Cheeseburgahhh"
+imageSource: "Wikimedia Commons"
+imageLicense: "CC BY-SA 4.0"
+imageAlt: "Fifth generation AirPods in their charging case"
 ---
 
 ## Overview: AirPods 5 finally answer the question AirPods 4 left open

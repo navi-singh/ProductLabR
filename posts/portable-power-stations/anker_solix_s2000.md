@@ -29,7 +29,7 @@ cons:
   - "The station is not expandable, so the 2,010Wh ceiling is permanent"
   - "1,500W continuous output rules out many high-draw appliances and whole-home uses"
   - "UltraFast charging requires an app setting rather than being the default mode"
-  - "Runtime, efficiency, and longevity figures are Anker's internal numbers, not independent measurements"
+  - "Long-term cycle-life and manufacturer runtime claims are not independently verified"
 price: "$599 early-access price for qualifying members; $679.99 introductory price announced for launch; verify current checkout pricing"
 retailerLinks:
   Anker: "https://www.ankersolix.com/s2000"
@@ -89,7 +89,7 @@ The Anker SOLIX S2000 is a 2,010Wh portable power station for buyers focused on 
 
 Low idle draw matters when the load cycles on and off, because a large battery can use a significant share of its stored energy just keeping the inverter awake. The limits are also clear: 400W solar input is restrained for a 2kWh station, the capacity is not expandable, and 1,500W continuous output is too low for the highest-demand household equipment.
 
-Anker announced the S-Series and S2000 on May 19, 2026. This review draws on Anker's published specifications and testing footnotes, not our own testing. The headline runtime and efficiency figures are Anker's internal results. The S2000 is a focused backup station rather than a universal generator replacement.
+Anker announced the S-Series and S2000 on May 19, 2026. This review draws on Anker's published specifications and independent test results, not our own testing. The S2000 is a focused backup station rather than a universal generator replacement.
 
 ## Design and build: a tower that lives beside the fridge
 
@@ -113,9 +113,11 @@ Anker rates the S2000 for 1,500W continuous AC output and 1,800W maximum bypass 
 
 *Anker product page (Manufacturer product image)*
 
-The S2000 is rated for 6W active idle draw and 2W in standby. Anker's internal testing measured 88% efficiency at a 100W output load, against a 78% average across the rival stations it checked. These figures provide context, not an independent laboratory result. Actual runtime depends on the connected device, conversion losses, temperature, and whether the inverter stays on between loads.
+The S2000 is rated for 6W active idle draw and 2W in standby. An independent tester independently reported about 6W with the AC inverter on and no load, and 2W with the inverter off. It reported 91% efficiency in its test; Anker separately reports 88% at a 100W output load. Different loads and methods can change efficiency, so these results are not directly interchangeable.
 
 Anker rates the S2000 for up to 35 hours with a 700-liter refrigerator at 77°F ambient, the refrigerator at 37°F, and the freezer at 0°F. This is a defined test condition, not a universal runtime promise. Door openings, ambient temperature, compressor behavior, and other loads will change the result. The low-idle design should help it run a cycling appliance longer than a similarly sized station that uses more power at rest.
+
+An independent tester separately estimated approximately 33 hours of refrigerator backup using its testing and an assumed refrigerator energy consumption. This is an estimate, not a measured continuous refrigerator run; the article does not provide a complete appliance test configuration.
 
 The UPS mode is rated at 10ms or less, which suits routers, monitors, desktop accessories, and other electronics that tolerate a brief transfer. The S2000 is not a medical-grade or data-center UPS, and the rating does not ensure compatibility with every motor, compressor, or sensitive instrument. Test the exact equipment before relying on it during an outage.
 

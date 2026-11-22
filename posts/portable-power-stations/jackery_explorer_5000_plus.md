@@ -8,6 +8,7 @@ features:
   - "solar"
   - "solar-kit"
 specs:
+  Independent Idle Draw: "About 58W with inverter on and no load; independent testing"
   Battery Capacity: "5,040Wh LiFePO4, expandable to 60kWh across up to five battery packs"
   Inverter Power: "7,200W continuous (14,400W surge)"
   Voltage: "120V/240V dual-voltage"
@@ -171,6 +172,10 @@ Jackery specifies 4,000 cycles to 70% capacity. Many rivals quote their cycle co
 the same physical wear, so a 4,000-cycle-to-70% pack is not directly comparable to a
 4,000-cycle-to-80% one. LiFePO4 at this scale will outlast most households' patience,
 but the comparison deserves an honest footnote.
+
+### Idle drain
+
+An independent tester reported around 58W with the inverter on and no load, estimating roughly 3.5 days at idle. A refrigerator, pump, or other connected appliance will shorten that period.
 
 ## How it stacks up: cheaper entry, fewer certifications
 

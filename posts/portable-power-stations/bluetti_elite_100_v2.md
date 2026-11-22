@@ -7,6 +7,7 @@ features:
   - "solar"
   - "cpap"
 specs:
+  Independent Idle Draw: "About 16W with AC inverter on and no load; independent testing"
   Battery Capacity: "1,024Wh LiFePO4"
   Inverter Power: "1,800W continuous (3,600W surge)"
   Weight: "25.3 lb (11.5 kg)"
@@ -169,6 +170,10 @@ connecting Bluetti B80 batteries through an Aviation-to-XT60 cable, with the B80
 Power Bank Mode. That is a workable path to more runtime, but Bluetti publishes no maximum
 expanded capacity for this configuration. If expansion is central to your plan, treat it as
 "some more" rather than a specified number until Bluetti documents a figure.
+
+### Idle drain
+
+An independent tester calculated an idle draw of about 16W with the AC inverter on and nothing connected. If sustained, that consumes approximately 384Wh per day before a refrigerator or another device uses energy.
 
 ## Alternatives: where EcoFlow and Jackery fit
 

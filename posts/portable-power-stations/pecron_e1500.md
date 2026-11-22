@@ -85,9 +85,9 @@ The Pecron E1500LFP is not a sleek lifestyle accessory. It is a roughly 40lb pow
 
 *Pecron product page (Manufacturer product image)*
 
-That plainness is part of the appeal. The key concern is the gap between the surge rating and measured behavior. Pecron rates it at 4,400W surge, yet The Solar Lab's unit shut down when pushed beyond the 2,200W continuous rating. The E1500 can still be a good value, especially at Pecron's current $549 price, but plan around 2,200W rather than treating it as a 4,400W motor-starting solution.
+That plainness is part of the appeal. The key concern is the gap between the surge rating and measured behavior. Pecron rates it at 4,400W surge, yet an independent tester's unit shut down when pushed beyond the 2,200W continuous rating. The E1500 can still be a good value, especially at Pecron's current $549 price, but plan around 2,200W rather than treating it as a 4,400W motor-starting solution.
 
-Pecron's product record dates the E1500LFP to **June 16, 2023**. In 2026, it is an older design that remains on sale. Its capacity, expansion path, and charging hardware must justify the compromises. Our verdict draws on Pecron's published specifications, The Solar Lab's independent measurements, and owner reports.
+Pecron's product record dates the E1500LFP to **June 16, 2023**. In 2026, it is an older design that remains on sale. Its capacity, expansion path, and charging hardware must justify the compromises. Our verdict draws on Pecron's published specifications, independent measurements, and owner reports.
 
 ## Design and ports: rugged box, generous connections
 
@@ -115,11 +115,11 @@ The 1,536Wh LiFePO4 battery is the E1500's durable foundation. Pecron rates it f
 
 The 1,000W maximum solar input is strong for this capacity. In ideal sunlight, that ceiling gives the E1500 a path to recovering a substantial portion of its battery during the day. Actual output depends on panel orientation, shade, temperature, and the array's electrical characteristics. It leaves room for a serious panel setup, but does not guarantee 1,000W on a cloudy afternoon.
 
-AC charging is rated at 1,400W, and Pecron quotes a full charge in 1.8 hours. The Solar Lab measured about 1 hour and 46 minutes from a standard wall outlet, right in line with Pecron's estimate. That is a strong result for a 1,536Wh station and makes the E1500 more practical between trips than older, slower-charging units.
+AC charging is rated at 1,400W, and Pecron quotes a full charge in 1.8 hours. An independent tester measured about 1 hour and 46 minutes from a standard wall outlet, right in line with Pecron's estimate. That is a strong result for a 1,536Wh station and makes the E1500 more practical between trips than older, slower-charging units.
 
-The Solar Lab's run reached the 800W solar rate in force at the time, while Pecron now rates the E1500 at 1,000W maximum. The difference suggests the product or test configuration has changed. The 1,000W figure is Pecron's current rating; the independent result confirms that the E1500 takes substantial solar input. The older 800W result does not show that every current setup will reach 1,000W.
+An independent tester's run reached the 800W solar rate in force at the time, while Pecron now rates the E1500 at 1,000W maximum. The difference suggests the product or test configuration has changed. The 1,000W figure is Pecron's current rating; the independent result confirms that the E1500 takes substantial solar input. The older 800W result does not show that every current setup will reach 1,000W.
 
-Pass-through charging worked in The Solar Lab's run, letting connected equipment to run while the battery charged. That is useful for a workbench or campsite, but pass-through is not a substitute for a properly specified UPS. There is a UPS function, but no published transfer-time figure. Use it for ordinary electronics only after checking how the exact device responds.
+Pass-through charging worked in an independent tester's run, letting connected equipment to run while the battery charged. That is useful for a workbench or campsite, but pass-through is not a substitute for a properly specified UPS. There is a UPS function, but no published transfer-time figure. Use it for ordinary electronics only after checking how the exact device responds.
 
 ## Real-world performance: plan around 2,200W
 
@@ -129,9 +129,9 @@ The E1500's 2,200W pure-sine inverter covers many ordinary portable-power jobs. 
 
 *Pecron product page (Manufacturer product image)*
 
-The limitation is surge behavior. Pecron's 4,400W figure sounds like generous headroom for compressors, vacuums, and power tools. The Solar Lab's numbers say otherwise: when its load moved beyond 2,200W, the station shut down rather than delivering a useful surge. That does not mean every appliance will fail to start, but it means the surge number should not drive a purchase decision. If a refrigerator, pump, air conditioner, or tool has a difficult startup, measure its real demand or choose a station with independently demonstrated surge performance.
+The limitation is surge behavior. Pecron's 4,400W figure sounds like generous headroom for compressors, vacuums, and power tools. An independent tester's numbers say otherwise: when its load moved beyond 2,200W, the station shut down rather than delivering a useful surge. That does not mean every appliance will fail to start, but it means the surge number should not drive a purchase decision. If a refrigerator, pump, air conditioner, or tool has a difficult startup, measure its real demand or choose a station with independently demonstrated surge performance.
 
-Efficiency came in at about 90%, a respectable result for a station in this class. The Solar Lab did see an overheating warning during its efficiency run, even though the unit continued working. That warning is more significant than the percentage alone. It suggests that sustained heavy loads deserve ventilation and sensible power planning, rather than treating the E1500 as a small whole-home inverter.
+Efficiency came in at about 90%, a respectable result for a station in this class. An independent tester did see an overheating warning during its efficiency run, even though the unit continued working. That warning is more significant than the percentage alone. It suggests that sustained heavy loads deserve ventilation and sensible power planning, rather than treating the E1500 as a small whole-home inverter.
 
 The E1500 is better suited to intermittent loads than continuous maximum-load use. A refrigerator, networking equipment, lights, and device chargers leave headroom and make use of the 1,536Wh battery as an outage buffer. A demanding heater or workshop tool running near the inverter ceiling for long periods raises concerns about heat, runtime, and surge behavior.
 
@@ -165,7 +165,7 @@ Skip it if your priority is frequent carrying, a highly documented UPS mode, or 
 
 We rate the Pecron E1500LFP a good value-oriented power station with an unusually coherent charging and port package. Its 1,536Wh LiFePO4 battery, 1,000W solar input, 1,400W AC charging, 15W wireless pad, and expansion path remain compelling in 2026, especially at Pecron's $549 base price.
 
-The recommendation has a firm boundary: plan around 2,200W, not 4,400W. In The Solar Lab's runs the station shut down above its continuous rating, and an overheating warning appeared during a heavy efficiency run. The E1500 suits managed camping and outage loads, but it is not a substitute for a larger inverter designed around difficult compressor or tool surges.
+The recommendation has a firm boundary: plan around 2,200W, not 4,400W. In an independent tester's runs the station shut down above its continuous rating, and an overheating warning appeared during a heavy efficiency run. The E1500 suits managed camping and outage loads, but it is not a substitute for a larger inverter designed around difficult compressor or tool surges.
 
 If you can accept the older controls, rugged 40lb body, and less certain UPS detail, the E1500 delivers a lot of usable storage for the money. If you need maximum polish or high-confidence surge performance, spend the difference on a newer, better-documented platform.
 
@@ -181,15 +181,15 @@ Pecron rates its pure-sine inverter at 2,200W continuous and 4,400W surge. In in
 
 ### Is the 4,400W surge rating reliable?
 
-No. Don't depend on it without trying your exact appliance. The Solar Lab's unit shut down above the 2,200W rating, which is not the behavior buyers want from a high-surge motor-starting station.
+No. Don't depend on it without trying your exact appliance. An independent tester's unit shut down above the 2,200W rating, which is not the behavior buyers want from a high-surge motor-starting station.
 
 ### How fast does it charge from AC?
 
-Quickly. AC charging is rated at 1,400W with a 1.8-hour full charge, and The Solar Lab measured about 1 hour and 46 minutes.
+Quickly. AC charging is rated at 1,400W with a 1.8-hour full charge, and an independent tester measured about 1 hour and 46 minutes.
 
 ### How much solar input does it accept?
 
-Pecron currently rates it at up to 1,000W through its XT60 solar input. The Solar Lab's earlier run reached 800W, so actual results depend on the product configuration, array, weather, and wiring.
+Pecron currently rates it at up to 1,000W through its XT60 solar input. An independent tester's earlier run reached 800W, so actual results depend on the product configuration, array, weather, and wiring.
 
 ### Can it run a refrigerator?
 
@@ -205,7 +205,7 @@ It is a plausible CPAP backup because it has a pure-sine inverter and a 1,536Wh 
 
 ### Can I use it while it is charging?
 
-Yes. Pass-through charging worked in The Solar Lab's run while connected equipment was powered. That is useful for normal loads, but it does not establish a medical-grade or computer-grade UPS transfer time.
+Yes. Pass-through charging worked in an independent tester's run while connected equipment was powered. That is useful for normal loads, but it does not establish a medical-grade or computer-grade UPS transfer time.
 
 ### How much does it weigh?
 

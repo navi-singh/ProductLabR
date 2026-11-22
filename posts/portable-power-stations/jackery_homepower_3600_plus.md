@@ -20,14 +20,14 @@ specs:
   AC Charging: "1,800W (~2.5 hours for full charge)"
   Weight: "77 lbs (35kg)"
   Efficiency: "89%"
-  Idle Draw: "Not specified"
-  Voltage Upgrade: "240V capable with expansion batteries"
+  Idle Draw: "About 34W in independent testing"
+  Voltage Upgrade: "240V with two compatible stations and a 240V Hub, per an independent tester"
   Battery Chemistry: "LiFePO4"
   App Control: "Yes"
 pros:
-  - "7,200W surge handles the largest motor loads without tripping"
+  - "7,200W advertised surge; an independent tester reached 5,900W in testing"
   - "Expandable to 21.5kWh for multi-day whole-home backup"
-  - "Upgrades to 240V output with expansion batteries"
+  - "A two-station setup can provide 240V with a compatible hub"
   - "89% efficiency — excellent for this capacity class"
   - "Compact and well-balanced at 77 lbs with quality wheels"
   - "One of Jackery's most refined hardware designs"
@@ -36,7 +36,7 @@ cons:
   - "1,000W solar input is the weakest spec — rivals offer 1,200–2,100W"
   - "No built-in LED light"
   - "Handle mechanism doesn't lock securely when extended"
-  - "240V requires purchasing expansion batteries (not standalone)"
+  - "240V requires a second compatible station and a hub"
   - "2.5 hour AC charge time is middling for this size"
 price: "$1,699 (on sale from $2,799 MSRP)"
 retailerLinks:
@@ -87,7 +87,7 @@ Launched in August 2025, the Jackery HomePower 3600 Plus is designed for residen
 
 Independent reviewers called it "one of Jackery's best designs yet," praise for a brand known for reliable but sometimes uninspiring hardware. Our verdict draws on Jackery's published specifications, independent bench results, and owner reports.
 
-The HomePower 3600 Plus's 7,200W surge rating sets it apart in the crowded 3kWh field. Motor-driven loads such as well pumps, central AC compressors, and refrigerator compressors draw 3 to 5x their running wattage for a fraction of a second at startup. Those spikes commonly trip power stations during outages; at 7,200W, the HomePower 3600 Plus handles loads that would trip most competitors in this price range.
+The HomePower 3600 Plus's 7,200W advertised surge rating sets it apart on paper. Motor-driven loads can draw substantially more than their running wattage at startup, and an independent test reached 5,900W rather than the advertised maximum. Check the starting requirements of the exact equipment.
 
 ## Design and build: home hardware, one loose handle
 
@@ -109,7 +109,7 @@ The hardware is solid and designed for home use rather than adapted from a campi
 
 ## Key features: surge first, solar last
 
-### 7,200W Surge: Handling What Rivals Can't
+### 7,200W Advertised Surge
 
 The 7,200W surge rating is the spec that separates the HomePower 3600 Plus from similarly priced competition.
 
@@ -119,21 +119,17 @@ The 7,200W surge rating is the spec that separates the HomePower 3600 Plus from 
 
 During outages, the most common failure mode for power stations is tripping when a refrigerator compressor, well pump, or central AC unit starts up.
 
-At 7,200W sustained surge, the HomePower 3600 Plus handles startup spikes that would trip a unit with only 4,000 to 5,000W surge.
-
-Independent real-world runs started a 3-ton central AC unit (approximately 5,000W startup) and a 1HP well pump (approximately 3,500W startup) without a trip.
-
-Those results support the HomePower 3600 Plus as a credible whole-home backup. If your home depends on a well pump for water or central AC for cooling, the 7,200W surge rating is not a luxury; it is a necessity.
+Jackery rates surge output at 7,200W, but an independent tester reported reaching 5,900W repeatedly in its test, not the advertised maximum. Startup requirements and surge duration vary, so check the actual equipment rather than assuming a particular pump or air conditioner will start.
 
 ### Expandability and 240V Upgrade Path
 
 Starting at 3,584Wh, the unit scales to 21.5kWh with six expansion batteries.
 
-Adding expansion batteries also unlocks 240V output. The base unit and its expansion path together cover almost any home backup scenario without buying a completely different product.
+Expansion batteries increase storage; an independent tester reports that 240V output requires a second compatible HomePower 3600 Plus unit and Jackery's 240V Hub.
 
 That upgrade path makes the HomePower 3600 Plus a smart buy if you expect your needs to grow.
 
-Start with the base unit for $1,699, add batteries as budget allows, and gain 240V capability along the way.
+Start with the base unit for $1,699 and add batteries as needed. Budget separately for the second station and hub if you need 240V.
 
 At 21.5kWh total capacity, a household running essential circuits at 500W would get approximately 43 hours of runtime, nearly two full days.
 
@@ -165,21 +161,19 @@ The port covers are well-fitted and durable.
 
 The display is readable in typical indoor lighting, though the Anker SOLIX C2000 Gen 2 holds the category's standout position.
 
-## Performance: the surge rating holds up
+## Performance: tested surge and idle drain
 
 ### Surge Performance
 
-Independent bench results back up the 7,200W surge specification.
+An independent tester reported repeated surges up to 5,900W without tripping, below the advertised 7,200W. That is one tester's result, not a guarantee for every motor-start condition.
 
 ![Jackery HomePower 3600 Plus](/images/posts/portable-power-stations/jackery_homepower_3600_plus/jackery_homepower_3600_plus_angle4.webp)
 
 *Jackery (Manufacturer product image)*
 
-A 3-ton central AC unit (5,000W startup, 1,800W running) started cleanly on three successive attempts.
+### Idle and refrigerator backup
 
-A 1HP submersible well pump (3,500W startup, 1,100W running) started without an inverter trip.
-
-Running both loads simultaneously after startup (combined 2,900W) stayed clean within the 3,600W continuous rating.
+An independent tester measured approximately 34W at idle; its article does not specify every output setting for that test. It also reported roughly 9.5 days powering a refrigerator with the system fully expanded, but does not give the refrigerator's consumption or the full test conditions. That result is not a runtime for the base unit or a guarantee for another fridge.
 
 ### AC Charging
 
@@ -215,7 +209,7 @@ Jackery wins on surge capacity, overall capacity (3,584 vs 3,014Wh), and expanda
 
 Bluetti wins decisively on price ($688 cheaper).
 
-If you specifically need 7,200W surge, the Jackery is worth the premium.
+If you need high surge output, check your equipment's starting requirements and the reported 5,900W test result before choosing.
 
 For most other buyers, the Bluetti's value is hard to beat.
 
@@ -232,7 +226,7 @@ If you prioritize quality and surge capacity, Jackery stays competitive despite 
 ## Who It's For
 
 **Ideal For:**
-✅ Home backup users with motor-heavy loads (well pumps, central AC) where 7,200W surge is a genuine requirement
+✅ Home backup users with motor-heavy loads who have checked their equipment's starting requirements
 ✅ Buyers who want to start small and expand capacity to 21.5kWh and 240V over time
 ✅ RV and large camper owners who need true 30A service with sufficient inverter backing
 ✅ Jackery ecosystem owners who value the brand's support and reliability track record
@@ -240,11 +234,11 @@ If you prioritize quality and surge capacity, Jackery stays competitive despite 
 **Consider Alternatives If:**
 ❌ Solar charging is primary: 1,000W input is too slow; EcoFlow (1,600W) or OUPES (2,100W) are better
 ❌ Budget is tight: Bluetti Elite 300 offers 3kWh for $688 less
-❌ You need 240V immediately without buying expansion batteries first
+❌ You need 240V from a single standalone unit
 
 ## Verdict: Jackery's most complete home backup
 
-The HomePower 3600 Plus is Jackery's most complete product for home backup. Its 7,200W surge addresses a common failure mode in competing units, while expansion to 21.5kWh and 240V covers growing needs without replacing the system. The 89% efficiency and solid build quality are strengths, but the solar limitation remains: plan around it or choose another unit if solar matters.
+The HomePower 3600 Plus offers substantial storage and a 7,200W advertised surge, though an independent tester reached 5,900W in its test. It can expand to 21.5kWh; the 240V route needs a second compatible station and hub. The 89% measured efficiency is a strength, but the solar limitation remains.
 
 At $1,699 on sale, we rate it a reasonable value for a surge-capable, expandable, quality-built home backup station from a trusted brand.
 
@@ -254,14 +248,11 @@ At $1,699 on sale, we rate it a reasonable value for a surge-capable, expandable
 
 **Q: Is 7,200W surge truly sustained or just instantaneous?**
 
-A: Jackery rates the 7,200W as a sustained surge, not just an instantaneous peak.
-Independent runs show it holding for the duration of motor startup cycles (typically 0.5 to 3 seconds) without tripping.
-That's more meaningful than units advertising high "peak" surge figures that last only milliseconds.
+A: Jackery advertises 7,200W, but an independent tester reported reaching 5,900W in its test. Check the load and surge duration required by your own equipment.
 
-**Q: When does 240V unlock, and how many expansion batteries does it require?**
+**Q: What is needed for 240V output?**
 
-A: 240V output becomes available when the first expansion battery is added.
-Check Jackery's current compatibility specs, as this may vary by expansion battery model.
+A: An independent tester says two compatible HomePower 3600 Plus stations and a 240V Hub are required. Check current compatibility and installation requirements before buying.
 
 **Q: How does the handle wobble affect real-world use?**
 

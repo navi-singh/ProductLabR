@@ -164,6 +164,10 @@ At 89% efficiency, the C2000 Gen 2 delivers approximately 1,823Wh of usable ener
 
 For comparison: the Bluetti Elite 200 V2 at 94% delivers 1,949Wh (126Wh more per cycle), while the EcoFlow Delta 3 Max at 79% delivers 1,618Wh (205Wh less per cycle). That puts the C2000 Gen 2 solidly in the mid-range-premium tier. It is not the category leader, but it is well above average.
 
+### Idle drain
+
+An independent tester found approximately 18W at idle with AC outlets enabled, versus Anker's 9W claim for the screen and USB ports. These are different operating states, so compare like-for-like settings when estimating standby drain.
+
 ### UPS mode
 
 UPS mode allows simultaneous AC input (up to 1,800W) and AC output (up to 2,000W). Expect a grid-to-battery switchover of approximately 25 to 35ms, fast enough for most home electronics to ride through without restarts or data loss.

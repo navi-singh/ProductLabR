@@ -16,12 +16,35 @@ interface MarkerPosition {
   height: number;
 }
 
+const NAMED_ENTITIES: Record<string, string> = {
+  amp: '&',
+  lt: '<',
+  gt: '>',
+  quot: '"',
+  apos: "'",
+  nbsp: '\u00a0',
+};
+
+// Runs during SSR too, so entities are decoded without the DOM.
+export function decodeEntities(text: string): string {
+  return text.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (entity, code: string) => {
+    if (code[0] === '#') {
+      const point =
+        code[1] === 'x' || code[1] === 'X'
+          ? parseInt(code.slice(2), 16)
+          : parseInt(code.slice(1), 10);
+      return Number.isFinite(point) && point <= 0x10ffff ? String.fromCodePoint(point) : entity;
+    }
+    return NAMED_ENTITIES[code.toLowerCase()] ?? entity;
+  });
+}
+
 function parseHeadings(contentHtml: string): TocItem[] {
   const headings: TocItem[] = [];
   const regex = /<h2[^>]*id="([^"]*)"[^>]*>(.*?)<\/h2>/gi;
   let match;
   while ((match = regex.exec(contentHtml)) !== null) {
-    headings.push({ id: match[1], text: match[2].replace(/<[^>]*>/g, '') });
+    headings.push({ id: match[1], text: decodeEntities(match[2].replace(/<[^>]*>/g, '')) });
   }
   return headings;
 }

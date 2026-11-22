@@ -9,6 +9,7 @@ features:
   - "cpap"
   - "solar-kit"
 specs:
+  Independent Idle Draw: "About 30W with inverter on; independent testing"
   Battery Capacity: "3,584Wh LiFePO4 base (EV-grade LFP cells)"
   Expansion: "Up to 21.5kWh in a single unit; up to 43kWh in parallel"
   Output Voltage: "True split-phase 240V and 120V simultaneously"
@@ -188,6 +189,10 @@ here again Jackery declines to publish a maximum solar input figure in watts on 
 page, so nobody can tell you how quickly the pack refills from panels. For a unit whose
 whole premise is riding out extended outages, that is a meaningful omission, and one worth
 pressing Jackery on.
+
+### Idle drain
+
+An independent tester estimated an idle draw of about 30W with the inverter left on. At that rate, the station itself uses roughly 720Wh over a day before accounting for appliances.
 
 ## How it compares: the cheapest route to certified 240V
 

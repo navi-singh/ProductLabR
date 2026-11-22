@@ -85,13 +85,13 @@ The Pecron F1000LFP is easy to put back into service, which matters in a budget 
 
 Pecron's official product feed lists the F1000LFP as published on **February 24, 2026**. Its current store page describes a 960Wh, 1,500W unit priced at $399 for the base station as of September 19, 2026. This F-series model is not old-stock E-series hardware in a new color. Its fixed capacity is the main limitation: when 960Wh is no longer enough, there is no compatible expansion battery.
 
-Our verdict draws on our analysis of Pecron's published specifications and [The Solar Lab's](https://www.thesolarlab.com/review/pecron-f1000) independent measurements rather than our own testing.
+Our verdict draws on our analysis of Pecron's published specifications and independent measurements rather than our own testing.
 
 The F1000LFP suits car camping, weekend work away from mains power, and short emergency runs for essential loads that you are willing to manage. It is not a good fit for unattended home backup, high-wattage heating appliances, or buyers who already know they will need more energy next year.
 
 ## Design, Ports, and Everyday Setup: the front panel wins it
 
-The Solar Lab lists the F1000LFP at 24 lb, better suited to a car, RV, or closet than a hiking trail. It is still easier to move than many 1kWh-class stations. The built-in light has brightness settings and an SOS mode, useful when carrying the station during an outage.
+An independent tester lists the F1000LFP at 24 lb, better suited to a car, RV, or closet than a hiking trail. It is still easier to move than many 1kWh-class stations. The built-in light has brightness settings and an SOS mode, useful when carrying the station during an outage.
 
 ![Pecron F1000LFP angled front view showing side handle and output panel](/images/posts/portable-power-stations/pecron_f1000/pecron_f1000_angle5.webp)
 
@@ -115,7 +115,7 @@ Pecron rates the pure-sine inverter at 1,500W continuous with a 3,000W surge. Pl
 
 *Pecron product page (Manufacturer product image)*
 
-The Solar Lab recorded a full AC recharge from empty in 58 minutes, consistent with the 1,000W input rating. Pecron's estimate of 0% to 80% in 50 minutes is not a result you should expect on every wall circuit or at every temperature. The Solar Lab also logged a little over 90 minutes for a full solar charge from roughly 600W of panels in favorable conditions. Panel angle, clouds, heat, and the array's input voltage all affect solar charging time.
+An independent tester recorded a full AC recharge from empty in 58 minutes, consistent with the 1,000W input rating. Pecron's estimate of 0% to 80% in 50 minutes is not a result you should expect on every wall circuit or at every temperature. An independent tester also logged a little over 90 minutes for a full solar charge from roughly 600W of panels in favorable conditions. Panel angle, clouds, heat, and the array's input voltage all affect solar charging time.
 
 The same measurements put efficiency at roughly 80% with the inverter at its rated output. A 960Wh pack therefore delivers less than 960Wh to an AC appliance because conversion and the station's electronics use some of the stored energy. AC-inverter idle draw measured around 14W. This is manageable for a couple of hours while waiting for a fridge to cycle, but leaving the inverter on overnight with nothing connected wastes a meaningful share of the smaller battery. Switch off AC when it is not in use.
 
@@ -167,7 +167,7 @@ It can run ordinary electronics, lights, chargers, small refrigerators, and appl
 
 ### How quickly does the F1000LFP charge from AC power?
 
-AC input is rated at 1,000W, and Pecron quotes 0% to 80% in 50 minutes. The Solar Lab clocked a full 0% to 100% AC charge in 58 minutes; your result will vary with conditions and the outlet you use.
+AC input is rated at 1,000W, and Pecron quotes 0% to 80% in 50 minutes. An independent tester clocked a full 0% to 100% AC charge in 58 minutes; your result will vary with conditions and the outlet you use.
 
 ### How much solar input does it accept?
 
@@ -183,11 +183,11 @@ Pecron lists UPS capability, but the station is not automatically a replacement 
 
 ### How much energy is available at the AC outlets?
 
-Less than the 960Wh rating. The Solar Lab measured about 80% efficiency at a full 1,500W inverter load. Usable energy varies with load, temperature, output type, and inverter idle time.
+Less than the 960Wh rating. An independent tester measured about 80% efficiency at a full 1,500W inverter load. Usable energy varies with load, temperature, output type, and inverter idle time.
 
 ### Does the F1000LFP waste power when it is turned on?
 
-Yes. The Solar Lab measured around 14W of idle consumption with the AC inverter enabled. Turn off AC output when it is not needed, especially overnight or during an emergency.
+Yes. An independent tester measured around 14W of idle consumption with the AC inverter enabled. Turn off AC output when it is not needed, especially overnight or during an emergency.
 
 ### What warranty does Pecron advertise?
 

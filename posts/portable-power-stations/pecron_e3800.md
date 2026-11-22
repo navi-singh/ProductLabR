@@ -171,6 +171,10 @@ With a 2,800W panel array under variable cloud, independent testing logged 2,400
 
 The same setup ran a 1,500W east-facing array and a 1,000W south-facing array simultaneously on the dual independent inputs. This avoids efficiency loss from series-connecting mismatched panels.
 
+### Idle drain
+
+An independent tester reported about 21W of idle consumption. Its article does not detail every output setting for that measurement, so treat comparisons with other stations as approximate.
+
 ### Inverter Efficiency
 
 At 84% efficiency, the E3800 loses about 614Wh per full cycle to heat. The Bluetti Elite 200 V2 is more efficient at 94%, but the Pecron is close to the class average.

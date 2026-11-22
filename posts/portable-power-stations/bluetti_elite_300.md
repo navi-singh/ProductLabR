@@ -134,9 +134,9 @@ The solar input accepts standard connectors, with no proprietary restrictions on
 
 ### 15W idle draw: efficient standby
 
-A 15W idle draw is among the lowest in the 3kWh class. For a unit kept plugged in as home backup, idle draw determines how much grid power it uses while waiting.
+An independent tester measured about 15W at idle. The review does not specify every output setting for that measurement.
 
-At 15W × 24 hours, consumption is 360Wh per day, compared with the OUPES Guardian 6000's 75W × 24 = 1,800Wh per day. Over a month, that is 10.8kWh versus 54kWh for always-on backup.
+At a constant 15W, idle consumption is about 360Wh per day before appliances draw power. Grid-connected standby consumption may differ and was not established by this measurement.
 
 ### XT90 DC port
 
