@@ -9,6 +9,19 @@ const BRAND_CASING: Record<string, string> = {
   solix: 'SOLIX',
   bluetti: 'Bluetti',
   jackery: 'Jackery',
+  dji: 'DJI',
+  insta360: 'Insta360',
+  gopro: 'GoPro',
+  hero13: 'HERO13',
+  sony: 'Sony',
+  bose: 'Bose',
+  wh: 'WH',
+  '1000xm5': '1000XM5',
+  x5: 'X5',
+  x6: 'X6',
+  ii: 'II',
+  v2: 'V2',
+  c1000: 'C1000',
   vs: 'vs',
   tv: 'TV',
   oled: 'OLED',
@@ -21,7 +34,8 @@ function prettify(segment: string): string {
   return segment
     .split('-')
     .map((word) => BRAND_CASING[word] ?? word.charAt(0).toUpperCase() + word.slice(1))
-    .join(' ');
+    .join(' ')
+    .replace(/\bWH (1000XM\d+)\b/g, 'WH-$1');
 }
 
 export interface Comparison {
