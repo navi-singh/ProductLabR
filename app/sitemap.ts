@@ -76,18 +76,14 @@ function priorityFor(route: string): number {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
-
   const staticEntries: MetadataRoute.Sitemap = ['', ...getStaticRoutes()].map((route) => ({
     url: canonicalUrl(route),
-    lastModified,
     changeFrequency: route === '' ? 'daily' : 'weekly',
     priority: priorityFor(route),
   }));
 
   const articleEntries: MetadataRoute.Sitemap = getAllPostSlugs().map((slug) => ({
     url: canonicalUrl(`/articles/${slug}`),
-    lastModified,
     changeFrequency: 'monthly',
     priority: 0.7,
   }));

@@ -28,9 +28,6 @@ export const rootMetadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: SITE_URL,
-    title: 'Verdict Hound - Expert Reviews You Can Trust',
-    description: 'Expert reviews of power stations, cameras, and tech gear.',
     siteName: 'Verdict Hound',
     images: [
       {
@@ -43,8 +40,6 @@ export const rootMetadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Verdict Hound - Expert Reviews You Can Trust',
-    description: 'Expert reviews of power stations, cameras, and tech gear.',
     images: [`${SITE_URL}/og-default.png`],
   },
 } satisfies Metadata;

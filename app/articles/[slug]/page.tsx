@@ -68,17 +68,22 @@ export async function generateMetadata({
 
   const { metadata } = post;
   const description = metadata.subtitle || `Expert review of the ${metadata.title} by Verdict Hound.`;
+  const title = /\breview\b/i.test(metadata.title)
+    ? metadata.title
+    : metadata.title.includes(':')
+      ? metadata.title.replace(':', ' Review:')
+      : `${metadata.title} Review`;
   const imageUrl = resolvePublicImage(
     metadata.productImage || metadata.heroImage || metadata.image,
   );
 
   return {
-    title: `${metadata.title} Review`,
+    title,
     description,
     authors: [{ name: metadata.author ?? 'Verdict Hound Team' }],
     alternates: { canonical: `/articles/${slug}` },
     openGraph: {
-      title: `${metadata.title} Review | Verdict Hound`,
+      title: `${title} | Verdict Hound`,
       description,
       type: 'article',
       siteName: 'Verdict Hound',
@@ -87,7 +92,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${metadata.title} Review | Verdict Hound`,
+      title: `${title} | Verdict Hound`,
       description,
     },
   };
