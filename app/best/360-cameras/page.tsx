@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 import { RankedProductCard } from '@/components/RankedProductCard';
 import { QuickPicks } from '@/components/QuickPicks';
@@ -14,11 +15,15 @@ import { comparisonRowFromPost, productNameFromTitle } from '@/lib/guide-data';
 import { categoryHref, isCategoryPublished } from '@/lib/taxonomy';
 import { canonicalUrl } from '@/lib/site-url';
 
+const PATH = categoryHref('360-cameras');
+const TITLE = 'Best 360 Cameras — Research-Based Reviews & Buying Guide';
+const DESCRIPTION =
+  'Compare dedicated Insta360 and DJI 360 cameras for reframing, low light, lens repair, editing and value. Source-based scores, not claimed hands-on testing.';
+
 export const metadata: Metadata = {
-  title: 'Best 360 Cameras — Research-Based Reviews & Buying Guide',
-  description:
-    'Compare dedicated Insta360 and DJI 360 cameras for reframing, low light, lens repair, editing and value. Source-based scores, not claimed hands-on testing.',
-  alternates: { canonical: canonicalUrl(categoryHref('360-cameras')) },
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: canonicalUrl(PATH) },
 };
 
 export default function Cameras360Page() {
@@ -49,6 +54,10 @@ export default function Cameras360Page() {
         ]
       : [];
   });
+  const guideItems = posts.map((post) => ({
+    name: productNameFromTitle(post.title),
+    href: `/articles/${post.slug}`,
+  }));
 
   return (
     <div className="min-h-screen bg-neutral-50">
@@ -59,6 +68,7 @@ export default function Cameras360Page() {
           { label: '360 Cameras' },
         ]}
       />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
       <div className="bg-gradient-to-br from-primary to-primary-dark px-6 py-10 text-white">
         <div className="mx-auto max-w-content">
           <p className="text-xs font-semibold uppercase tracking-wide text-white/80">
@@ -71,6 +81,7 @@ export default function Cameras360Page() {
             Capture the whole scene, then choose the frame. Compare the editing work, lens risk and
             usable image quality behind the resolution headline.
           </p>
+          <GuideUpdatedNote items={guideItems} />
           <p className="mt-4 max-w-2xl text-sm text-white/80">
             Research reviewed November 8, 2026. These are our editorial assessments of manufacturer
             documentation and independently reported testing. Verdict Hound has not tested these

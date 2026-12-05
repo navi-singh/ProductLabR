@@ -139,17 +139,18 @@ AI search means Google AI Overviews, ChatGPT search, Perplexity and Copilot.
 
 ---
 
-## Part 2 — Current state (audited 2026-11-18, updated after fixes)
+## Part 2 — Current state (audited 2026-11-18, updated 2026-12 after the SEO/AI-traffic pass; see [SEO-AI-TRAFFIC-PLAYBOOK.md](./SEO-AI-TRAFFIC-PLAYBOOK.md))
 
 | Area | Status | Evidence |
 | --- | --- | --- |
 | Canonical tag | ✅ HTTPS | `<link rel="canonical" href="https://verdicthound.com/...">` |
 | Sitemap / robots / OG / JSON-LD URLs | ✅ Fixed in code | Were `http://`; the workflow now sets `NEXT_PUBLIC_SITE_URL` to `https://verdicthound.com` |
-| HTTP → HTTPS redirect | ❌ Missing | `http://verdicthound.com` returns `200`, not `301` |
-| `www.` host | ❌ Broken | `https://www.verdicthound.com` returns Cloudflare `530` |
+| HTTP → HTTPS redirect | ✅ | `http://verdicthound.com` returns `301` to `https://` |
+| `www.` host | ✅ | `https://www.verdicthound.com` returns `301` to the apex |
 | Sitemap coverage | ✅ | 139 URLs, derived from routes and published categories |
-| Review structured data | ✅ | `Review`, `Product`, `Rating`, `BreadcrumbList`, `Organization`; `worstRating` fixed to `1` |
-| Author pages / `Person` schema | ❌ Missing | `/authors` returns 404 |
+| Review structured data | ✅ | `Product` with nested `Review` (brand, `positiveNotes`/`negativeNotes`, `dateModified`), `BreadcrumbList`, site `Organization`/`WebSite` graph; built in `lib/structured-data.ts` |
+| Guide / comparison structured data | ✅ | `Article` + `ItemList` with `dateModified` derived from the linked reviews (`components/seo/GuideJsonLd.tsx`) |
+| Author pages / `Person` schema | ⚠️ Partial | Organization authorship with methodology/about/disclosure links in every author box; named authors still needed (*owner*) |
 | Contact route | ✅ Added | `/contact`, linked from footer and About; *owner*: route `contact@verdicthound.com` |
 | About / methodology / disclosure / privacy | ✅ | Pages exist |
 | Default OG image, logo | ✅ | `og-default.png` and logo served |
@@ -157,9 +158,10 @@ AI search means Google AI Overviews, ChatGPT search, Perplexity and Copilot.
 | Retailer links | ⚠️ | 15 official manufacturer links added; 17 public reviews still have only search links (official pages blocked, redirected or discontinued) |
 | Competitor citations | ✅ Mostly | Competitor retailer link removed; one attributed measurement citation remains (Pecron F1000) |
 | Analytics | ✅ | GA4 installed, consent mode v2 |
-| Search Console / Bing verification | ❓ | No verification meta tag; confirm DNS verification in each console |
+| Search Console / Bing verification | ⚠️ Ready | Meta tags emitted when `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` / `NEXT_PUBLIC_BING_SITE_VERIFICATION` repo variables are set (*owner*) |
 | `/learn` | ✅ Hidden | Removed from navigation and sitemap, `noindex` |
-| `llms.txt` | — | Not present (optional; no proven ranking effect) |
+| `llms.txt`, RSS, JSON dataset | ✅ Added | `/llms.txt`, `/feed.xml`, `/reviews.json` (cheap; `llms.txt` has no proven ranking effect) |
+| AI crawler policy | ✅ | `app/robots.ts` explicitly allows AI search and assistant agents; confirm Cloudflare does not override it (*owner*) |
 | In-body outbound links | ✅ Fixed | `nofollow`, or `sponsored` when affiliate-tagged (P1-14) |
 | IndexNow | ✅ Added | Key file in `public/`; `scripts/indexnow.mjs` runs after each deploy |
 

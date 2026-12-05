@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { SectionLabel } from '@/components/SectionLabel';
 import { Newsletter } from '@/components/Newsletter';
 import AdBanner from '@/components/ads/AdBanner';
@@ -23,11 +24,15 @@ import {
   type PowerStationEntry,
 } from '@/lib/power-station-data';
 
+const PATH = '/best/power-stations';
+const TITLE = 'Best Portable Power Stations: Home Backup, Camping & More';
+const DESCRIPTION =
+  'Compare portable power stations for home outages, camping, RVs, and CPAP use. Check appliance runtime estimates, output, capacity, price, and trade-offs.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/power-stations' },
-  title: 'Best Portable Power Stations: Home Backup, Camping & More',
-  description:
-    'Compare portable power stations for home outages, camping, RVs, and CPAP use. Check appliance runtime estimates, output, capacity, price, and trade-offs.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 type HubCard = {
@@ -284,6 +289,7 @@ export default function PowerStationsHub() {
   const comparisonRows = allStations
     .slice(0, 10)
     .map((station, index) => stationComparisonRow(station, index + 1));
+  const guideItems = comparisonRows.map(({ name, href }) => ({ name, href }));
   const notableRows = allStations
     .slice(10, 16)
     .map((station, index) => stationComparisonRow(station, index + 11));
@@ -310,6 +316,7 @@ export default function PowerStationsHub() {
           { label: 'Power Stations' },
         ]}
       />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
 
       <section className="overflow-hidden rounded-2xl border border-neutral-200 bg-white">
         <div className="grid gap-8 bg-primary px-6 py-9 text-white md:grid-cols-[minmax(0,1.4fr)_minmax(16rem,0.6fr)] md:items-end md:px-10">
@@ -321,6 +328,7 @@ export default function PowerStationsHub() {
               Pick an appliance, enter its wattage, and compare estimated runtime against reviewed
               capacity and output.
             </p>
+            <GuideUpdatedNote items={guideItems} />
           </div>
           <div className="border-t border-white/20 pt-4 text-sm leading-relaxed text-white/80 md:border-l md:border-t-0 md:pl-6 md:pt-0">
             <p className="font-semibold text-white">

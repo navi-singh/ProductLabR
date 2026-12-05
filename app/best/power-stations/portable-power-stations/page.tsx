@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { SectionLabel } from '@/components/SectionLabel';
 import { QuickPicks } from '@/components/QuickPicks';
 import { RankedProductCard } from '@/components/RankedProductCard';
@@ -8,10 +9,15 @@ import { Newsletter } from '@/components/Newsletter';
 import AdBanner from '@/components/ads/AdBanner';
 import { ADSENSE_CONFIG } from '@/lib/adsense-config';
 
+const PATH = '/best/power-stations/portable-power-stations';
+const TITLE = 'Portable Power Stations: Reviews and Buying Guide';
+const DESCRIPTION =
+  'Compare portable power station reviews for camping, home backup, and off-grid use by capacity, output, recharge, and value.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/power-stations/portable-power-stations' },
-  title: 'Portable Power Stations: Reviews and Buying Guide',
-  description: 'Compare portable power station reviews for camping, home backup, and off-grid use by capacity, output, recharge, and value.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 interface StationEntry {
@@ -97,6 +103,8 @@ const quickPicks = [
   { label: 'Budget Pick', name: 'Anker Solix C1000', href: '/articles/anker_solix_c1000', score: 9.0, price: '$499' },
 ];
 
+const guideItems = powerStations.map(({ name, href }) => ({ name, href }));
+
 export default function PortablePowerStationsPage() {
   return (
     <div className="min-h-screen bg-neutral-50">
@@ -106,6 +114,7 @@ export default function PortablePowerStationsPage() {
         { label: 'Power Stations', href: '/best/power-stations' },
         { label: 'Portable Power Stations' },
       ]} />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
 
       <div className="bg-gradient-to-br from-primary to-primary-dark px-6 py-10 text-white">
         <div className="mx-auto max-w-content">
@@ -114,6 +123,7 @@ export default function PortablePowerStationsPage() {
           <p className="mt-2 max-w-2xl text-base text-white/80">
             Compare reviewed power stations for camping, selected home backup loads, and off-grid use. Each article explains its sources, evidence, and trade-offs.
           </p>
+          <GuideUpdatedNote items={guideItems} />
           <div className="mt-4 flex flex-wrap gap-2">
             {['768Wh – 4096Wh Capacity', '800W – 4000W Output', '$429 – $3,699'].map((tag) => (
               <span key={tag} className="rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs text-white/90">{tag}</span>

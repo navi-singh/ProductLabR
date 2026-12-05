@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { MetadataRoute } from 'next';
-import { getAllPostSlugs } from '../lib/Posts';
+import { getAllPostSlugs, getPostBySlug } from '../lib/Posts';
 import { canonicalUrl } from '../lib/site-url';
 import { PUBLISHED_CATEGORIES, isPublishedGuidePath } from '../lib/taxonomy';
 
@@ -82,11 +82,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: priorityFor(route),
   }));
 
-  const articleEntries: MetadataRoute.Sitemap = getAllPostSlugs().map((slug) => ({
-    url: canonicalUrl(`/articles/${slug}`),
-    changeFrequency: 'monthly',
-    priority: 0.7,
-  }));
+  // Google and Bing ignore priority/changefreq but use an accurate lastmod to
+  // schedule recrawls, so it is emitted only where a real review date exists.
+  const articleEntries: MetadataRoute.Sitemap = getAllPostSlugs().map((slug) => {
+    const meta = getPostBySlug(slug)?.metadata;
+    const lastModified = meta?.lastReviewed ?? meta?.date;
+    return {
+      url: canonicalUrl(`/articles/${slug}`),
+      ...(lastModified && !Number.isNaN(Date.parse(lastModified))
+        ? { lastModified: new Date(lastModified) }
+        : {}),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    };
+  });
 
   return [...staticEntries, ...articleEntries];
 }

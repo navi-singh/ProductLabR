@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { GuideJsonLd } from '@/components/seo/GuideJsonLd';
 import { ComparisonArticle, type ComparisonArticleData } from '@/components/ComparisonArticle';
 
 const article: ComparisonArticleData = {
@@ -116,14 +117,30 @@ const article: ComparisonArticleData = {
   ],
 };
 
+const PATH = '/best/power-stations/compare/anker-solix-c1000-gen-2-vs-ecoflow-delta-3-plus';
+const guideItems = [article.left, article.right].map(({ name, slug }) => ({
+  name,
+  href: `/articles/${slug}`,
+}));
+
 export const metadata: Metadata = {
   title: article.title,
   description: article.description,
   alternates: {
-    canonical: '/best/power-stations/compare/anker-solix-c1000-gen-2-vs-ecoflow-delta-3-plus',
+    canonical: PATH,
   },
 };
 
 export default function Page() {
-  return <ComparisonArticle article={article} />;
+  return (
+    <>
+      <GuideJsonLd
+        title={article.title}
+        description={article.description}
+        path={PATH}
+        items={guideItems}
+      />
+      <ComparisonArticle article={article} />
+    </>
+  );
 }

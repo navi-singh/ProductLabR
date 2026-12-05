@@ -1,5 +1,7 @@
 export interface PostMetadata {
   title: string;
+  /** Optional short <title> for search results; the H1 keeps `title`. */
+  seoTitle?: string;
   date: string;
   subtitle: string;
   slug: string;

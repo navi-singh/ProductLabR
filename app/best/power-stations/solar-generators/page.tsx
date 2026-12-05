@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { SectionLabel } from '@/components/SectionLabel';
 import { QuickPicks } from '@/components/QuickPicks';
 import { RankedProductCard } from '@/components/RankedProductCard';
@@ -8,10 +9,15 @@ import AdBanner from '@/components/ads/AdBanner';
 import { ADSENSE_CONFIG } from '@/lib/adsense-config';
 import { getStationsByFeature, getQuickPicks } from '@/lib/power-station-data';
 
+const PATH = '/best/power-stations/solar-generators';
+const TITLE = 'Best Solar Generators: Portable Power Stations with Solar Charging';
+const DESCRIPTION =
+  'Compare battery power stations with solar input for off-grid and emergency use. Check compatible panels and input limits.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/power-stations/solar-generators' },
-  title: 'Best Solar Generators: Portable Power Stations with Solar Charging',
-  description: 'Compare battery power stations with solar input for off-grid and emergency use. Check compatible panels and input limits.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 export default function SolarGeneratorsPage() {
@@ -19,6 +25,8 @@ export default function SolarGeneratorsPage() {
   const kits = getStationsByFeature('solar-kit');
   const stations = [...solar, ...kits].filter((s, i, arr) => arr.findIndex((x) => x.slug === s.slug) === i);
   const quickPicks = getQuickPicks(stations);
+
+  const guideItems = stations.map((s) => ({ name: s.title, href: `/articles/${s.slug}` }));
 
   return (
     <div className="min-h-screen bg-neutral-50">
@@ -28,6 +36,7 @@ export default function SolarGeneratorsPage() {
         { label: 'Power Stations', href: '/best/power-stations' },
         { label: 'Solar Generators' },
       ]} />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
 
       <div className="bg-gradient-to-br from-primary to-primary-dark px-6 py-10 text-white">
         <div className="mx-auto max-w-content">
@@ -36,6 +45,7 @@ export default function SolarGeneratorsPage() {
           <p className="mt-2 max-w-2xl text-base text-white/80">
             Compare battery stations with solar input for off-grid and outage use. Confirm compatible panel voltage, connector, and input limits for each model.
           </p>
+          <GuideUpdatedNote items={guideItems} />
           <div className="mt-4 flex flex-wrap gap-2">
             {['800W+ Solar Input', 'Off-Grid Ready', 'LiFePO4 Battery'].map((tag) => (
               <span key={tag} className="rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs text-white/90">{tag}</span>

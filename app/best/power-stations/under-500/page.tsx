@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { SectionLabel } from '@/components/SectionLabel';
 import { QuickPicks } from '@/components/QuickPicks';
 import { RankedProductCard } from '@/components/RankedProductCard';
@@ -8,15 +9,22 @@ import AdBanner from '@/components/ads/AdBanner';
 import { ADSENSE_CONFIG } from '@/lib/adsense-config';
 import { getStationsUnderPrice, getQuickPicks } from '@/lib/power-station-data';
 
+const PATH = '/best/power-stations/under-500';
+const TITLE = 'Best Portable Power Stations Under $500';
+const DESCRIPTION =
+  'Compare reviewed portable power stations with listed prices under $500, including capacity, output, and trade-offs.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/power-stations/under-500' },
-  title: 'Best Portable Power Stations Under $500',
-  description: 'Compare reviewed portable power stations with listed prices under $500, including capacity, output, and trade-offs.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 export default function Under500Page() {
   const stations = getStationsUnderPrice(500);
   const quickPicks = getQuickPicks(stations);
+
+  const guideItems = stations.map((s) => ({ name: s.title, href: `/articles/${s.slug}` }));
 
   return (
     <div className="min-h-screen bg-neutral-50">
@@ -26,6 +34,7 @@ export default function Under500Page() {
         { label: 'Power Stations', href: '/best/power-stations' },
         { label: 'Under $500' },
       ]} />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
 
       <div className="bg-gradient-to-br from-primary to-primary-dark px-6 py-10 text-white">
         <div className="mx-auto max-w-content">
@@ -34,6 +43,7 @@ export default function Under500Page() {
           <p className="mt-2 max-w-2xl text-base text-white/80">
             Compare reviewed models with a listed starting price under $500. Check battery capacity and continuous output against the devices you need to run.
           </p>
+          <GuideUpdatedNote items={guideItems} />
           <div className="mt-4 flex flex-wrap gap-2">
             {['Under $500', 'Compare listed prices', 'Check capacity and output'].map((tag) => (
               <span key={tag} className="rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs text-white/90">{tag}</span>

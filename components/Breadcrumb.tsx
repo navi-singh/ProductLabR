@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { SITE_URL } from '@/lib/site-url';
+import { canonicalUrl } from '@/lib/site-url';
 
 export interface BreadcrumbItem {
   label: string;
@@ -18,7 +18,7 @@ export function Breadcrumb({ items }: BreadcrumbProps) {
       '@type': 'ListItem',
       position: i + 1,
       name: item.label,
-      ...(item.href ? { item: `${SITE_URL}${item.href}` } : {}),
+      ...(item.href ? { item: canonicalUrl(item.href) } : {}),
     })),
   };
 

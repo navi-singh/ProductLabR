@@ -1,16 +1,21 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { QuickPickStrip } from '@/components/guides/QuickPickStrip';
 import { RankedProductCard } from '@/components/RankedProductCard';
 import { SectionLabel } from '@/components/SectionLabel';
 import { getQuickPicks, getStationsUnderPrice } from '@/lib/power-station-data';
 
+const PATH = '/best/power-stations/under-300';
+const TITLE = 'Best Power Stations Under $300';
+const DESCRIPTION =
+  'Compare reviewed portable power stations with listed prices under $300. Check battery capacity, continuous output, charging, and trade-offs.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/power-stations/under-300' },
-  title: 'Best Power Stations Under $300',
-  description:
-    'Compare reviewed portable power stations with listed prices under $300. Check battery capacity, continuous output, charging, and trade-offs.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 export default function PowerStationsUnder300Page() {
@@ -31,6 +36,8 @@ export default function PowerStationsUnder300Page() {
           : 'Selected from reviews with a listed starting price under $300.',
     }));
 
+  const guideItems = stations.map((s) => ({ name: s.title, href: `/articles/${s.slug}` }));
+
   return (
     <div className="min-h-screen bg-neutral-50">
       <Breadcrumb
@@ -41,6 +48,7 @@ export default function PowerStationsUnder300Page() {
           { label: 'Under $300' },
         ]}
       />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
       <header className="bg-primary px-6 py-9 text-white">
         <div className="mx-auto max-w-content">
           <SectionLabel className="text-white/70">Power stations by budget</SectionLabel>
@@ -52,6 +60,7 @@ export default function PowerStationsUnder300Page() {
             inexpensive station may not have enough capacity or output for your appliance, so check
             both before buying.
           </p>
+          <GuideUpdatedNote items={guideItems} />
         </div>
       </header>
 

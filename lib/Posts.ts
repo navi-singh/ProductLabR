@@ -59,6 +59,7 @@ export function getPostBySlug(slug: string): { metadata: PostMetadata; content: 
 
     const metadata: PostMetadata = {
       title: matterResult.data.title,
+      seoTitle: matterResult.data.seoTitle,
       date: matterResult.data.date,
       subtitle: matterResult.data.subtitle,
       slug: slug,

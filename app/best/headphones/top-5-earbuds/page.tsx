@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { SectionLabel } from '@/components/SectionLabel';
 import { QuickPicks } from '@/components/QuickPicks';
 import { RankedProductCard } from '@/components/RankedProductCard';
@@ -8,10 +9,15 @@ import { Newsletter } from '@/components/Newsletter';
 import AdBanner from '@/components/ads/AdBanner';
 import { ADSENSE_CONFIG } from '@/lib/adsense-config';
 
+const PATH = '/best/headphones/top-5-earbuds';
+const TITLE = 'Top 5 Wireless Earbuds - Best True Wireless Earbuds Ranked';
+const DESCRIPTION =
+  'The best true wireless earbuds ranked by our experts. Sony WF-1000XM5, AirPods Pro 2, Jabra Elite 10, and more — expert-tested and ranked.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/headphones/top-5-earbuds' },
-  title: 'Top 5 Wireless Earbuds 2025 - Best True Wireless Earbuds Ranked',
-  description: 'The best true wireless earbuds ranked by our experts. Sony WF-1000XM5, AirPods Pro 2, Jabra Elite 10, and more — expert-tested and ranked.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 interface EarbudEntry {
@@ -25,7 +31,7 @@ const earbuds: EarbudEntry[] = [
     rank: 1,
     name: 'Sony WF-1000XM5',
     href: '/articles/sony_wf1000xm5',
-    summary: 'World-class ANC, LDAC hi-res audio, and a dramatically more compact design than the XM4 — the best true wireless earbuds available in 2025.',
+    summary: 'World-class ANC, LDAC hi-res audio, and a dramatically more compact design than the XM4 — the best true wireless earbuds available.',
     score: 9.3,
     price: '$279',
     badge: 'best-overall' as const,
@@ -77,6 +83,8 @@ const quickPicks = [
   { label: 'Budget Pick', name: 'Nothing Ear (2)', href: '/articles/nothing_ear_2', score: 8.7, price: '$149' },
 ];
 
+const guideItems = earbuds.map(({ name, href }) => ({ name, href }));
+
 export default function TopEarbudsPage() {
   return (
     <div className="min-h-screen bg-neutral-50">
@@ -86,14 +94,16 @@ export default function TopEarbudsPage() {
         { label: 'Headphones', href: '/best/headphones' },
         { label: 'Top 5 Earbuds' },
       ]} />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
 
       <div className="bg-gradient-to-br from-primary to-primary-dark px-6 py-10 text-white">
         <div className="mx-auto max-w-content">
           <SectionLabel className="text-white/70">Buying Guide</SectionLabel>
-          <h1 className="text-3xl font-extrabold tracking-tight md:text-4xl">Top 5 Wireless Earbuds 2025</h1>
+          <h1 className="text-3xl font-extrabold tracking-tight md:text-4xl">Top 5 Wireless Earbuds</h1>
           <p className="mt-2 max-w-2xl text-base text-white/80">
             The best true wireless earbuds ranked by sound quality, ANC performance, battery life, and fit. Tested across commutes, workouts, and work sessions.
           </p>
+          <GuideUpdatedNote items={guideItems} />
           <div className="mt-4 flex flex-wrap gap-2">
             {['ANC Measured', '6–8hr Earbud Battery', '$149 – $279'].map((tag) => (
               <span key={tag} className="rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs text-white/90">{tag}</span>

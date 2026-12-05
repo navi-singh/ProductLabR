@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { PowerStationRuntimeCalculator } from '@/components/PowerStationRuntimeCalculator';
 import { QuickPickStrip } from '@/components/guides/QuickPickStrip';
 import { RankedProductCard } from '@/components/RankedProductCard';
@@ -12,11 +13,15 @@ import {
   type PowerStationEntry,
 } from '@/lib/power-station-data';
 
+const PATH = '/best/power-stations/house-backup-power-stations';
+const TITLE = 'Power Stations for Home Backup During Outages';
+const DESCRIPTION =
+  'Compare high-capacity battery stations for selected home backup loads. Check output, capacity, expansion, and connection requirements.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/power-stations/house-backup-power-stations' },
-  title: 'Power Stations for Home Backup During Outages',
-  description:
-    'Compare high-capacity battery stations for selected home backup loads. Check output, capacity, expansion, and connection requirements.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 function capacityWh(station: PowerStationEntry): number {
@@ -51,6 +56,8 @@ export default function HomeBackupPowerStationsPage() {
     score: station.score,
   }));
 
+  const guideItems = stations.map((s) => ({ name: s.title, href: `/articles/${s.slug}` }));
+
   return (
     <div className="min-h-screen bg-neutral-50">
       <Breadcrumb
@@ -61,6 +68,7 @@ export default function HomeBackupPowerStationsPage() {
           { label: 'Home Backup' },
         ]}
       />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
       <header className="bg-primary px-6 py-9 text-white">
         <div className="mx-auto max-w-content">
           <SectionLabel className="text-white/70">Power stations by use case</SectionLabel>
@@ -72,6 +80,7 @@ export default function HomeBackupPowerStationsPage() {
             portable station does not automatically power an entire house; confirm your loads,
             output, runtime, and connection method.
           </p>
+          <GuideUpdatedNote items={guideItems} />
         </div>
       </header>
 

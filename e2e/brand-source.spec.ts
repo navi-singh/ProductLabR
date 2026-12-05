@@ -13,7 +13,8 @@ import { decodeEntities } from '../components/TableOfContents';
 import { getAllPostSlugs, getPostBySlug } from '../lib/Posts';
 import { getArticleRedirect } from '../lib/redirects';
 import { rootMetadata } from '../lib/site-metadata';
-import { SITE_URL } from '../lib/site-url';
+import { SITE_URL, canonicalUrl } from '../lib/site-url';
+import { ORGANIZATION_ID } from '../lib/structured-data';
 import { isCategoryPublished, isPublishedGuidePath } from '../lib/taxonomy';
 import routeBaseline from './fixtures/pre-rebrand-routes.json';
 
@@ -105,7 +106,8 @@ function reviewSchema(page: unknown) {
     (node) => node.type === 'script' && node.props.type === 'application/ld+json',
   );
   expect(script?.props.dangerouslySetInnerHTML?.__html).toBeTruthy();
-  return JSON.parse(script!.props.dangerouslySetInnerHTML!.__html);
+  const { '@graph': graph } = JSON.parse(script!.props.dangerouslySetInnerHTML!.__html);
+  return graph.find((entity: { '@type': string }) => entity['@type'] === 'Product').review;
 }
 
 test('publication identity reaches navigation, page copy, metadata and consent copy', () => {
@@ -145,15 +147,17 @@ test('review metadata contract and structured data preserve team and named autho
     expect(metadata.openGraph?.siteName).toBe('Verdict Hound');
     expect(metadata.twitter?.title).toContain('Review | Verdict Hound');
     const teamMetadata = { ...rootMetadata, ...metadata };
-    expect(teamMetadata.authors).toEqual([{ name: 'Verdict Hound Team' }]);
+    expect(teamMetadata.authors).toEqual([
+      { name: 'Verdict Hound Team', url: canonicalUrl('/about') },
+    ]);
     expect(teamMetadata.publisher).toBe('Verdict Hound');
     expect(teamMetadata.openGraph).toEqual(metadata.openGraph);
-    expect(review.publisher).toMatchObject({
+    expect(review.publisher).toEqual({ '@id': ORGANIZATION_ID });
+    expect(review.author).toEqual({
       '@type': 'Organization',
+      '@id': ORGANIZATION_ID,
       name: 'Verdict Hound',
-      url: SITE_URL,
     });
-    expect(review.author).toEqual({ '@type': 'Organization', name: 'Verdict Hound Team' });
     expect(review.url).toBe(`${SITE_URL}/articles/${slug}/`);
     expect(findNode(page, (node) => node.type === AuthorBio)?.props.authorName).toBe(
       'Verdict Hound Team',
@@ -169,7 +173,9 @@ test('review metadata contract and structured data preserve team and named autho
   if (isCategoryPublished('knives-tools')) {
     const namedMetadata = await generateMetadata({ params: Promise.resolve({ slug: namedSlug }) });
     const namedMerged = { ...rootMetadata, ...namedMetadata };
-    expect(namedMerged.authors).toEqual([{ name: 'Anthony Sculimbrene' }]);
+    expect(namedMerged.authors).toEqual([
+      { name: 'Anthony Sculimbrene', url: canonicalUrl('/about') },
+    ]);
     expect(namedMerged.publisher).toBe('Verdict Hound');
     const named = await ArticlePage({ params: Promise.resolve({ slug: namedSlug }) });
     expect(reviewSchema(named).author).toEqual({ '@type': 'Person', name: 'Anthony Sculimbrene' });

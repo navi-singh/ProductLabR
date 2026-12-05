@@ -1,20 +1,27 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { SectionLabel } from '@/components/SectionLabel';
 import { ComparisonCard } from '@/components/ComparisonCard';
 import { Newsletter } from '@/components/Newsletter';
 import { getStationsBySlugs } from '@/lib/power-station-data';
 
+const PATH = '/best/power-stations/compare/ecoflow-delta-pro-ultra-x-vs-anker-solix-e10';
+const TITLE = 'EcoFlow Delta Pro Ultra X vs Anker SOLIX E10: Home Backup Comparison';
+const DESCRIPTION =
+  'Side-by-side comparison of the EcoFlow Delta Pro Ultra X and Anker SOLIX E10 for home backup planning.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/power-stations/compare/ecoflow-delta-pro-ultra-x-vs-anker-solix-e10' },
-  title: 'EcoFlow Delta Pro Ultra X vs Anker SOLIX E10: Home Backup Comparison',
-  description: 'Side-by-side comparison of the EcoFlow Delta Pro Ultra X and Anker SOLIX E10 for home backup planning.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 export default function CompareEcoflowDeltaProUltraXVsAnkerSolixE10() {
   const [a, b] = getStationsBySlugs(['ecoflow_delta_pro_ultra_x', 'anker_solix_e10']);
   if (!a || !b) return null;
+  const guideItems = [a, b].map((s) => ({ name: s.title, href: `/articles/${s.slug}` }));
   return (
     <div className="min-h-screen bg-neutral-50">
       <Breadcrumb items={[
@@ -24,12 +31,14 @@ export default function CompareEcoflowDeltaProUltraXVsAnkerSolixE10() {
         { label: 'Compare' },
         { label: 'Delta Pro Ultra X vs SOLIX E10' },
       ]} />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
       <div className="mx-auto max-w-content px-4 py-8 sm:px-6">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-[7fr_3fr]">
           <main className="space-y-6">
             <div>
               <SectionLabel>Head-to-Head</SectionLabel>
               <h1 className="text-2xl font-extrabold text-neutral-900 mb-6">EcoFlow Delta Pro Ultra X vs Anker SOLIX E10</h1>
+              <GuideUpdatedNote items={guideItems} className="mb-4 text-xs text-neutral-500" />
               <ComparisonCard
                 a={a}
                 b={b}

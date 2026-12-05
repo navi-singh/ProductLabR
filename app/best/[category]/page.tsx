@@ -5,6 +5,7 @@ import Link from 'next/link';
 import type { PostMetadata } from '@/components/PostMetadata';
 import { notFound } from 'next/navigation';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { Newsletter } from '@/components/Newsletter';
 import { OptimizedImage } from '@/components/OptimizedImage';
 import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
@@ -67,6 +68,8 @@ function categoryComparisonRow(post: PostMetadata, rank: number): ComparisonRow 
   };
 }
 
+const hubTitle = (name: string) => `Best ${name} — Reviews & Buying Guide`;
+
 export async function generateMetadata({
   params,
 }: {
@@ -78,7 +81,7 @@ export async function generateMetadata({
   if (!category || !isCategoryPublished(slug)) notFound();
 
   return {
-    title: `Best ${category.name} — Reviews & Buying Guide`,
+    title: hubTitle(category.name),
     description: category.description,
     alternates: { canonical: canonicalUrl(`/best/${category.slug}`) },
   };
@@ -108,6 +111,7 @@ export default async function CategoryHubPage({
   const comparisonRows = posts
     .slice(0, 8)
     .map((post, index) => categoryComparisonRow(post, index + 1));
+  const guideItems = posts.map((post) => ({ name: post.title, href: `/articles/${post.slug}` }));
 
   return (
     <div className="min-h-screen bg-neutral-50">
@@ -117,6 +121,12 @@ export default async function CategoryHubPage({
           { label: 'Buying guides', href: '/best' },
           { label: category.shortName },
         ]}
+      />
+      <GuideJsonLd
+        title={hubTitle(category.name)}
+        description={category.description}
+        path={`/best/${category.slug}`}
+        items={guideItems}
       />
 
       <div className="bg-gradient-to-br from-primary to-primary-dark px-6 py-10 text-white">
@@ -128,6 +138,7 @@ export default async function CategoryHubPage({
             Best {category.name}
           </h1>
           <p className="mt-2 max-w-2xl text-base text-white/80">{category.description}</p>
+          <GuideUpdatedNote items={guideItems} />
           <p className="mt-3 text-xs text-white/70">Ranked by our score.</p>
         </div>
       </div>

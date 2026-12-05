@@ -8,6 +8,7 @@ import { MobileBottomNav } from '@/components/MobileBottomNav';
 import { CookieConsent } from '@/components/CookieConsent';
 import { rootMetadata } from '@/lib/site-metadata';
 import { SITE_URL } from '@/lib/site-url';
+import { siteGraphJsonLd } from '@/lib/structured-data';
 import getPostMetadata from '@/components/getPostMetadata';
 import '../styles/layers.css';
 import '../styles/global.css';
@@ -39,13 +40,7 @@ export default function RootLayout({
 
   const gaId = process.env.NEXT_PUBLIC_GA_ID;
 
-  const orgJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: 'Verdict Hound',
-    url: SITE_URL,
-    logo: `${SITE_URL}/images/logo.png`,
-  };
+  const orgJsonLd = siteGraphJsonLd();
 
   return (
     <html lang="en" className={`${inter.variable} ${newsreader.variable}`} suppressHydrationWarning>
@@ -63,6 +58,8 @@ export default function RootLayout({
         <meta name="theme-color" content="#0A2540" />
         <link rel="apple-touch-icon" href={`${SITE_URL}/apple-touch-icon.png`} />
         <link rel="manifest" href={`${SITE_URL}/site.webmanifest`} />
+        <link rel="alternate" type="application/rss+xml" title="Verdict Hound reviews" href={`${SITE_URL}/feed.xml`} />
+        <link rel="alternate" type="text/plain" title="LLM-readable site guide" href={`${SITE_URL}/llms.txt`} />
       </head>
       <body className="bg-neutral-50 font-sans text-neutral-700 antialiased">
         <script

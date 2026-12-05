@@ -24,6 +24,7 @@ The file has **two parts**:
 ---
 title: "EcoFlow Delta 3 Plus"
 subtitle: "A 1 kWh powerhouse with the fastest recharge in its class"
+seoTitle: "EcoFlow Delta 3 Plus Review: Fastest 1 kWh Recharge"   # optional, ≤60 chars; search-result title only
 date: "2026-04-10"
 author: "Jane Doe"
 price: "$999"

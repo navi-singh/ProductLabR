@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { SectionLabel } from '@/components/SectionLabel';
 import { QuickPicks } from '@/components/QuickPicks';
 import { RankedProductCard } from '@/components/RankedProductCard';
@@ -8,10 +9,15 @@ import { Newsletter } from '@/components/Newsletter';
 import AdBanner from '@/components/ads/AdBanner';
 import { ADSENSE_CONFIG } from '@/lib/adsense-config';
 
+const PATH = '/best/headphones/top-5-wireless-headphones';
+const TITLE = 'Top 5 Wireless Headphones - Best Over-Ear Headphones Ranked';
+const DESCRIPTION =
+  'The best wireless over-ear headphones ranked by our experts. Sony XM5, Bose QuietComfort Ultra, Sennheiser Momentum 4, and more — tested and ranked.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/headphones/top-5-wireless-headphones' },
-  title: 'Top 5 Wireless Headphones 2025 - Best Over-Ear Headphones Ranked',
-  description: 'The best wireless over-ear headphones ranked by our experts. Sony XM5, Bose QuietComfort Ultra, Sennheiser Momentum 4, and more — tested and ranked.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 interface HeadphoneEntry {
@@ -77,6 +83,8 @@ const quickPicks = [
   { label: 'Budget Pick', name: 'Beats Studio Pro', href: '/articles/beats_studio_pro', score: 8.6, price: '$349' },
 ];
 
+const guideItems = headphones.map(({ name, href }) => ({ name, href }));
+
 export default function TopWirelessHeadphonesPage() {
   return (
     <div className="min-h-screen bg-neutral-50">
@@ -86,14 +94,16 @@ export default function TopWirelessHeadphonesPage() {
         { label: 'Headphones', href: '/best/headphones' },
         { label: 'Top 5 Wireless Headphones' },
       ]} />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
 
       <div className="bg-gradient-to-br from-primary to-primary-dark px-6 py-10 text-white">
         <div className="mx-auto max-w-content">
           <SectionLabel className="text-white/70">Buying Guide</SectionLabel>
-          <h1 className="text-3xl font-extrabold tracking-tight md:text-4xl">Top 5 Wireless Headphones 2025</h1>
+          <h1 className="text-3xl font-extrabold tracking-tight md:text-4xl">Top 5 Wireless Headphones</h1>
           <p className="mt-2 max-w-2xl text-base text-white/80">
             The best over-ear wireless headphones ranked by ANC performance, sound quality, battery life, and value. Expert-tested to help you find the perfect pair.
           </p>
+          <GuideUpdatedNote items={guideItems} />
           <div className="mt-4 flex flex-wrap gap-2">
             {['ANC Measured', '30–60hr Battery', '$248 – $349'].map((tag) => (
               <span key={tag} className="rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs text-white/90">{tag}</span>

@@ -1,20 +1,27 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { SectionLabel } from '@/components/SectionLabel';
 import { ComparisonCard } from '@/components/ComparisonCard';
 import { Newsletter } from '@/components/Newsletter';
 import { getStationsBySlugs } from '@/lib/power-station-data';
 
+const PATH = '/best/power-stations/compare/bluetti-elite-200-v2-vs-anker-solix-c2000-gen2';
+const TITLE = 'Bluetti Elite 200 V2 vs Anker SOLIX C2000 Gen 2: Which Should You Buy?';
+const DESCRIPTION =
+  'Side-by-side comparison of the Bluetti Elite 200 V2 and Anker SOLIX C2000 Gen 2. Expert analysis of efficiency, solar input, and value.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/power-stations/compare/bluetti-elite-200-v2-vs-anker-solix-c2000-gen2' },
-  title: 'Bluetti Elite 200 V2 vs Anker SOLIX C2000 Gen 2: Which Should You Buy?',
-  description: 'Side-by-side comparison of the Bluetti Elite 200 V2 and Anker SOLIX C2000 Gen 2. Expert analysis of efficiency, solar input, and value.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 export default function CompareBluettiElite200V2VsAnkerC2000Gen2() {
   const [a, b] = getStationsBySlugs(['bluetti_elite_200_v2', 'anker_solix_c2000_gen2']);
   if (!a || !b) return null;
+  const guideItems = [a, b].map((s) => ({ name: s.title, href: `/articles/${s.slug}` }));
   return (
     <div className="min-h-screen bg-neutral-50">
       <Breadcrumb items={[
@@ -24,12 +31,14 @@ export default function CompareBluettiElite200V2VsAnkerC2000Gen2() {
         { label: 'Compare' },
         { label: 'Elite 200 V2 vs C2000 Gen 2' },
       ]} />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
       <div className="mx-auto max-w-content px-4 py-8 sm:px-6">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-[7fr_3fr]">
           <main className="space-y-6">
             <div>
               <SectionLabel>Head-to-Head</SectionLabel>
               <h1 className="text-2xl font-extrabold text-neutral-900 mb-6">Bluetti Elite 200 V2 vs Anker SOLIX C2000 Gen 2</h1>
+              <GuideUpdatedNote items={guideItems} className="mb-4 text-xs text-neutral-500" />
               <ComparisonCard
                 a={a}
                 b={b}

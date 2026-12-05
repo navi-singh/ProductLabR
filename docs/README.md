@@ -32,6 +32,7 @@ Deep technical references — open when you need exact field names, route paths,
 These live at the repo root because they were authored before this docs tree existed. Linked here for discoverability.
 
 - **[SEO-GUIDE.md](./SEO-GUIDE.md)** — Discoverability concepts, current SEO audit, and launch-readiness plan
+- **[SEO-AI-TRAFFIC-PLAYBOOK.md](./SEO-AI-TRAFFIC-PLAYBOOK.md)** — Top SEO and AI-traffic improvements, iteration log, and owner actions
 - **[PRODUCTION.md](../PRODUCTION.md)** — Deployment checklist, performance targets, post-deploy validation
 - **[ADSENSE_SETUP.md](../ADSENSE_SETUP.md)** — How to wire AdSense in production
 - **[BEST_SECTION_README.md](../BEST_SECTION_README.md)** — Background on the "Best of" hub

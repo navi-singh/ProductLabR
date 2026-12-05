@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { SectionLabel } from '@/components/SectionLabel';
 import { QuickPicks } from '@/components/QuickPicks';
 import { RankedProductCard } from '@/components/RankedProductCard';
@@ -8,15 +9,22 @@ import AdBanner from '@/components/ads/AdBanner';
 import { ADSENSE_CONFIG } from '@/lib/adsense-config';
 import { getStationsByFeature, getQuickPicks } from '@/lib/power-station-data';
 
+const PATH = '/best/power-stations/240v-power-stations';
+const TITLE = 'Best 240V Portable Power Stations';
+const DESCRIPTION =
+  'Compare reviewed power stations with listed 240V split-phase output and check appliance and connection requirements.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/power-stations/240v-power-stations' },
-  title: 'Best 240V Portable Power Stations',
-  description: 'Compare reviewed power stations with listed 240V split-phase output and check appliance and connection requirements.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 export default function TwoFortyVPowerStationsPage() {
   const stations = getStationsByFeature('240v');
   const quickPicks = getQuickPicks(stations);
+
+  const guideItems = stations.map((s) => ({ name: s.title, href: `/articles/${s.slug}` }));
 
   return (
     <div className="min-h-screen bg-neutral-50">
@@ -26,6 +34,7 @@ export default function TwoFortyVPowerStationsPage() {
         { label: 'Power Stations', href: '/best/power-stations' },
         { label: '240V Power Stations' },
       ]} />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
 
       <div className="bg-gradient-to-br from-primary to-primary-dark px-6 py-10 text-white">
         <div className="mx-auto max-w-content">
@@ -34,6 +43,7 @@ export default function TwoFortyVPowerStationsPage() {
           <p className="mt-2 max-w-2xl text-base text-white/80">
             Compare reviewed models with listed 240V split-phase output. Verify the appliance load and connection requirements before choosing a system.
           </p>
+          <GuideUpdatedNote items={guideItems} />
           <div className="mt-4 flex flex-wrap gap-2">
             {['240V Output', 'Split-Phase', 'Home Backup'].map((tag) => (
               <span key={tag} className="rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs text-white/90">{tag}</span>

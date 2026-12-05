@@ -35,7 +35,8 @@ import { AffiliateDisclosure } from '../../../components/AffiliateDisclosure';
 import { getCategoryByContentDir } from '../../../lib/taxonomy';
 import AdBanner from '../../../components/ads/AdBanner';
 import { ADSENSE_CONFIG } from '../../../lib/adsense-config';
-import { SITE_URL, canonicalUrl } from '../../../lib/site-url';
+import { canonicalUrl } from '../../../lib/site-url';
+import { absoluteUrl, reviewJsonLd } from '../../../lib/structured-data';
 import { getArticleRedirect, getArticleRedirectSlugs } from '../../../lib/redirects';
 import { emptyRouteSlug } from '../../../data/static-export.json';
 
@@ -68,19 +69,23 @@ export async function generateMetadata({
 
   const { metadata } = post;
   const description = metadata.subtitle || `Expert review of the ${metadata.title} by Verdict Hound.`;
-  const title = /\breview\b/i.test(metadata.title)
+  const title = metadata.seoTitle
+    ? metadata.seoTitle
+    : /\breview\b/i.test(metadata.title)
     ? metadata.title
     : metadata.title.includes(':')
       ? metadata.title.replace(':', ' Review:')
       : `${metadata.title} Review`;
-  const imageUrl = resolvePublicImage(
-    metadata.productImage || metadata.heroImage || metadata.image,
-  );
+  const imageUrl =
+    resolvePublicImage(metadata.productImage || metadata.heroImage || metadata.image) ??
+    '/og-default.png';
+  const ogImage = { url: absoluteUrl(imageUrl), alt: metadata.imageAlt || metadata.title };
 
   return {
-    title,
+    // The " | Verdict Hound" suffix only fits when the product title is short; SERPs cut at ~60 chars.
+    title: title.length > 44 ? { absolute: title } : title,
     description,
-    authors: [{ name: metadata.author ?? 'Verdict Hound Team' }],
+    authors: [{ name: metadata.author ?? 'Verdict Hound Team', url: canonicalUrl('/about') }],
     alternates: { canonical: `/articles/${slug}` },
     openGraph: {
       title: `${title} | Verdict Hound`,
@@ -88,12 +93,15 @@ export async function generateMetadata({
       type: 'article',
       siteName: 'Verdict Hound',
       url: canonicalUrl(`/articles/${slug}`),
-      ...(imageUrl ? { images: [{ url: imageUrl }] } : {}),
+      publishedTime: metadata.date,
+      modifiedTime: metadata.lastReviewed ?? metadata.date,
+      images: [ogImage],
     },
     twitter: {
       card: 'summary_large_image',
       title: `${title} | Verdict Hound`,
       description,
+      images: [ogImage.url],
     },
   };
 }
@@ -163,40 +171,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     ? Object.entries(metadata.retailerLinks)[0]
     : undefined;
 
-  const author = metadata.author ?? 'Verdict Hound Team';
-
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Review',
-    name: metadata.title,
-    description: metadata.subtitle ?? undefined,
-    author: {
-      '@type': author === 'Verdict Hound Team' ? 'Organization' : 'Person',
-      name: author,
-    },
-    publisher: {
-      '@type': 'Organization',
-      name: 'Verdict Hound',
-      url: SITE_URL,
-    },
-    datePublished: metadata.date,
-    reviewRating: showRating
-      ? {
-          '@type': 'Rating',
-          ratingValue: starRating,
-          bestRating: 5,
-          worstRating: 1,
-        }
-      : undefined,
-    itemReviewed: {
-      '@type': 'Product',
-      name: metadata.title,
-      ...(resolvePublicImage(metadata.productImage)
-        ? { image: resolvePublicImage(metadata.productImage) }
-        : {}),
-    },
+  const jsonLd = reviewJsonLd(metadata, {
     url: canonicalUrl(`/articles/${slug}`),
-  };
+    ratingValue: showRating ? starRating : undefined,
+    image: resolvePublicImage(metadata.productImage || metadata.heroImage || metadata.image),
+  });
 
   return (
     <main className="w-full py-5">

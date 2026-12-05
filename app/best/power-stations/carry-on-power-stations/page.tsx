@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { SectionLabel } from '@/components/SectionLabel';
 import { QuickPicks } from '@/components/QuickPicks';
 import { RankedProductCard } from '@/components/RankedProductCard';
@@ -8,11 +9,15 @@ import { Newsletter } from '@/components/Newsletter';
 import AdBanner from '@/components/ads/AdBanner';
 import { ADSENSE_CONFIG } from '@/lib/adsense-config';
 
+const PATH = '/best/power-stations/carry-on-power-stations';
+const TITLE = 'Small Power Banks for Air Travel: Check Airline Battery Rules';
+const DESCRIPTION =
+  'Compare compact battery packs for travel and check the capacity and airline rules before flying. No product is represented as TSA-approved.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/power-stations/carry-on-power-stations' },
-  title: 'Small Power Banks for Air Travel: Check Airline Battery Rules',
-  description:
-    'Compare compact battery packs for travel and check the capacity and airline rules before flying. No product is represented as TSA-approved.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 interface StationEntry {
@@ -49,6 +54,8 @@ const quickPicks = [
   { label: 'Premium Pick', name: 'Goal Zero Sherpa 100AC', href: '/articles/goal_zero_sherpa_100ac', score: 8.5, price: '$299' },
 ];
 
+const guideItems = stations.map(({ name, href }) => ({ name, href }));
+
 export default function BestCarryOnPowerStations() {
   return (
     <div className="min-h-screen bg-neutral-50">
@@ -58,6 +65,7 @@ export default function BestCarryOnPowerStations() {
         { label: 'Power Stations', href: '/best/power-stations' },
         { label: 'Carry-On Power' },
       ]} />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
 
       <div className="bg-gradient-to-br from-primary to-primary-dark px-6 py-10 text-white">
         <div className="mx-auto max-w-content">
@@ -66,6 +74,7 @@ export default function BestCarryOnPowerStations() {
           <p className="mt-2 max-w-2xl text-base text-white/80">
             Compare compact battery packs for personal electronics. Battery limits and approval rules vary by airline and itinerary, so verify your exact model with the carrier before travel.
           </p>
+          <GuideUpdatedNote items={guideItems} />
           <div className="mt-4 flex flex-wrap gap-2">
             {['Check airline limits', 'Compact batteries', 'Travel charging'].map((tag) => (
               <span key={tag} className="rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs text-white/90">{tag}</span>

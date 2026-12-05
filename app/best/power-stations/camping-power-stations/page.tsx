@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { SectionLabel } from '@/components/SectionLabel';
 import { QuickPicks } from '@/components/QuickPicks';
 import { RankedProductCard } from '@/components/RankedProductCard';
@@ -8,10 +9,15 @@ import { Newsletter } from '@/components/Newsletter';
 import AdBanner from '@/components/ads/AdBanner';
 import { ADSENSE_CONFIG } from '@/lib/adsense-config';
 
+const PATH = '/best/power-stations/camping-power-stations';
+const TITLE = 'Best Portable Power Stations for Camping';
+const DESCRIPTION =
+  'Compare reviewed portable power stations for camping by capacity, weight, output, and recharge options.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/power-stations/camping-power-stations' },
-  title: 'Best Portable Power Stations for Camping',
-  description: 'Compare reviewed portable power stations for camping by capacity, weight, output, and recharge options.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 interface StationEntry {
@@ -77,6 +83,8 @@ const quickPicks = [
   { label: 'Budget Pick', name: 'Bluetti EB70S', href: '/articles/bluetti_eb70s', score: 8.7, price: '$449' },
 ];
 
+const guideItems = stations.map(({ name, href }) => ({ name, href }));
+
 export default function BestCampingPowerStations() {
   return (
     <div className="min-h-screen bg-neutral-50">
@@ -86,6 +94,7 @@ export default function BestCampingPowerStations() {
         { label: 'Power Stations', href: '/best/power-stations' },
         { label: 'Camping Power Stations' },
       ]} />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
 
       <div className="bg-gradient-to-br from-primary to-primary-dark px-6 py-10 text-white">
         <div className="mx-auto max-w-content">
@@ -94,6 +103,7 @@ export default function BestCampingPowerStations() {
           <p className="mt-2 max-w-2xl text-base text-white/80">
             Compact and lightweight power solutions for outdoor adventures. Tested for portability, capacity, and durability to provide reliable power outdoors.
           </p>
+          <GuideUpdatedNote items={guideItems} />
           <div className="mt-4 flex flex-wrap gap-2">
             {['Ultra-Portable', 'Weather Resistant', 'Silent Operation'].map((tag) => (
               <span key={tag} className="rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs text-white/90">{tag}</span>

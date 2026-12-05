@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { SectionLabel } from '@/components/SectionLabel';
 import { QuickPicks } from '@/components/QuickPicks';
 import { RankedProductCard } from '@/components/RankedProductCard';
@@ -8,10 +9,15 @@ import { Newsletter } from '@/components/Newsletter';
 import AdBanner from '@/components/ads/AdBanner';
 import { ADSENSE_CONFIG } from '@/lib/adsense-config';
 
+const PATH = '/best/power-stations/top-5-portable-power-stations';
+const TITLE = 'Top 5 Portable Power Stations - Tightly Curated Expert Picks';
+const DESCRIPTION =
+  'The five best portable power stations rigorously tested for camping, home backup, and off-grid use. Our tightest curated list.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/power-stations/top-5-portable-power-stations' },
-  title: 'Top 5 Portable Power Stations 2025 - Tightly Curated Expert Picks',
-  description: 'The five best portable power stations rigorously tested for camping, home backup, and off-grid use. Our tightest curated list.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 interface StationEntry {
@@ -79,6 +85,8 @@ const quickPicks = [
   { label: 'Most User-Friendly', name: 'Jackery Explorer 1000 V2', href: '/articles/jackery_explorer_1000_v2', score: 8.8, price: 'From $589' },
 ];
 
+const guideItems = powerStations.map(({ name, href }) => ({ name, href }));
+
 export default function Top5PortablePowerStationsPage() {
   return (
     <div className="min-h-screen bg-neutral-50">
@@ -88,14 +96,16 @@ export default function Top5PortablePowerStationsPage() {
         { label: 'Power Stations', href: '/best/power-stations' },
         { label: 'Top 5 Portable Power Stations' },
       ]} />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
 
       <div className="bg-gradient-to-br from-primary to-primary-dark px-6 py-10 text-white">
         <div className="mx-auto max-w-content">
           <SectionLabel className="text-white/70">Buying Guide</SectionLabel>
-          <h1 className="text-3xl font-extrabold tracking-tight md:text-4xl">Top 5 Portable Power Stations 2025</h1>
+          <h1 className="text-3xl font-extrabold tracking-tight md:text-4xl">Top 5 Portable Power Stations</h1>
           <p className="mt-2 max-w-2xl text-base text-white/80">
             The five best portable power stations rigorously tested for camping, home backup, and off-grid use. Our tightest curated list.
           </p>
+          <GuideUpdatedNote items={guideItems} />
           <div className="mt-4 flex flex-wrap gap-2">
             {['1024Wh – 4096Wh', '1500W – 4000W Output', '$499 – $3,699'].map((tag) => (
               <span key={tag} className="rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs text-white/90">{tag}</span>

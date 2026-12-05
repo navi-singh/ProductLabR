@@ -169,15 +169,19 @@ test('articles retain source attribution, category return links and honest image
     const script = page.find(
       (node) => node.type === 'script' && node.props.type === 'application/ld+json',
     )!;
-    const json = JSON.parse((script.props.dangerouslySetInnerHTML as { __html: string }).__html);
-    expect(json.author).toEqual({ '@type': 'Organization', name: 'Verdict Hound Team' });
-    expect(json.url).toBe(canonicalUrl(`/articles/${slug}`));
-    expect(json.reviewRating.ratingValue).toBe(
+    const graph = JSON.parse((script.props.dangerouslySetInnerHTML as { __html: string }).__html)[
+      '@graph'
+    ];
+    const product = graph.find((entity: { '@type': string }) => entity['@type'] === 'Product');
+    const review = product.review;
+    expect(review.author).toMatchObject({ '@type': 'Organization', name: 'Verdict Hound' });
+    expect(review.url).toBe(canonicalUrl(`/articles/${slug}`));
+    expect(review.reviewRating.ratingValue).toBe(
       scoreToStarRating(articleScore(getPostBySlug(slug)!.metadata)!),
     );
     if (slug.startsWith('dji_') || slug.includes('one_rs')) {
       expect(getPostBySlug(slug)!.metadata.productImage).toBeUndefined();
-      expect(json.itemReviewed.image).toBeUndefined();
+      expect(product.image).toBeUndefined();
     }
     const article = getPostBySlug(slug)!;
     const renderedBody = page.find((node) => typeof node.props.content === 'string')?.props.content;

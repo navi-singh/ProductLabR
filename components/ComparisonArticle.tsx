@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Breadcrumb } from '@/components/Breadcrumb';
 import { OptimizedImage } from '@/components/OptimizedImage';
 import { SectionLabel } from '@/components/SectionLabel';
+import { GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { getPostBySlug } from '@/lib/Posts';
 
 export interface ComparisonArticleData {
@@ -46,6 +47,10 @@ export function ComparisonArticle({ article }: { article: ComparisonArticleData 
             <p className="mt-4 max-w-3xl text-lg leading-relaxed text-neutral-600">
               {article.description}
             </p>
+            <GuideUpdatedNote
+              items={[article.left, article.right].map((p) => ({ name: p.name, href: `/articles/${p.slug}` }))}
+              className="mt-3 text-xs text-neutral-500"
+            />
           </header>
 
           <section

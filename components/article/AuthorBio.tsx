@@ -16,6 +16,13 @@ export function AuthorBio({ authorBio, authorName }: AuthorBioProps) {
       <div>
         {authorName && <div className="text-[13px] font-semibold text-neutral-900">{authorName}</div>}
         <p className="text-xs leading-relaxed text-neutral-500">{authorBio}</p>
+        <p className="mt-1 text-xs text-neutral-500">
+          <a href="/methodology/" className="underline hover:no-underline">How we test and score</a>
+          {' · '}
+          <a href="/about/" className="underline hover:no-underline">About us</a>
+          {' · '}
+          <a href="/disclosure/" className="underline hover:no-underline">How we make money</a>
+        </p>
       </div>
     </div>
   );

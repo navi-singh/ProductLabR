@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { SectionLabel } from '@/components/SectionLabel';
 import { QuickPicks } from '@/components/QuickPicks';
 import { RankedProductCard } from '@/components/RankedProductCard';
@@ -8,15 +9,22 @@ import AdBanner from '@/components/ads/AdBanner';
 import { ADSENSE_CONFIG } from '@/lib/adsense-config';
 import { getStationsUnderPrice, getQuickPicks } from '@/lib/power-station-data';
 
+const PATH = '/best/power-stations/under-1000';
+const TITLE = 'Best Portable Power Stations Under $1,000';
+const DESCRIPTION =
+  'Compare reviewed portable power stations with listed prices under $1,000 by capacity, output, and features.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/power-stations/under-1000' },
-  title: 'Best Portable Power Stations Under $1,000',
-  description: 'Compare reviewed portable power stations with listed prices under $1,000 by capacity, output, and features.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 export default function Under1000Page() {
   const stations = getStationsUnderPrice(1000);
   const quickPicks = getQuickPicks(stations);
+
+  const guideItems = stations.map((s) => ({ name: s.title, href: `/articles/${s.slug}` }));
 
   return (
     <div className="min-h-screen bg-neutral-50">
@@ -26,6 +34,7 @@ export default function Under1000Page() {
         { label: 'Power Stations', href: '/best/power-stations' },
         { label: 'Under $1,000' },
       ]} />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
 
       <div className="bg-gradient-to-br from-primary to-primary-dark px-6 py-10 text-white">
         <div className="mx-auto max-w-content">
@@ -34,6 +43,7 @@ export default function Under1000Page() {
           <p className="mt-2 max-w-2xl text-base text-white/80">
             Compare models with a listed starting price under $1,000. Match their capacity, output, and recharge options to your needs.
           </p>
+          <GuideUpdatedNote items={guideItems} />
           <div className="mt-4 flex flex-wrap gap-2">
             {['Under $1,000', 'Mid-Range', 'Best Value'].map((tag) => (
               <span key={tag} className="rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs text-white/90">{tag}</span>

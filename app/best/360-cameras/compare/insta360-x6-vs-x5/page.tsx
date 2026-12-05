@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { GuideJsonLd } from '@/components/seo/GuideJsonLd';
 import { ComparisonArticle, type ComparisonArticleData } from '@/components/ComparisonArticle';
 
 const article = {
@@ -116,14 +117,30 @@ const article = {
   ],
 } satisfies ComparisonArticleData;
 
+const PATH = '/best/360-cameras/compare/insta360-x6-vs-x5';
+const guideItems = [article.left, article.right].map(({ name, slug }) => ({
+  name,
+  href: `/articles/${slug}`,
+}));
+
 export const metadata: Metadata = {
   title: article.title,
   description: article.description,
   alternates: {
-    canonical: '/best/360-cameras/compare/insta360-x6-vs-x5',
+    canonical: PATH,
   },
 };
 
 export default function Insta360X6VsX5Page() {
-  return <ComparisonArticle article={article} />;
+  return (
+    <>
+      <GuideJsonLd
+        title={article.title}
+        description={article.description}
+        path={PATH}
+        items={guideItems}
+      />
+      <ComparisonArticle article={article} />
+    </>
+  );
 }

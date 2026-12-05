@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { SectionLabel } from '@/components/SectionLabel';
 import { QuickPicks } from '@/components/QuickPicks';
 import { RankedProductCard } from '@/components/RankedProductCard';
@@ -8,11 +9,15 @@ import { Newsletter } from '@/components/Newsletter';
 import AdBanner from '@/components/ads/AdBanner';
 import { ADSENSE_CONFIG } from '@/lib/adsense-config';
 
+const PATH = '/best/headphones';
+const TITLE = 'Best Headphones & Earbuds - Expert Reviews & Buying Guide';
+const DESCRIPTION =
+  'The best headphones and wireless earbuds for every listener. Expert tested noise-cancelling headphones, gaming headsets, and true wireless earbuds.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/headphones' },
-  title: 'Best Headphones & Earbuds 2025 - Expert Reviews & Buying Guide',
-  description:
-    'The best headphones and wireless earbuds for every listener. Expert tested noise-cancelling headphones, gaming headsets, and true wireless earbuds.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 interface HeadphoneEntry {
@@ -299,6 +304,8 @@ const categoryLinks = [
   },
 ];
 
+const guideItems = headphones.map(({ name, href }) => ({ name, href }));
+
 export default function HeadphonesPage() {
   return (
     <div className="min-h-screen bg-neutral-50">
@@ -309,6 +316,7 @@ export default function HeadphonesPage() {
           { label: 'Headphones' },
         ]}
       />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
 
       {/* Header */}
       <section className="overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-featured">
@@ -319,12 +327,13 @@ export default function HeadphonesPage() {
               Buying Guide · Independent Benchmarks
             </div>
             <h1 className="mt-4 max-w-3xl font-display text-4xl font-semibold tracking-tight text-neutral-900 md:text-5xl">
-              Best Headphones & Earbuds 2025
+              Best Headphones & Earbuds
             </h1>
             <p className="mt-3 max-w-3xl text-base leading-relaxed text-neutral-600">
               Expert-tested headphones and earbuds for audiophiles, commuters, gamers, and everyday
               listeners. Find the perfect pair for your lifestyle.
             </p>
+            <GuideUpdatedNote items={guideItems} className="mt-3 text-xs text-neutral-500" />
             <div className="mt-5 flex flex-wrap gap-2">
               {[
                 'ANC Performance Measured',

@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { SectionLabel } from '@/components/SectionLabel';
 import { QuickPicks } from '@/components/QuickPicks';
 import { RankedProductCard } from '@/components/RankedProductCard';
@@ -8,15 +9,22 @@ import AdBanner from '@/components/ads/AdBanner';
 import { ADSENSE_CONFIG } from '@/lib/adsense-config';
 import { getStationsByFeature, getQuickPicks } from '@/lib/power-station-data';
 
+const PATH = '/best/power-stations/van-life';
+const TITLE = 'Best Power Stations for Van Life';
+const DESCRIPTION =
+  'Compare reviewed power stations for van use, including listed weight, capacity, and solar input.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/power-stations/van-life' },
-  title: 'Best Power Stations for Van Life',
-  description: 'Compare reviewed power stations for van use, including listed weight, capacity, and solar input.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 export default function VanLifePage() {
   const stations = getStationsByFeature('van-life');
   const quickPicks = getQuickPicks(stations);
+
+  const guideItems = stations.map((s) => ({ name: s.title, href: `/articles/${s.slug}` }));
 
   return (
     <div className="min-h-screen bg-neutral-50">
@@ -26,6 +34,7 @@ export default function VanLifePage() {
         { label: 'Power Stations', href: '/best/power-stations' },
         { label: 'Van Life' },
       ]} />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
 
       <div className="bg-gradient-to-br from-primary to-primary-dark px-6 py-10 text-white">
         <div className="mx-auto max-w-content">
@@ -34,6 +43,7 @@ export default function VanLifePage() {
           <p className="mt-2 max-w-2xl text-base text-white/80">
             Compare listed weight, battery capacity, output, and solar input against your available space and daily loads.
           </p>
+          <GuideUpdatedNote items={guideItems} />
           <div className="mt-4 flex flex-wrap gap-2">
             {['Under 30 lbs', 'Solar Capable', 'Compact'].map((tag) => (
               <span key={tag} className="rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs text-white/90">{tag}</span>

@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { SectionLabel } from '@/components/SectionLabel';
 import { QuickPicks } from '@/components/QuickPicks';
 import { RankedProductCard } from '@/components/RankedProductCard';
@@ -8,10 +9,15 @@ import AdBanner from '@/components/ads/AdBanner';
 import { ADSENSE_CONFIG } from '@/lib/adsense-config';
 import Link from 'next/link';
 
+const PATH = '/best/headphones/best-noise-cancelling-headphones';
+const TITLE = 'Best Noise-Cancelling Headphones - Expert Reviews';
+const DESCRIPTION =
+  'Top noise-cancelling headphones tested for ANC quality, sound, comfort, and battery life. Find the best over-ear headphones for travel and work.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/headphones/best-noise-cancelling-headphones' },
-  title: 'Best Noise-Cancelling Headphones 2025 - Expert Reviews',
-  description: 'Top noise-cancelling headphones tested for ANC quality, sound, comfort, and battery life. Find the best over-ear headphones for travel and work.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 interface HeadphoneEntry {
@@ -68,6 +74,8 @@ const quickPicks = [
   { label: 'Budget Pick', name: 'Anker Soundcore Q45', href: '/articles/anker_soundcore_q45', score: 8.4, price: '$79' },
 ];
 
+const guideItems = headphones.map(({ name, href }) => ({ name, href }));
+
 export default function BestNoiseCancellingPage() {
   return (
     <div className="min-h-screen bg-neutral-50">
@@ -77,14 +85,16 @@ export default function BestNoiseCancellingPage() {
         { label: 'Headphones', href: '/best/headphones' },
         { label: 'Best Noise-Cancelling' },
       ]} />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
 
       <div className="bg-gradient-to-br from-primary to-primary-dark px-6 py-10 text-white">
         <div className="mx-auto max-w-content">
           <SectionLabel className="text-white/70">Buying Guide</SectionLabel>
-          <h1 className="text-3xl font-extrabold tracking-tight md:text-4xl">Best Noise-Cancelling Headphones 2025</h1>
+          <h1 className="text-3xl font-extrabold tracking-tight md:text-4xl">Best Noise-Cancelling Headphones</h1>
           <p className="mt-2 max-w-2xl text-base text-white/80">
             Top over-ear headphones tested for noise cancellation effectiveness, sound quality, comfort, and battery life for travel, work, and commuting.
           </p>
+          <GuideUpdatedNote items={guideItems} />
           <div className="mt-4 flex flex-wrap gap-2">
             {['ANC Measured in dB', 'Long-Wear Comfort Tested', 'Real-World Travel Testing'].map((tag) => (
               <span key={tag} className="rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs text-white/90">{tag}</span>

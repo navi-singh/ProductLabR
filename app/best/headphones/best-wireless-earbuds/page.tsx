@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { GuideJsonLd, GuideUpdatedNote } from '@/components/seo/GuideJsonLd';
 import { SectionLabel } from '@/components/SectionLabel';
 import { QuickPicks } from '@/components/QuickPicks';
 import { RankedProductCard } from '@/components/RankedProductCard';
@@ -8,10 +9,15 @@ import AdBanner from '@/components/ads/AdBanner';
 import { ADSENSE_CONFIG } from '@/lib/adsense-config';
 import Link from 'next/link';
 
+const PATH = '/best/headphones/best-wireless-earbuds';
+const TITLE = 'Best Wireless Earbuds - Expert Reviews';
+const DESCRIPTION =
+  'Top wireless earbuds tested for sound quality, ANC, battery life, and comfort. Find the best true wireless earbuds for any budget.';
+
 export const metadata: Metadata = {
-  alternates: { canonical: '/best/headphones/best-wireless-earbuds' },
-  title: 'Best Wireless Earbuds 2025 - Expert Reviews',
-  description: 'Top wireless earbuds tested for sound quality, ANC, battery life, and comfort. Find the best true wireless earbuds for any budget.',
+  alternates: { canonical: PATH },
+  title: TITLE,
+  description: DESCRIPTION,
 };
 
 interface EarbudEntry {
@@ -68,6 +74,8 @@ const quickPicks = [
   { label: 'Budget Pick', name: 'Nothing Ear (2)', href: '/articles/nothing_ear_2', score: 8.7, price: '$149' },
 ];
 
+const guideItems = earbuds.map(({ name, href }) => ({ name, href }));
+
 export default function BestWirelessEarbudsPage() {
   return (
     <div className="min-h-screen bg-neutral-50">
@@ -77,14 +85,16 @@ export default function BestWirelessEarbudsPage() {
         { label: 'Headphones', href: '/best/headphones' },
         { label: 'Best Wireless Earbuds' },
       ]} />
+      <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
 
       <div className="bg-gradient-to-br from-primary to-primary-dark px-6 py-10 text-white">
         <div className="mx-auto max-w-content">
           <SectionLabel className="text-white/70">Buying Guide</SectionLabel>
-          <h1 className="text-3xl font-extrabold tracking-tight md:text-4xl">Best Wireless Earbuds 2025</h1>
+          <h1 className="text-3xl font-extrabold tracking-tight md:text-4xl">Best Wireless Earbuds</h1>
           <p className="mt-2 max-w-2xl text-base text-white/80">
             Top true wireless earbuds tested extensively for sound quality, ANC effectiveness, battery life, and comfort for all-day wear.
           </p>
+          <GuideUpdatedNote items={guideItems} />
           <div className="mt-4 flex flex-wrap gap-2">
             {['ANC Performance Measured', 'Sound Quality Rated', 'Battery Life Tested'].map((tag) => (
               <span key={tag} className="rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs text-white/90">{tag}</span>
