@@ -110,7 +110,6 @@ gallery:
 
 ## Introduction: a home energy system wearing a portable badge
 
-
 Most "portable" power stations are single sealed boxes that you carry to a campsite or
 wheel into a garage. The EcoFlow DELTA Pro Ultra is a modular energy system, with
 inverter and battery modules that clip together to match a home's needs. The entry
@@ -145,11 +144,7 @@ starting heavy loads or riding out long outages.
 
 ![EcoFlow DELTA Pro Ultra](/images/posts/portable-power-stations/ecoflow_delta_pro_ultra/ecoflow_delta_pro_ultra_angle4.webp)
 
-*EcoFlow (Manufacturer product image)*
-
 ![EcoFlow DELTA Pro Ultra](/images/posts/portable-power-stations/ecoflow_delta_pro_ultra/ecoflow_delta_pro_ultra_angle2.webp)
-
-*EcoFlow (Manufacturer product image)*
 
 EcoFlow says the battery self-heats below 32F, allowing it to charge and discharge
 normally in cold conditions. Lithium batteries can be difficult to charge below
@@ -181,11 +176,7 @@ large portable one, and many otherwise capable stations do not offer it.
 
 ![EcoFlow DELTA Pro Ultra](/images/posts/portable-power-stations/ecoflow_delta_pro_ultra/ecoflow_delta_pro_ultra_angle5.webp)
 
-*EcoFlow (Manufacturer product image)*
-
 ![EcoFlow DELTA Pro Ultra](/images/posts/portable-power-stations/ecoflow_delta_pro_ultra/ecoflow_delta_pro_ultra_angle3.webp)
-
-*EcoFlow (Manufacturer product image)*
 
 EcoFlow lists five ways to charge the system.
 There's no single tidy 0-to-100% figure the way there is for EcoFlow's smaller boxes,
@@ -257,7 +248,6 @@ station. Buyers watching total cost should also account for the $2,199 to $2,399
 expansion batteries, the separately purchased connection cable, and the installation fee.
 
 ## Verdict: whole-home backup done properly, at a whole-home price
-
 
 The DELTA Pro Ultra is designed for whole-home backup. Its dual UL1973 and UL9540
 certification is a legitimate first, and its capacity can grow from 6,144Wh to 90kWh.

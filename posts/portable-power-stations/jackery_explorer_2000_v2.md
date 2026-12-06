@@ -33,7 +33,7 @@ pros:
 cons:
   - "No battery expansion at all, unlike the Explorer 2000 Plus"
   - "400W solar input is low for the capacity — a full solar refill takes most of a day"
-  - "OutdoorGearLab measured 2.5 hours to recharge, not the claimed 1.7"
+  - "Independent testing measured 2.5 hours to recharge, not the claimed 1.7"
   - "Only three USB ports total, and just three AC outlets"
   - "No 30A RV plug or 120V/240V output"
 price: "$999"
@@ -96,7 +96,7 @@ completely fine. For anyone thinking about a whole-home backup system, it is
 disqualifying.
 
 Our verdict draws on our analysis of Jackery's published specifications and
-OutdoorGearLab's independent measurements rather than our own testing.
+independent lab measurements rather than our own testing.
 
 ## Design and build: a closet appliance you can actually carry
 
@@ -110,23 +110,19 @@ rather than in the bed of a truck.
 
 ![Jackery Explorer 2000 v2](/images/posts/portable-power-stations/jackery_explorer_2000_v2/jackery_explorer_2000_v2_angle2.webp)
 
-*Jackery (Manufacturer product image)*
-
 ![Jackery Explorer 2000 v2](/images/posts/portable-power-stations/jackery_explorer_2000_v2/jackery_explorer_2000_v2_angle3.webp)
-
-*Jackery (Manufacturer product image)*
 
 The folding handle is the chassis's most consequential design choice. Combined with the
 39.5-pound weight, it makes the v2 one of the few units in the class
-that a single person can genuinely reposition without planning ahead. OutdoorGearLab,
-which weighed the unit independently, recorded 38.9 pounds, marginally under Jackery's
+that a single person can genuinely reposition without planning ahead. Independent
+testing weighed the unit at 38.9 pounds, marginally under Jackery's
 own published figure, which is an unusual and welcome direction for a discrepancy to
 run.
 
 Port provision is where the compact footprint starts to cost you. There are three AC
 outlets, two USB-C ports, one USB-A port and a single 12V car socket. That is a lean
 allocation for a 2kWh unit; competitors at this capacity routinely offer five or six AC
-outlets and four or more USB ports. OutdoorGearLab specifically flagged the USB
+outlets and four or more USB ports. Independent testing specifically flagged the USB
 provision as a limitation, noting that buyers charging several phones and tablets
 alongside a laptop may need to bring a powered hub. If your outage plan involves
 keeping a family's worth of devices topped up simultaneously, count your plugs before
@@ -141,7 +137,7 @@ hallway closet.
 
 ## Charging and runtime performance: plan around the measured numbers
 
-Jackery rates a 0-100% AC recharge at approximately 1.7 hours. OutdoorGearLab measured a
+Jackery rates a 0-100% AC recharge at approximately 1.7 hours. Independent testing measured a
 full wall recharge at 2.5 hours, working out to roughly
 817Wh per hour of charging throughput. That is a meaningful gap: about 47% longer than
 the rated figure. It matters if you are trying
@@ -149,13 +145,11 @@ to top up between rolling blackouts rather than overnight.
 
 ![Jackery Explorer 2000 v2](/images/posts/portable-power-stations/jackery_explorer_2000_v2/jackery_explorer_2000_v2_angle4.webp)
 
-*Jackery (Manufacturer product image)*
-
 Manufacturer charge times are typically measured under favourable conditions with a
 warm-but-not-hot pack and a clean supply voltage, so real-world results can differ.
 Buyers should plan around the measured figure rather than the advertised one.
 
-OutdoorGearLab also measured usable AC output at 1,740Wh against the 2,042Wh nameplate
+Independent testing also measured usable AC output at 1,740Wh against the 2,042Wh nameplate
 rating, an efficiency of about 84%. This is normal and not a criticism: every power
 station loses energy converting DC cell voltage to 120V AC, and 84% sits close to the
 middle of the pack for the category. It is, however, the number you should actually
@@ -165,7 +159,7 @@ roughly 1,740Wh.
 The 2,200W continuous inverter is the other headline figure, with a 4,000W surge
 ceiling for motor-driven loads. In practice, 2,200W clears essentially every common
 household appliance short of an electric dryer or central air: a 1,500W space heater,
-a 1,000W microwave, a coffee maker, a full-size refrigerator. OutdoorGearLab ran
+a 1,000W microwave, a coffee maker, a full-size refrigerator. Independent testing ran
 high-draw cooking loads through it without difficulty.
 
 Switchover is specified at under 20 milliseconds, which puts the v2 firmly in useful
@@ -257,7 +251,7 @@ roles you need before buying.
 ## Frequently Asked Questions
 
 **How long will the Explorer 2000 v2 actually run my refrigerator?**
-Plan against roughly 1,740Wh of usable energy, the figure OutdoorGearLab measured,
+Plan against roughly 1,740Wh of usable energy, the figure independent testing measured,
 rather than the 2,042Wh nameplate. A typical modern full-size refrigerator consumes
 between 100Wh and 200Wh per hour averaged across its duty cycle, which puts the v2 at
 somewhere between nine and seventeen hours of fridge-only runtime.
@@ -268,8 +262,8 @@ look at the Explorer 2000 Plus, the EcoFlow DELTA 3 series or the Anker SOLIX C2
 Gen 2, all of which accept add-on batteries.
 
 **Does it really charge in 1.7 hours?**
-Jackery publishes approximately 1.7 hours for a 0-100% AC recharge, but OutdoorGearLab
-measured 2.5 hours in its own testing. Budget for the longer figure.
+Jackery publishes approximately 1.7 hours for a 0-100% AC recharge, but independent testing
+measured 2.5 hours in controlled runs. Budget for the longer figure.
 
 **Will it keep my computer running during a power cut?**
 Yes. The v2 switches to battery in under 20 milliseconds, which is fast enough that

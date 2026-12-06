@@ -86,8 +86,6 @@ The EcoFlow RIVER 3 Plus Wireless pairs the same compact 286Wh LiFePO4 battery a
 
 ![EcoFlow RIVER 3 Plus Wireless top view showing the wireless charging dock](/images/posts/portable-power-stations/ecoflow_river_3_plus_wireless/ecoflow_river_3_plus_wireless_angle5.webp)
 
-*EcoFlow product page (Manufacturer product image)*
-
 The accessory addresses a common outdoor task: charging a phone while people are away from the station. A cable works, but it keeps the box nearby and uses a port. The removable wireless pack acts like a pocket charger, making the RIVER 3 Plus more appealing to campers and day-trippers than the standard model.
 
 The RIVER 3 Plus remains limited to electronics, lights, routers, and carefully chosen medical or low-draw equipment. Its 286Wh capacity does not make it a refrigerator backup or a way to run a heater. The Wireless version is a workflow upgrade, not a source of additional station capacity.
@@ -102,8 +100,6 @@ At 10.4 lb, the RIVER 3 Plus can sit under a desk, in a vehicle, or in a closet 
 
 ![EcoFlow RIVER 3 Plus Wireless stacked with extra battery and charger](/images/posts/portable-power-stations/ecoflow_river_3_plus_wireless/ecoflow_river_3_plus_wireless_angle3.webp)
 
-*EcoFlow product page (Manufacturer product image)*
-
 The station has 7 outlets, including 3 AC outlets, USB ports, and a 12V car outlet. All 3 AC outlets get UPS protection. At home, it can power a router, NAS, or desktop, switching to battery in under 10ms. Outdoors, it can serve as a shared power source while the detachable pack handles phone charging.
 
 The wireless pack is a 5,000mAh magnetic charger with a built-in cable option, making it more flexible than a wireless-only puck. It charges while docked on the station and detaches for a beach day or a walk away from camp.
@@ -116,8 +112,6 @@ The 600W rated output covers laptops, monitors, networking gear, lights, charger
 
 ![EcoFlow RIVER 3 Plus Wireless rear outlet panel and top charger](/images/posts/portable-power-stations/ecoflow_river_3_plus_wireless/ecoflow_river_3_plus_wireless_angle4.webp)
 
-*EcoFlow product page (Manufacturer product image)*
-
 X-Boost goes up to 1,200W as a compatibility mode, not a 1,200W inverter. It can let some resistive appliances run by managing voltage, but does not double stored energy or guarantee that every 1,200W device will work. Check sensitive electronics and motor-driven equipment against the 600W rating and the appliance's startup demand.
 
 Automatic UPS switchover in under 10ms suits a home office, router, or storage device that cannot tolerate a visible interruption. It remains a compact portable station, so check the power requirements of medical equipment. For a CPAP or another essential device, confirm its input requirements and keep a second backup plan.
@@ -129,8 +123,6 @@ Charging rates suit the battery size. EcoFlow quotes about 1 hour for a full AC 
 The RIVER 3 Plus expands to 858Wh with EcoFlow's EB300 or EB600 batteries over a wire-free connection. These expansion batteries add runtime; the magnetic pack adds convenience. For multi-day camping or longer outages, budget for the larger battery rather than expecting the phone accessory to change the station's class.
 
 ![EcoFlow RIVER 3 Plus Wireless angled front view with charging pad](/images/posts/portable-power-stations/ecoflow_river_3_plus_wireless/ecoflow_river_3_plus_wireless_angle2.webp)
-
-*EcoFlow product page (Manufacturer product image)*
 
 EcoFlow provides a 5-year warranty and rates the LiFePO4 battery for more than 10 years before dropping to 80% capacity. That is EcoFlow's rating, not an independent endurance result. The platform is more reassuring than a disposable lithium power bank for buyers comfortable with EcoFlow's accessory ecosystem.
 

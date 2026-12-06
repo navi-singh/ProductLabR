@@ -83,8 +83,6 @@ The Pecron E1500LFP is not a sleek lifestyle accessory. It is a roughly 40lb pow
 
 ![Pecron E1500LFP shown with two expansion batteries behind it](/images/posts/portable-power-stations/pecron_e1500/pecron_e1500_angle4.webp)
 
-*Pecron product page (Manufacturer product image)*
-
 That plainness is part of the appeal. The key concern is the gap between the surge rating and measured behavior. Pecron rates it at 4,400W surge, yet an independent tester's unit shut down when pushed beyond the 2,200W continuous rating. The E1500 can still be a good value, especially at Pecron's current $549 price, but plan around 2,200W rather than treating it as a 4,400W motor-starting solution.
 
 Pecron's product record dates the E1500LFP to **June 16, 2023**. In 2026, it is an older design that remains on sale. Its capacity, expansion path, and charging hardware must justify the compromises. Our verdict draws on Pecron's published specifications, independent measurements, and owner reports.
@@ -94,8 +92,6 @@ Pecron's product record dates the E1500LFP to **June 16, 2023**. In 2026, it is 
 The E1500's physical design favors protection over polish. Its boxy, utilitarian enclosure has orange protective feet and external padding. That is practical for a unit that may sit on a campsite floor, in a work vehicle, or beside emergency equipment. The extra protection also suits rough transport better than a thin, furniture-like chassis.
 
 ![Pecron E1500LFP front view with three folding solar panels](/images/posts/portable-power-stations/pecron_e1500/pecron_e1500_angle2.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 At 18kg, or about 40lb, it is portable in the car-camping sense rather than the backpacking sense. One person can move it between a vehicle and a campsite, but repeated long carries will quickly become tiresome. The weight is a reminder that 1,536Wh is a meaningful amount of stored energy, not a large power bank that belongs in a daypack.
 
@@ -111,8 +107,6 @@ The 1,536Wh LiFePO4 battery is the E1500's durable foundation. Pecron rates it f
 
 ![Pecron E1500LFP paired with stacked expansion batteries in front view](/images/posts/portable-power-stations/pecron_e1500/pecron_e1500_angle5.webp)
 
-*Pecron product page (Manufacturer product image)*
-
 The 1,000W maximum solar input is strong for this capacity. In ideal sunlight, that ceiling gives the E1500 a path to recovering a substantial portion of its battery during the day. Actual output depends on panel orientation, shade, temperature, and the array's electrical characteristics. It leaves room for a serious panel setup, but does not guarantee 1,000W on a cloudy afternoon.
 
 AC charging is rated at 1,400W, and Pecron quotes a full charge in 1.8 hours. An independent tester measured about 1 hour and 46 minutes from a standard wall outlet, right in line with Pecron's estimate. That is a strong result for a 1,536Wh station and makes the E1500 more practical between trips than older, slower-charging units.
@@ -126,8 +120,6 @@ Pass-through charging worked in an independent tester's run, letting connected e
 The E1500's 2,200W pure-sine inverter covers many ordinary portable-power jobs. It can run laptops, lights, kitchen appliances, a refrigerator, and a collection of chargers if the combined running load stays below the rating. Pure-sine output is also suitable for sensitive electronics, though compatibility depends on the equipment, not just the waveform label.
 
 ![Pecron E1500LFP front view with one folding solar panel](/images/posts/portable-power-stations/pecron_e1500/pecron_e1500_angle3.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 The limitation is surge behavior. Pecron's 4,400W figure sounds like generous headroom for compressors, vacuums, and power tools. An independent tester's numbers say otherwise: when its load moved beyond 2,200W, the station shut down rather than delivering a useful surge. That does not mean every appliance will fail to start, but it means the surge number should not drive a purchase decision. If a refrigerator, pump, air conditioner, or tool has a difficult startup, measure its real demand or choose a station with independently demonstrated surge performance.
 

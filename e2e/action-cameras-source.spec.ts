@@ -107,8 +107,15 @@ test('action-camera images are licensed, processed, or explicitly excepted', asy
   const images = manifest.images.filter((entry) => entry.category === 'action-cameras');
   expect(images.length).toBeGreaterThan(0);
   for (const entry of images) {
-    expect(entry.license).toMatch(/^CC BY(?:-SA)? 4\.0$/);
-    expect(new URL(entry.sourcePage!).hostname).toBe('commons.wikimedia.org');
+    const isCommons = /^CC BY(?:-SA)? 4\.0$/.test(entry.license);
+    const isOfficialManufacturer = /^Manufacturer (?:product|press) image$/.test(entry.license);
+    expect(isCommons || isOfficialManufacturer).toBe(true);
+    const sourceUrl = new URL(entry.sourcePage!);
+    if (isCommons) {
+      expect(sourceUrl.hostname).toBe('commons.wikimedia.org');
+    } else {
+      expect(sourceUrl.protocol).toBe('https:');
+    }
     expect(entry.credit).toBeTruthy();
     const file = path.join(
       process.cwd(),

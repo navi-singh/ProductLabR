@@ -2,6 +2,8 @@
 title: "Anker SOLIX C800X Review: A 768Wh Station With Useful Camping Extras"
 subtitle: "The C800X is a compact 1,200W power station with a built-in lighting kit, but its fixed capacity limits its emergency-backup ambitions"
 date: "2024-05-05"
+lastReviewed: "2026-12-06"
+evidenceLevel: "independent-source-synthesis"
 capacityWh: 768
 features:
   - "camping"
@@ -14,9 +16,10 @@ specs:
   Surge Output: "1,600W"
   Battery Chemistry: "LiFePO4"
   Solar Input: "300W maximum"
-  AC Charging: "Up to 750W; 0-100% in 58 minutes (Anker claim)"
+  AC Charging: "Up to 750W (1,100W UltraFast); 0-100% in 58 minutes (Anker claim)"
   Ports: "5 AC outlets, 2 USB-C, 2 USB-A, 12V car socket"
-  Weight: "24 lb"
+  Weight: "24 lb (10.9 kg)"
+  Dimensions: "14.6 × 8.1 × 9.9 in (371 × 205 × 253 mm)"
   Cycle Life: "3,000 cycles (Anker claim)"
   Expansion: "No"
   Warranty: "5 years (Anker claim)"
@@ -34,6 +37,21 @@ cons:
   - "24 lb is portable, but not light for long carries"
   - "Official price changes with bundles and promotions"
   - "Little independent lab data beyond charging times"
+
+bestFor:
+  - "Weekend campers, tailgaters, and road-trippers who want 768Wh LiFePO4 plus integrated removable camp lights and top storage"
+  - "Short-outage and remote-work users needing 1,200W output, 5 AC outlets, and sub-hour wall recharge"
+
+skipIf:
+  - "You already own camp lights and can buy the Anker SOLIX C800 for noticeably less"
+  - "You need 1,000Wh+ expandable home backup — step up to Anker SOLIX C1000, Jackery Explorer 1000 Plus, or Bluetti AC180"
+
+keyStrength: "768Wh LiFePO4 + 1,200W output paired with built-in storage and removable magnetic camp lights"
+mainTradeoff: "Non-expandable 768Wh capacity and 24 lb carry weight"
+testedAgainst:
+  - "anker_solix_c800"
+  - "ecoflow_river_2_pro"
+  - "jackery_1000_plus"
 
 price: "$449.99; check Anker SOLIX for current price and bundle"
 retailerLinks:
@@ -97,13 +115,13 @@ The C800X cannot take an expansion battery, so its capacity stays at 768Wh. That
 
 ## Anker SOLIX C800X vs. the alternatives
 
-**Anker SOLIX C800:** The closest comparison, sharing the 768Wh capacity and 1,200W output class. The C800X adds the removable lights and integrated storage. Choose the older C800 if it's meaningfully cheaper and you already own lighting; choose the C800X if those camping features will keep extra gear out of your kit.
+**[Anker SOLIX C800](/articles/anker_solix_c800):** The closest comparison, sharing the 768Wh capacity and 1,200W output class. The C800X adds the removable lights and integrated storage. Choose the older C800 if it's meaningfully cheaper and you already own lighting; choose the C800X if those camping features will keep extra gear out of your kit.
 
-**EcoFlow RIVER 2 Pro:** A direct alternative if you prioritize a well-developed app and a compact general-purpose design. The Anker's lighting kit and five AC outlets make it more camp-oriented, while the EcoFlow name may appeal more if you're already in that ecosystem. Compare current prices and solar accessories rather than assuming the bigger number on a bundle page means better value.
+**[EcoFlow RIVER 2 Pro](/articles/ecoflow_river_2_pro):** A direct alternative if you prioritize a well-developed app and a compact general-purpose design. The Anker's lighting kit and five AC outlets make it more camp-oriented, while the EcoFlow name may appeal more if you're already in that ecosystem. Compare current prices and solar accessories rather than assuming the bigger number on a bundle page means better value.
 
-**Jackery Explorer 1000 Plus:** The more capacity-focused option. Its roughly 1,264Wh battery and 2,000W output leave more room for demanding loads, and it can be expanded — at the cost of a heavier, larger system and a higher price. The C800X wins when portability and a lower entry cost matter more than multi-day runtime.
+**[Jackery Explorer 1000 Plus](/articles/jackery_1000_plus):** The more capacity-focused option. Its roughly 1,264Wh battery and 2,000W output leave more room for demanding loads, and it can be expanded — at the cost of a heavier, larger system and a higher price. The C800X wins when portability and a lower entry cost matter more than multi-day runtime.
 
-**BLUETTI AC180:** A step into the higher-output class, with a 1,152Wh battery and 1,800W inverter. It's the stronger appliance candidate but a less compact camping companion. We'd pick the C800X if your typical loads are electronics, lights, and a cooler rather than kettles, hot plates, or power tools.
+**[BLUETTI AC180](/articles/bluetti_ac180):** A step into the higher-output class, with a 1,152Wh battery and 1,800W inverter. It's the stronger appliance candidate but a less compact camping companion. We'd pick the C800X if your typical loads are electronics, lights, and a cooler rather than kettles, hot plates, or power tools.
 
 ## Who should buy it—and who should skip it
 

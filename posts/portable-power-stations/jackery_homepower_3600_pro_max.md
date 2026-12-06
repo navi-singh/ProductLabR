@@ -122,11 +122,7 @@ long term rather than cycled occasionally and replaced.
 
 ![Jackery HomePower 3600 Pro Max](/images/posts/portable-power-stations/jackery_homepower_3600_pro_max/jackery_homepower_3600_pro_max_angle4.webp)
 
-*Jackery (Manufacturer product image)*
-
 ![Jackery HomePower 3600 Pro Max](/images/posts/portable-power-stations/jackery_homepower_3600_pro_max/jackery_homepower_3600_pro_max_angle2.webp)
-
-*Jackery (Manufacturer product image)*
 
 The safety story is the clearest differentiator. The unit carries UL 9540 certification —
 the standard for energy storage systems, as opposed to the UL 1973 battery-level listing that
@@ -164,11 +160,7 @@ confirm the exact continuous rating with Jackery before committing.
 
 ![Jackery HomePower 3600 Pro Max](/images/posts/portable-power-stations/jackery_homepower_3600_pro_max/jackery_homepower_3600_pro_max_angle5.webp)
 
-*Jackery (Manufacturer product image)*
-
 ![Jackery HomePower 3600 Pro Max](/images/posts/portable-power-stations/jackery_homepower_3600_pro_max/jackery_homepower_3600_pro_max_angle3.webp)
-
-*Jackery (Manufacturer product image)*
 
 Capacity scales aggressively. The 3,584Wh base can grow to 21.5kWh within a single unit
 through add-on batteries, and to 43kWh across units wired in parallel. That expansion path

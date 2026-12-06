@@ -75,21 +75,19 @@ gallery:
 
 The X4 is now a value question. Its 8K spherical capture still makes sense for daylight travel, cycling perspectives and edits that pull several directions from the same moment. But its smaller sensors and non-replaceable underlying lenses are harder to accept when an X5 costs only a little more. A good discount makes the X4 a rational buy; the original price doesn't.
 
-It was introduced on April 16, 2024 at US$499.99, per [TechRadar's Tim Coleman](https://www.techradar.com/cameras/360-cameras/insta360-x4-review). Treat that as history, not a live offer — our recommendation doesn't depend on any particular sale or retailer stock.
+It was introduced on April 16, 2024 at US$499.99. Treat that as history, not a live offer — our recommendation doesn't depend on any particular sale or retailer stock.
 
 Our verdict draws on our analysis of [Insta360's specifications and guidance](https://www.insta360.com/product/insta360-x4) and independent reviews. The six scores judge the X4's role among today's dedicated 360 cameras, not its launch reception.
 
 ## Design and build: a useful screen, with more to protect
 
-At 203g with a 2.5-inch touchscreen, the X4 is bigger and heavier than the X3, and Coleman preferred its easier operation and clear screen. That pays off when you're changing modes or checking framing on location, though it's no substitute for reviewing finished video on a larger display.
+At 203g with a 2.5-inch touchscreen, the X4 is bigger and heavier than the X3, and independent evaluations preferred its easier operation and clear screen. That pays off when you're changing modes or checking framing on location, though it's no substitute for reviewing finished video on a larger display.
 
 The lenses bulge out of both sides — essential for capturing a sphere, awkward for everyday protection. The removable screw-on guards beat treating the camera as untouchable, but they protect the optics rather than replace them.
 
 That matters when you're bargain hunting. A discounted body with scratched underlying lenses isn't the same as a discounted camera that just needs cheap new guards. Inspect used units with the guards off if the seller allows it, and look for damage, haze and contamination rather than judging the casing.
 
 ![Insta360 X4 with a thermal cover and no lens guards](/images/posts/360-cameras/insta360_x4/insta360_x4_angle2.webp)
-
-_Exposed optics, with a thermal cover fitted: [ItzANormalFioko / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Insta360_X4_senza_protezione_lenti_ma_cover_termica.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized and converted to WebP; the derivative retains this license._
 
 Clean glass matters more than usual on a camera that's always facing something bright. One fingerprint can add flare or smear to an otherwise good exposure, so cap the lenses before the camera goes in a bag and check both sides when you switch from carrying to shooting.
 
@@ -99,21 +97,21 @@ The invisible-stick effect depends on a tidy setup. Keep the stick aligned with 
 
 Spherical video runs at 8K/30fps, 5.7K/60fps or 4K/100fps, alongside 72MP spherical stills and a 4K/60fps single-lens mode. The faster modes trade detail for smoother motion; you choose one, you don't get both at once.
 
-Coleman found the 8K footage sharper than X3 material and useful for reframing. That's the reason to pick an X4 over the older model if your edits need a moderately tighter view: more source pixels give the editor more room, though a narrow view of a distant subject is still far less detailed than the whole-sphere headline suggests.
+Independent testing found the 8K footage sharper than X3 material and useful for reframing. That's the reason to pick an X4 over the older model if your edits need a moderately tighter view: more source pixels give the editor more room, though a narrow view of a distant subject is still far less detailed than the whole-sphere headline suggests.
 
 Riders tempted to zoom into something on the horizon, take note. A 360 camera's strength is choosing the direction after capture, not turning a wide recording into a telephoto lens. Bring the action close to the camera and keep crops reasonable.
 
-Poor light is where the dual 1/2-inch sensors and f/1.9 lenses hit their limits. TechRadar found smeary detail from noise reduction and weaker results as light dropped. Expect attractive daylight clips; don't expect a high pixel count to rescue dim streets.
+Poor light is where the dual 1/2-inch sensors and f/1.9 lenses hit their limits. Independent testing found smeary detail from noise reduction and weaker results as light dropped. Expect attractive daylight clips; don't expect a high pixel count to rescue dim streets.
 
 For a vacation camera, that means planning rather than a ban. Use it for well-lit walks, outdoor activities and wide establishing shots, and bring more light or another tool for late-night detail. If you film evenings often, the X5's improvement in independent testing is a better fit than hoping the X4's denoising will beat physics.
 
 ## Stabilization and stitching: know the frame's invisible limits
 
-Coleman was impressed with the stabilization and handling, including in moving footage. A 360 source lets software pick a level view and cancel some camera rotation, which is why the X4 can deliver composed-looking shots even when nobody aimed it carefully.
+Independent testing praised the stabilization and handling, including in moving footage. A 360 source lets software pick a level view and cancel some camera rotation, which is why the X4 can deliver composed-looking shots even when nobody aimed it carefully.
 
 It still can't fix every vibration or erase motion blur. If the mount flexes, a stabilized horizon can sit alongside distracting image wobble. Use a secure mount for the activity and review a short test clip first.
 
-Stitching isn't perfect either; TechRadar saw seams in some scenes. Very close objects are hardest because each lens sees them from a different position. Keep a face or main subject toward one lens rather than straddling the join, and keep the stitch out of the center of your composition where you can.
+Stitching isn't perfect either; independent testing saw seams in some scenes. Very close objects are hardest because each lens sees them from a different position. Keep a face or main subject toward one lens rather than straddling the join, and keep the stitch out of the center of your composition where you can.
 
 The body is rated to 10m, and the Invisible Dive Case to 50m. Insta360 explicitly recommends the case for underwater 360 recording — not just for the extra depth, but because it tackles the refraction that ruins camera-only underwater stitching.
 
@@ -125,7 +123,7 @@ The X4 slots into Insta360's established app and desktop Studio workflow. Pick a
 
 Choose what the viewer should see before adding camera moves. A smooth turn can reveal a reaction or a landscape, while constant spinning hides the point of the shot. Clear editing can make an older camera's footage more effective than a newer model's unfocused edit.
 
-Large 8K files and editing demands are real costs, as Coleman points out. Budget beyond the camera and stick for card space, computer copies and working exports. A phone with little free space can become the weak link even when the camera has a full battery.
+Large 8K files and editing demands are real ownership costs. Budget beyond the camera and stick for card space, computer copies and working exports. A phone with little free space can become the weak link even when the camera has a full battery.
 
 Export resolution and real detail aren't the same thing, either. You can export a flat crop at any resolution you like without it containing that much genuine subject information, so don't treat any quoted reframed-resolution ceiling as a fixed software spec.
 
@@ -135,7 +133,7 @@ Single-lens 4K/60fps is handy when you already know the view you want, but it gi
 
 Insta360 rates the 2290mAh battery at 135 minutes at 5.7K/30fps and, separately, 75 minutes at 8K/30fps. Both are lab figures under controlled conditions, not independent measurements — and don't apply the 5.7K number to 8K recording when Insta360 itself publishes a lower, mode-specific figure.
 
-TechRadar saw the camera warm up during high-resolution stationary filming. That real-world observation doesn't give a controlled thermal limit for every mode, but it's a reminder that field runtime — with heat, ambient temperature and airflow in play — can fall short of either lab figure. We lower the recording score for the planning that demands, without inventing a precise shutdown time.
+Independent testing saw the camera warm up during high-resolution stationary filming. That real-world observation doesn't give a controlled thermal limit for every mode, but it's a reminder that field runtime — with heat, ambient temperature and airflow in play — can fall short of either lab figure. We lower the recording score for the planning that demands, without inventing a precise shutdown time.
 
 For a long event, choose the lightest capture workload that still meets your edit's needs, think about airflow and keep spare power ready. A static high-resolution recording in a warm room is a very different job from short outdoor clips on a moving pole, and no accessory or power bank makes an unproven workload unlimited.
 
@@ -185,7 +183,7 @@ Insta360 rates it at 75 minutes at 8K/30fps (and 135 minutes at 5.7K/30fps), bot
 
 ### Is it a good night camera?
 
-Not for regular night work. TechRadar saw smeary noise reduction and weaker low-light detail; the X5 or a newer difficult-light camera is a better choice if that matters to you.
+Not for regular night work. Independent testing saw smeary noise reduction and weaker low-light detail; the X5 or a newer difficult-light camera is a better choice if that matters to you.
 
 ### Should I use the dive case in shallow water?
 
@@ -198,7 +196,3 @@ Usually not. It offers 4K/60fps convenience, but you're still carrying exposed o
 ### What makes a used X4 worth buying?
 
 A clearly lower total price, clean undamaged underlying lenses, working controls and the accessories and support you need. Compare it with a complete newer-model kit, not a camera-only listing.
-
-## Image credits
-
-The lead image shows an X4 with its transport lens cap fitted: [ItzANormalFioko's product photograph](https://commons.wikimedia.org/wiki/File:Insta360_X4_su_una_superficie_bianca.jpg), via Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Our resized WebP derivative retains that license. Both are third-party product photos, not footage or photos from Verdict Hound.

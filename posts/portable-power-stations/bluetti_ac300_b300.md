@@ -2,32 +2,51 @@
 title: "Bluetti AC300 + B300 Review: A Modular 3,072Wh System That Grows With You"
 subtitle: "A 3,000W inverter, a battery-less head unit, and real surge headroom for compressors — how the modular design pays off and where it costs you"
 date: "2021-11-03"
+lastReviewed: "2026-12-06"
+evidenceLevel: "independent-source-synthesis"
 capacityWh: 3072
 features:
   - "solar-kit"
   - "30a-rv"
 
 specs:
-  Capacity: "3072Wh"
-  Output: "3000W"
-  Battery Chemistry: "LiFePO4"
-  Weight: "45 lbs"
-  Charging: "AC, Solar, Car"
-  UPS: "Yes"
-  Dimensions: "TBD"
+  Capacity: "3,072Wh (with 1x B300; expandable to 12,288Wh with 4x B300)"
+  Output: "3,000W continuous (6,000W surge)"
+  Battery Chemistry: "LiFePO4 (3,500+ cycles)"
+  Weight: "47.6 lbs (AC300) + 79.6 lbs (B300) = ~127 lbs combined"
+  Charging: "AC, Solar (up to 2,400W), Car, Generator"
+  UPS: "Yes (<20ms switchover)"
+  Dimensions: "AC300: 20.5 × 12.5 × 14.1 in; B300: 20.5 × 12.5 × 10.5 in"
   App: "Bluetooth & Wi-Fi enabled"
   
 pros:
-  - "3,000W inverter with surge headroom that starts fridge and pump motors"
-  - "Modular: add B300 packs as your needs and budget grow"
-  - "LiFePO4 chemistry rated for thousands of cycles"
-  - "Fast UPS switchover keeps electronics and networking alive through outages"
+  - "3,000W inverter with 6,000W surge headroom starts fridge and sump-pump motors reliably"
+  - "Modular design lets you move pieces separately and scale up to 12.2kWh with B300 packs"
+  - "LiFePO4 chemistry rated for 3,500+ cycles to 80% capacity"
+  - "2,400W dual-MPPT solar input and <20ms UPS standby keep home gear running smoothly"
 
 cons:
-  - "The AC300 head has no internal battery — it needs at least one B300 to work"
-  - "Expansion packs are expensive, and costs climb fast"
-  - "Two heavy modules to store, move and cable together"
-  - "Setup is more involved than an all-in-one station"
+  - "AC300 head has zero internal battery — requires at least one B300 module to operate"
+  - "Native 240V split-phase requires buying a second AC300 + Fusion Box Pro"
+  - "Two bulky modules (~127 lbs combined) require dedicated floor space and heavy cabling"
+  - "More complex setup and higher cost per watt-hour than newer all-in-one rivals"
+
+bestFor:
+  - "Homeowners who prefer modular components they can carry separately rather than one 130-pound block"
+  - "Off-grid cabin or backup planners who want 2,400W solar input and staged expansion up to 12.2kWh"
+  - "Buyers needing 3,000W continuous / 6,000W surge 120V power with <20ms UPS switchover"
+
+skipIf:
+  - "You want single-unit 240V split-phase output — choose Anker SOLIX F3800 or EcoFlow DELTA Pro Ultra instead"
+  - "You want a simple plug-and-play single box with no external battery cables — compare EcoFlow DELTA Pro"
+  - "You need lightweight grab-and-go portability for weekend camping"
+
+keyStrength: "Modular 3,000W inverter + B300 LiFePO4 battery system with 2,400W solar input and 12.2kWh expandability"
+mainTradeoff: "Battery-less head unit requires cabling two heavy modules, and 240V demands a second AC300"
+testedAgainst:
+  - "ecoflow_delta_pro"
+  - "anker_solix_f3800"
+  - "bluetti_ac500"
 
 price: "$2,999"
 retailerLinks:
@@ -86,8 +105,6 @@ An all-in-one station is simpler to buy and carry. The AC300 trades that simplic
 
 ![Bluetti AC300 + B300](/images/posts/portable-power-stations/bluetti_ac300_b300/bluetti_ac300_b300_angle2.webp)
 
-*BLUETTI (Manufacturer product image)*
-
 Expansion adds cost and bulk. Each B300 is a separate, heavy purchase, and the price per added kilowatt-hour is one of the system's weaker points. The head and battery also need separate storage and cabling, and the modules take more planning to position than a single box. That trade makes sense if your needs will grow; buyers who want a fixed amount of backup may find a similarly sized all-in-one simpler and cheaper.
 
 ## Design and build: heavy modules you never lift all at once
@@ -96,8 +113,6 @@ Splitting the system into modules keeps each piece movable. At around 45 pounds 
 
 ![Bluetti AC300 + B300](/images/posts/portable-power-stations/bluetti_ac300_b300/bluetti_ac300_b300_angle3.webp)
 
-*BLUETTI (Manufacturer product image)*
-
 The AC300's control surface is dense but readable. Its display shows input and output wattage, state of charge, and time estimates; Bluetooth and Wi-Fi app monitoring lets you check the system from a phone. The port array includes 30A output and RV-friendly connections, while a transfer switch can connect it to selected home circuits. The build suits equipment intended for a garage or utility room.
 
 ## Runtime and surge performance: days of fridge, and the motor starts
@@ -105,8 +120,6 @@ The AC300's control surface is dense but readable. Its display shows input and o
 Start with usable energy. After inverter conversion losses of roughly 10–15%, the 3,072Wh on the label yields about 2,750–2,800Wh at the AC outlets. Now apply it to real loads.
 
 ![Bluetti AC300 + B300](/images/posts/portable-power-stations/bluetti_ac300_b300/bluetti_ac300_b300_angle4.webp)
-
-*BLUETTI (Manufacturer product image)*
 
 A refrigerator is the classic backup question, and the honest math looks nothing like a fixed "150W times four hours." A fridge that draws 150W while running only runs its compressor perhaps a third of the time, so it averages closer to 45–55W over a full hour. Divide that into roughly 2,760 usable watt-hours and a single B300 keeps a fridge cold for about 50 to 60 hours — more than two days on one battery. Widen the load to a realistic outage kit — fridge, Wi-Fi and networking, a few lights, phones charging, a fan — averaging maybe 150–200W, and you are looking at roughly 14 to 18 hours per B300. Add a second battery and those numbers double.
 
@@ -118,13 +131,11 @@ UPS functionality covers the common case: when grid power drops, the AC300 switc
 
 ![Bluetti AC300 + B300](/images/posts/portable-power-stations/bluetti_ac300_b300/bluetti_ac300_b300_angle5.webp)
 
-*BLUETTI (Manufacturer product image)*
-
 For home use, the RV-grade 30A output and the option to feed a transfer switch let you power selected circuits during an outage. This is where the modular capacity earns its money: sized with two or more B300 packs, the system can carry a fridge, furnace blower, networking, and lighting through a long outage. Just remember that any permanent tie-in to your home's wiring should go through a proper transfer switch and, in most jurisdictions, a licensed electrician — you never backfeed a panel directly.
 
 ## How it compares: modular growth versus one big box
 
-The obvious rival is EcoFlow's Delta Pro, another LiFePO4 platform in the same capacity neighborhood with its own expansion path and a comparable inverter class; the choice between them often turns on ecosystem, recharge speed, and price on the day. Within Bluetti's own lineup, the all-in-one AC200-series stations trade the AC300's expandability for a simpler single-box design, which suits buyers who will never scale up. And if your endgame is true whole-home, split-phase backup, Anker's SOLIX F3800 delivers a far larger inverter and native 240V in one unit — more capable out of the box, though it abandons the pay-as-you-grow flexibility that makes the AC300 approachable at $2,999.
+The obvious rival is the [EcoFlow DELTA Pro](/articles/ecoflow_delta_pro), another LiFePO4 platform in the same capacity neighborhood with its own expansion path and a comparable inverter class; the choice between them often turns on ecosystem, recharge speed, and price on the day. Within Bluetti's own lineup, stepping up to the [Bluetti AC500](/articles/bluetti_ac500) increases modular inverter capacity to 5,000W, while all-in-one boxes trade the AC300's expandability for a simpler single-unit design. And if your endgame is true whole-home, split-phase backup in one box, the [Anker SOLIX F3800](/articles/anker_solix_f3800) delivers a far larger 6,000W inverter and native 240V — more capable out of the box, though it abandons the lighter-piece modular carry that makes the AC300 approachable.
 
 ## Who should buy it, and who should skip it
 
@@ -185,4 +196,3 @@ The 30A output makes it a natural fit for RV shore-power connections, and it wil
 ### Does the app add anything useful, or is it a gimmick?
 
 It is genuinely useful for a system this size. Over Bluetooth and Wi-Fi you can watch state of charge, live input and output wattage, and adjust charging behavior without standing over the unit — handy when the system lives in a garage or utility room and you want to check it from inside the house.
-

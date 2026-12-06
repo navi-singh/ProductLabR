@@ -82,8 +82,6 @@ gallery:
 
 ![BLUETTI AC200L angled front view showing right side handle](/images/posts/portable-power-stations/bluetti_power_station_redemption/bluetti_power_station_redemption_angle4.webp)
 
-*BLUETTI product page (Manufacturer product image)*
-
 Our answer is a qualified yes. Bluetti now has a more coherent lineup, fewer obviously proprietary cabling traps, and a support process that replaced an independent tester's failed unit. Those changes do not make every older station safe or turn a two-year-old AC200L into a new-generation purchase.
 
 An independent tester's account is the most useful long-term reliability evidence available. It put an AC200L through standardized charge, discharge, surge, idle-consumption, and load tests. The unit behaved normally at first, then showed a BMS communication failure and system initialization failure while charging. Bluetti's published specifications confirm the hardware class, 2,048Wh and 2,400W, but cannot establish long-term reliability. This review draws on Bluetti's specifications and independent long-term testing.
@@ -95,8 +93,6 @@ Mind the dates, too. Bluetti's current product data gives the AC200L an earliest
 The AC200L remains a capable mid-size power station. Its 2,048Wh LiFePO4 battery and 2,400W pure-sine inverter cover common outage loads: a refrigerator, networking gear, lights, medical electronics, and some kitchen appliances. The 2,400W inverter also has more headroom for motor startups than smaller 1,000W-class stations, though surge behavior depends on the load and its duration.
 
 ![BLUETTI AC200L powering a campsite cooking setup](/images/posts/portable-power-stations/bluetti_power_station_redemption/bluetti_power_station_redemption_angle5.webp)
-
-*BLUETTI product page (Manufacturer product image)*
 
 Bluetti rates it for up to 1,200W of solar input and up to 2,400W of AC charging. Those are maximums. The AC200L can recharge quickly in a planned backup setup only when the input source, cable, temperature, and state of charge allow it. A large solar array will not necessarily deliver 1,200W to the battery.
 
@@ -110,8 +106,6 @@ The AC200L combines substantial stored energy, a generous inverter, and a famili
 
 ![BLUETTI AC200L front panel with display and covered outlets](/images/posts/portable-power-stations/bluetti_power_station_redemption/bluetti_power_station_redemption_angle2.webp)
 
-*BLUETTI product page (Manufacturer product image)*
-
 Older Bluetti models also relied heavily on proprietary connectors, according to an independent tester, while competing products more often used replaceable generic cables. Newer Bluetti models appear to be moving toward more standard input and output arrangements. After the warranty ends, a lost cable is then more likely to be an inconvenience than a reason to retire the station.
 
 On supported units, the app shows state of charge, settings, and fault information. It does not replace the display or remove the need for local access. For emergency use, set it up while the unit is healthy, keep the relevant cables with the station, and test the system under a modest load before storing it.
@@ -123,8 +117,6 @@ The total cost can exceed the AC200L's $899 listing. Expansion batteries, solar 
 The AC200L did not fail immediately. An independent tester's unit passed most standardized tests before errors appeared during later filming while it was plugged into the wall. The screen flashed errors, the LED behavior became erratic, and the app reported BMS communication and system initialization failures. Bluetti diagnosed an internal failure requiring full replacement.
 
 ![BLUETTI AC200L top and front view with integrated handle](/images/posts/portable-power-stations/bluetti_power_station_redemption/bluetti_power_station_redemption_angle3.webp)
-
-*BLUETTI product page (Manufacturer product image)*
 
 One failure does not establish a fleet-wide defect rate. A single sample cannot show how many AC200L units fail, when they fail, or whether storage conditions contributed. It does show a credible buyer risk: a station can appear healthy during a short checkout and fail later. For that reason, old, deeply discounted inventory is a poor choice as the only emergency power source for a refrigerator, CPAP, or sump pump.
 

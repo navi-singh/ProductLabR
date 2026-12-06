@@ -91,11 +91,7 @@ The Pioneer Na+ uses a conventional portable power-station form factor, with a d
 
 ![BLUETTI Pioneer Na+ angled front right view with DC ports](/images/posts/portable-power-stations/bluetti_pioneer_na/bluetti_pioneer_na_angle4.webp)
 
-*BLUETTI product page (Manufacturer product image)*
-
 ![BLUETTI Pioneer Na+ front panel with AC outlets and display](/images/posts/portable-power-stations/bluetti_pioneer_na/bluetti_pioneer_na_angle2.webp)
-
-*BLUETTI product page (Manufacturer product image)*
 
 The defining choice is sodium-ion chemistry. Most portable stations use lithium-iron-phosphate (LiFePO4), while this 900Wh unit is designed for colder conditions. That may matter if you camp in winter, keep gear in an unheated shed, or need power through large temperature swings.
 
@@ -106,8 +102,6 @@ The catch is documentation. BLUETTI publishes the headline capacity and output n
 The Pioneer Na+ is a mid-range portable station, not a high-capacity household battery. Its 900Wh is not enough to run a household for days, but it can support essentials such as lights, communication gear, phones, laptops, routers, medical devices, and a few small appliances. That capacity is suited to outdoor and emergency backup use.
 
 ![BLUETTI Pioneer Na+ straight front view on gray background](/images/posts/portable-power-stations/bluetti_pioneer_na/bluetti_pioneer_na_angle3.webp)
-
-*BLUETTI product page (Manufacturer product image)*
 
 Cold-weather operation is the main selling point. BLUETTI rates the unit to deliver power down to -25°C and to charge safely at -15°C. Those limits distinguish it for winter camping, cold-weather RV travel, or seasonal cabin stays. Cold tolerance can be a practical constraint with portable power, and this unit is designed to address it.
 
@@ -124,8 +118,6 @@ An independent tester measured approximately 8.6W with the AC inverter enabled a
 The fairest comparison is with mid-range portable stations that stress portability and flexibility over maximum home-backup capacity. The nearest rivals are established lithium-based units such as the Jackery Explorer 1000, the EcoFlow River 2 Pro and the Anker Solix C1000 — familiar, well-documented and easy to compare side by side.
 
 ![BLUETTI Pioneer Na+ rear panel with ventilation and input ports](/images/posts/portable-power-stations/bluetti_pioneer_na/bluetti_pioneer_na_angle5.webp)
-
-*BLUETTI product page (Manufacturer product image)*
 
 The gap isn't capacity. The Pioneer Na+ doesn't dominate on raw numbers; 900Wh is respectable but not class-leading. Its advantage is chemistry and cold-weather capability. In a category where many units become less reliable or less efficient in the cold, sodium-ion is a real argument. If your outdoor use case is real, the Pioneer Na+ is more compelling than a standard lithium unit of similar capacity.
 

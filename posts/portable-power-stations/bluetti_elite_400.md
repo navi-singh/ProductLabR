@@ -73,6 +73,20 @@ gallery:
     credit: "BLUETTI"
     source: "BLUETTI"
     license: "Manufacturer product image"
+lastReviewed: "2026-12-06"
+evidenceLevel: "independent-source-synthesis"
+bestFor:
+  - "Home-outage buyers prioritizing maximum stationary LiFePO4 watt-hours (3,840Wh) around $1,499 for fridges, CPAPs, and lights"
+  - "Budget-conscious backup shoppers who do not need 4,000W–6,000W output or 240V split-phase"
+skipIf:
+  - "You need high inverter efficiency, faster solar input, or 4,000W+ output — compare Pecron E3800 or Jackery HomePower 3600 Plus"
+  - "You plan to carry the unit frequently — 85 lbs is a stay-in-place or rolling-cart box (the 58 lb Bluetti Elite 300 is far easier to move)"
+keyStrength: "Large 3,840Wh LiFePO4 battery bank around $1,499 for extended low-to-medium wattage outage runtime"
+mainTradeoff: "Lower ~77% tested efficiency, modest 2,600W inverter for its size, and 85 lb weight"
+testedAgainst:
+  - "pecron_e3800"
+  - "bluetti_elite_300"
+  - "jackery_homepower_3600_plus"
 ---
 
 ## Introduction: runtime over raw power
@@ -89,8 +103,6 @@ The Elite 400's build quality is noticeably higher than that of its siblings in 
 
 ![Bluetti Elite 400](/images/posts/portable-power-stations/bluetti_elite_400/bluetti_elite_400_angle2.webp)
 
-*BLUETTI (Manufacturer product image)*
-
 Reviewers who have handled the Elite 200 V2 and Elite 300 describe the Elite 400 as a different tier of construction. It has reinforced handles, wheels with quality casters, and removable side vents that make fan cleaning easy and support maintenance over time.
 
 The display reads clearly in direct sunlight, addressing a weakness of the Elite 200 V2.
@@ -104,8 +116,6 @@ At 85 lbs, the unit needs its wheels for anything beyond short distances. The wh
 With a 2,600W continuous inverter and a 3,840Wh battery, the inverter may reach its limit before the battery is depleted.
 
 ![Bluetti Elite 400](/images/posts/portable-power-stations/bluetti_elite_400/bluetti_elite_400_angle3.webp)
-
-*BLUETTI (Manufacturer product image)*
 
 A window AC unit at 1,400W, a refrigerator at 200W and lights at 100W put you at 1,700W — comfortably within range. Add a 1,000W microwave and you're at 2,700W, tripping the inverter.
 
@@ -134,8 +144,6 @@ The 1,000W solar input takes 4+ hours to fill the 3,840Wh battery under ideal co
 Independent testing measured the Elite 400's runtime on essential home-circuit loads.
 
 ![Bluetti Elite 400](/images/posts/portable-power-stations/bluetti_elite_400/bluetti_elite_400_angle4.webp)
-
-*BLUETTI (Manufacturer product image)*
 
 At a 300W combined draw (fridge, lights, CPAP), the unit ran 9.1 hours before reaching 10% remaining, close to the theoretical 10+ hours. At a 1,500W combined draw, runtime dropped to approximately 1.75 hours.
 
@@ -216,3 +224,12 @@ When both sources are available, combined charging cuts overall recharge time.
 A: The 30A outlet accepts 30A connectors, but the effective sustained output is limited by the 2,600W inverter ceiling — approximately 21A continuous.
 True 30A at 120V requires 3,600W of inverter headroom, which this unit doesn't have.
 For most RV loads that stay under 2,400W, it's usable, but it isn't true 30A service.
+
+**Q: Can the Bluetti Elite 400 output 240V split-phase power?**
+A: No. The Elite 400 is a 120V-only 2,600W station. For 240V capability near this price tier, compare the [Bluetti Apex 300](/articles/bluetti_apex_300) or [Pecron E3800](/articles/pecron_e3800) with its Connect Box.
+
+**Q: How long does the Bluetti Elite 400 run a refrigerator during a multi-day outage?**
+A: Even after accounting for its ~77% efficiency (~2,950Wh usable AC energy), a modern kitchen fridge averaging 80–110W will run roughly 26 to 36 hours on a single charge before needing solar or generator recharge.
+
+**Q: Should I buy the Bluetti Elite 400 or Pecron E3800?**
+A: Both offer 3,840Wh LiFePO4, but the [Pecron E3800](/articles/pecron_e3800) undercuts the Elite 400 on price while adding a 4,200W inverter, 3,000W solar input, higher ~84% efficiency, and 26.8kWh expandability. Choose the Elite 400 mainly if you strongly prefer Bluetti’s brand footprint and US support.

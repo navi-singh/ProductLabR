@@ -88,15 +88,11 @@ At 35.2 lbs (16kg), the AC180 is manageable to move for its capacity. It ships w
 
 ![BLUETTI AC180](/images/posts/portable-power-stations/bluetti_ac180/bluetti_ac180_angle2.jpg)
 
-*BLUETTI (Manufacturer product image)*
-
 ## Key features and design: what you get for the money
 
 The AC180's main features are:
 
 ![BLUETTI AC180](/images/posts/portable-power-stations/bluetti_ac180/bluetti_ac180_angle3.webp)
-
-*BLUETTI (Manufacturer product image)*
 
 - **1,152Wh LiFePO4 Battery** – Safe chemistry with 3,500+ cycle lifespan for long-term value
 - **1,800W Output (2,700W Surge)** – Powers most household appliances and tools  
@@ -113,8 +109,6 @@ The compact case, labeled ports, and protective covers suit outdoor use. The LCD
 The 20ms UPS switchover can keep interruptions to essential devices brief. In an extended outage, a refrigerator, WiFi router, several devices, and LED lighting together should run for roughly 6-8 hours. UPS mode is useful for keeping network equipment running and reducing interruptions to sensitive electronics during power fluctuations.
 
 ![BLUETTI AC180](/images/posts/portable-power-stations/bluetti_ac180/bluetti_ac180_angle4.webp)
-
-*BLUETTI (Manufacturer product image)*
 
 The LCD displays consumption and runtime estimates. The 20ms switching time is slower than some premium units but should suit most backup applications. The most sensitive medical equipment may need a faster transfer.
 
@@ -135,8 +129,6 @@ The **BLUETTI AC180** has a sturdy casing with reinforced corners to protect aga
 The LCD display provides real-time data on battery status, input/output power, and remaining runtime, so energy consumption is easy to monitor. The interface is intuitive, with clearly labeled buttons and ports.
 
 ![BLUETTI AC180](/images/posts/portable-power-stations/bluetti_ac180/bluetti_ac180_angle5.webp)
-
-*BLUETTI (Manufacturer product image)*
 
 ## Performance and usability: the jobs it's sized for
 

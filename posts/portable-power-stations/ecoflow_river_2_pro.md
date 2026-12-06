@@ -99,8 +99,6 @@ At 17.8 lbs (8.1kg), the River 2 Pro has a compact footprint. EcoFlow includes a
 
 ![EcoFlow River 2 Pro](/images/posts/portable-power-stations/ecoflow_river_2_pro/ecoflow_river_2_pro_angle2.webp)
 
-*EcoFlow (Manufacturer product image)*
-
 The LCD displays real-time power data, and the ports are clearly labeled. A wireless charging pad sits on top. These details give the compact unit some of the conveniences found on larger stations.
 
 ## Key features and design: the right features for the size
@@ -108,8 +106,6 @@ The LCD displays real-time power data, and the ports are clearly labeled. A wire
 The River 2 Pro includes:
 
 ![EcoFlow River 2 Pro](/images/posts/portable-power-stations/ecoflow_river_2_pro/ecoflow_river_2_pro_angle3.webp)
-
-*EcoFlow (Manufacturer product image)*
 
 - **768Wh LiFePO4 Battery:** Safe chemistry with a 3,000+ cycle lifespan for long-term reliability
 - **800W Output (1,600W Surge):** Runs most household appliances and tools
@@ -126,8 +122,6 @@ The design has practical ergonomics and thermal management. Ports have protectiv
 Charging speed is the River 2 Pro's standout feature. EcoFlow rates a 0-100% AC charge at about 70 minutes, a quick turnaround for a portable power station. The 940W input is useful for daily jobs that need a fast recharge.
 
 ![EcoFlow River 2 Pro](/images/posts/portable-power-stations/ecoflow_river_2_pro/ecoflow_river_2_pro_angle4.webp)
-
-*EcoFlow (Manufacturer product image)*
 
 Solar input tops out at 220W, enough for a full recharge in 4-6 hours under ideal conditions with suitable panels. The MPPT controller handles a range of panel configurations, and pass-through charging lets you charge and discharge at the same time.
 
@@ -147,8 +141,6 @@ As emergency backup, expect it to keep a WiFi router, LED lighting, laptops and 
 EcoFlow's app is among the best for power station control and monitoring. You get precise battery percentage, input and output wattage, remaining runtime and charging status in real time, and you can switch the AC and DC outputs on and off independently to save battery when ports aren't in use.
 
 ![EcoFlow River 2 Pro](/images/posts/portable-power-stations/ecoflow_river_2_pro/ecoflow_river_2_pro_angle5.webp)
-
-*EcoFlow (Manufacturer product image)*
 
 Usage history shows your consumption patterns, and firmware updates keep adding improvements. The app adds monitoring and control beyond what LCD-only rivals offer.
 
@@ -213,7 +205,6 @@ If you want a versatile, intelligent station with very fast charging in a genuin
 ## Conclusion
 
 The EcoFlow River 2 Pro combines advanced features and exceptional charging speed without sacrificing portability. Its 768Wh capacity, 800W output, and 70-minute recharge suit buyers who want portable power with modern conveniences. It is not for every job, but it fits camping, emergency backup, and mobile work.
-
 
 ### Frequently Asked Questions
 

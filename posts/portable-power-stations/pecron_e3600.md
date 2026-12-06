@@ -94,11 +94,7 @@ The E3600LFP has a large capacity and a broad range of outputs: 120V AC outlets,
 
 ![Pecron E3600LFP rear panel view showing DC and communication ports](/images/posts/portable-power-stations/pecron_e3600/pecron_e3600_angle4.webp)
 
-*Pecron product page (Manufacturer product image)*
-
 ![Pecron E3600LFP angled front view with side vent and outlets visible](/images/posts/portable-power-stations/pecron_e3600/pecron_e3600_angle2.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 The design is practical rather than premium. It lacks the boutique finish of a high-end EcoFlow or BLUETTI product. Buyers focused on capacity and inverter headroom are more likely to value how it moves power than how it looks in a living room.
 
@@ -111,8 +107,6 @@ The styling and controls are less refined than those of premium brands, a consid
 The 3,072Wh LiFePO4 pack places the E3600LFP among large-format portable stations. A 3kWh battery can provide quiet backup, day-use power, or support tools, lights, and chargers at a worksite. LiFePO4 also suits owners who expect to cycle the unit regularly rather than leave it in a closet for emergencies.
 
 ![Pecron E3600LFP mounted on its wheeled transport cart](/images/posts/portable-power-stations/pecron_e3600/pecron_e3600_angle5.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 Pecron rates the pack for 3,500+ cycles to 80% capacity, a strong figure at this price point. That rating matters for a large battery expected to be used over time. The E3600LFP is pitched as a battery system for regular use, and its chemistry supports that role.
 
@@ -127,8 +121,6 @@ The 2,400W solar ceiling only pays off if the panels, wiring, and configuration 
 Pecron rates the inverter at 3,600W continuous with a 7,000W surge, placing it among 3kW-class models rather than smaller 1kW budget stations. A 3,600W pure-sine inverter can run household equipment such as routers, lights, a refrigerator, a microwave, power tools, and other mid-sized loads. The extra headroom helps buyers who have outgrown smaller stations.
 
 ![Pecron E3600LFP rear view showing fans and high power connectors](/images/posts/portable-power-stations/pecron_e3600/pecron_e3600_angle3.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 The 7,000W surge figure is a marketing ceiling, not a stable real-world operating limit. Leave a safety margin rather than planning around the biggest number on the label. The 3,600W inverter's usefulness also depends on thermal behavior, transfer stability, and the battery-to-inverter path.
 

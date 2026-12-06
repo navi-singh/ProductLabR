@@ -126,10 +126,6 @@ const article = {
       label: 'DJI Osmo 360 official FAQ: underwater use and microphones',
       href: 'https://www.dji.com/360/faq',
     },
-    {
-      label: 'Independent reporting on lens repair',
-      href: 'https://www.techradar.com/cameras/360-cameras/dji-osmo-360-review',
-    },
   ],
 } satisfies ComparisonArticleData;
 

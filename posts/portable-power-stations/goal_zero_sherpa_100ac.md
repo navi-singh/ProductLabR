@@ -2,29 +2,47 @@
 title: "Goal Zero Sherpa 100AC Review: A 94.7Wh Travel Charger at a Hard-to-Justify $299"
 subtitle: "Pure sine wave AC, USB-C PD, and a Qi pad in a carry-on-legal package — priced far above what its watt-hours are worth"
 date: "2022-11-15"
+lastReviewed: "2026-12-06"
+evidenceLevel: "independent-source-synthesis"
 capacityWh: 100
 features: []
 
 specs:
-  Capacity: "94.7Wh"
-  Output: "100W AC"
-  Battery Chemistry: "Li-ion"
-  Weight: "2.0 lbs"
-  Charging: "AC, Solar, Car"
-  UPS: "Yes"
-  Dimensions: "TBD"
-  App: "Bluetooth & Wi-Fi enabled"
+  Capacity: "94.7Wh (25,600mAh)"
+  Output: "100W pure sine wave AC + 100W USB-C PD + 60W USB-C PD + 15W Qi"
+  Battery Chemistry: "Li-ion (NMC)"
+  Weight: "2.0 lbs (907g)"
+  Charging: "USB-C PD (up to 60W), Solar (8mm port), Car"
+  UPS: "No (pass-through charging only)"
+  Dimensions: "7.5 × 5.7 × 1.0 in (190 × 144 × 25 mm)"
+  App: "None (color OLED display on unit)"
   
 pros:
-  - "Wireless charging convenience"
-  - "Rugged outdoor construction"
-  - "Reliable brand reputation"
-  - "Pure sine wave AC output"
+  - "Airline carry-on legal (94.7Wh) with a genuine 100W pure sine wave AC outlet"
+  - "Rugged aluminum unibody construction with clear live wattage OLED display"
+  - "100W USB-C PD output plus 15W Qi wireless top pad for phones and laptops"
+  - "Reliable field track record for photographers, travelers, and mobile editors"
 
 cons:
-  - "Most expensive option"
-  - "Heaviest in category"
-  - "Slower USB charging speeds"
+  - "At $299, costs far more per watt-hour than both USB power banks and 250Wh–300Wh stations"
+  - "Heavier and thicker (2.0 lbs) than USB-only 100Wh power banks"
+  - "100W AC inverter only handles low-wattage bricks, camera chargers, and laptops"
+  - "No companion app and shorter cycle life (NMC) than LiFePO4 stations"
+
+bestFor:
+  - "Frequent flyers, photographers, and journalists who specifically need a carry-on-legal 100W AC wall outlet"
+  - "Travelers charging a high-wattage USB-C laptop (100W), camera batteries, and a Qi phone from one rugged pack"
+
+skipIf:
+  - "All your travel gear charges over USB-C — a USB-only power bank like Anker PowerCore 26800 PD or modern 100W pack costs far less"
+  - "You don't need airline carry-on compliance — EcoFlow River 3 or Anker SOLIX C300X gives 3x the LiFePO4 capacity for less money"
+
+keyStrength: "Carry-on-legal 94.7Wh rugged pack combining 100W pure sine AC, 100W USB-C PD, and 15W Qi"
+mainTradeoff: "Steep $299 price per watt-hour and 2.0 lb bulk compared with USB-only travel banks"
+testedAgainst:
+  - "anker_powercore_26800_pd"
+  - "ecoflow_river_3"
+  - "anker_c300x"
 
 price: "$299"
 retailerLinks:
@@ -87,8 +105,6 @@ Goal Zero builds solid hardware, and the Sherpa 100AC is no exception. The chass
 
 ![Goal Zero Sherpa 100AC](/images/posts/portable-power-stations/goal_zero_sherpa_100ac/goal_zero_sherpa_100ac_angle2.webp)
 
-*Goal Zero (Manufacturer product image)*
-
 The port layout is the entire reason to buy this thing. You get one AC outlet fed by a pure sine wave inverter rated to 100 watts, USB-C Power Delivery for laptops and quick phone charging, USB-A for older accessories, and the Qi pad on top for a phone or an earbuds case with no cable at all. Pure sine wave output deserves a callout: budget inverters emit a blocky, "modified" waveform that some laptop bricks, camera chargers, and finicky adapters dislike, and Goal Zero avoids that here. Devices see power that looks like the wall.
 
 The tradeoff is density. Anker and EcoFlow have shifted to lithium iron phosphate cells and stronger inverters in packs this size, and they simply get more done per dollar. The Sherpa's older lithium-ion chemistry and 100-watt cap mean you are paying for fit, finish, and brand rather than headroom. Nothing here feels cheap; it just does not feel generous, either.
@@ -98,8 +114,6 @@ The tradeoff is density. Anker and EcoFlow have shifted to lithium iron phosphat
 The capacity sets a firm limit on what the Sherpa can power. Its 94.7Wh battery, converted through an inverter running at roughly 85 percent efficiency, leaves about 80Wh at the AC outlet.
 
 ![Goal Zero Sherpa 100AC](/images/posts/portable-power-stations/goal_zero_sherpa_100ac/goal_zero_sherpa_100ac_angle3.webp)
-
-*Goal Zero (Manufacturer product image)*
 
 Charging a phone: a current handset battery holds somewhere between 12 and 19 watt-hours. After conversion losses, plan on five to six full charges from empty. That is a long weekend of top-ups for one person, or a single busy day shared across a couple of devices.
 
@@ -115,17 +129,13 @@ The Sherpa refills from a standard wall outlet in a few hours. Goal Zero's acces
 
 ![Goal Zero Sherpa 100AC](/images/posts/portable-power-stations/goal_zero_sherpa_100ac/goal_zero_sherpa_100ac_angle4.webp)
 
-*Goal Zero (Manufacturer product image)*
-
 In daily use, the appeal is that it disappears into a bag and then quietly does its job. The Qi pad is convenient for a nightly phone charge without hunting for a cable. The 2.0-pound weight is noticeable in a jacket but trivial in a backpack. This is a companion object, not a piece of gear you plan a trip around. It rides in the same bag as your laptop and does not change how you pack. Noise is a non-issue, since a 100-watt inverter runs cool enough to skip a fan under most loads. And because the whole pack weighs just 2.0 pounds, you are never deciding whether it is worth bringing.
 
 ## How it stacks up: losing on watt-hours, winning on flight legality
 
-At $299, the Sherpa 100AC competes with things that are either cheaper, larger, or both. EcoFlow's River 2 offers far more capacity and a much stronger inverter for roughly the same money, but it is heavier and will not clear the 100Wh airline limit. Jackery's smallest Explorer models undercut the Sherpa on price while matching or beating its capacity, again at the cost of flight legality. Anker's own USB power banks handle the phone-and-laptop job for a fraction of the price, with the obvious catch that none of them include an AC outlet.
+At $299, the Sherpa 100AC competes with things that are either cheaper, larger, or both. Compact LiFePO4 stations like the [EcoFlow RIVER 3](/articles/ecoflow_river_3) and [Anker SOLIX C300X](/articles/anker_c300x) offer roughly 2.5 to 3 times the capacity and stronger inverters for less money, but they are heavier and will not clear the 100Wh airline cabin limit. Meanwhile, a USB-only carry-on pack like the [Anker PowerCore 26800 PD](/articles/anker_powercore_26800_pd) handles phones and tablets for a fraction of the price, with the obvious catch that it has no AC wall outlet.
 
 ![Goal Zero Sherpa 100AC](/images/posts/portable-power-stations/goal_zero_sherpa_100ac/goal_zero_sherpa_100ac_angle5.webp)
-
-*Goal Zero (Manufacturer product image)*
 
 The Sherpa offers little value by watt-hours per dollar. Its appeal is the combination of pure sine wave AC, wireless charging, premium build, and under-100Wh capacity in one unit. Buyers who need mains AC on a plane have few alternatives. Those who do not can find less expensive ways to charge a phone.
 

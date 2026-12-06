@@ -27,12 +27,11 @@ test('table of contents decodes heading entities without a browser', () => {
   );
 });
 
-test('the AirPods image credit includes its source, licence and modifications', () => {
+test('the footer omits third-party Wikimedia image attribution', () => {
   const footer = read('components/Footer.tsx');
-  expect(footer).toContain('Fifth-generation_AirPods_in_their_charging_case.jpg');
-  expect(footer).toContain('Cheeseburgahhh');
-  expect(footer).toContain('https://creativecommons.org/licenses/by-sa/4.0/');
-  expect(footer).toContain('resized and converted to WebP');
+  expect(footer).not.toContain('Fifth-generation_AirPods_in_their_charging_case.jpg');
+  expect(footer).not.toContain('Cheeseburgahhh');
+  expect(footer).not.toContain('https://creativecommons.org/licenses/by-sa/4.0/');
 });
 
 test('review articles retain independent power measurements without naming the source', () => {

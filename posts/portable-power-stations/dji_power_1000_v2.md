@@ -102,8 +102,6 @@ At 31.3 lb (14.2kg), the Power 1000 V2 is transportable but not truly light. It 
 
 ![DJI Power 1000 V2 in an outdoor campsite scene with front ports visible](/images/posts/portable-power-stations/dji_power_1000_v2/dji_power_1000_v2_angle2.webp)
 
-*DJI product page (Manufacturer product image)*
-
 The front panel improves on the original. Four AC outlets can accommodate a laptop charger, lights, camera chargers, and a small appliance at the same time. There are also two USB-A ports and two USB-C ports rated at 140W each, or 280W combined. High-performance laptops can use the USB-C output, but the connected device and cable must support USB PD 3.1 and EPR to reach the maximum.
 
 There are two SDC ports, and they are the center of the product's design compromise. DJI uses them for expansion batteries, drone charging, solar and car adapters, and other DC accessories. That keeps the exterior clean, but it also means the station does not have a conventional built-in solar input or a standard 12V car socket. Use one SDC port for an expansion battery and another for solar, and there is no spare port for a separate DC accessory.
@@ -115,8 +113,6 @@ The physical fast-charge switch is a good touch. It lets you choose a faster or 
 DJI rates the V2 at 2,600W continuous output under its stated laboratory conditions. That is a substantial increase over the original model and enough headroom for demanding combinations of appliances, lights, tools, and creator equipment. It does not turn a 1,024Wh battery into a whole-house system: high-wattage loads still drain the pack quickly. The useful distinction is that the inverter is less likely to be the first limitation when several moderate loads run together.
 
 ![DJI Power 1000 V2 straight front view showing ports and side vent](/images/posts/portable-power-stations/dji_power_1000_v2/dji_power_1000_v2_angle3.webp)
-
-*DJI product page (Manufacturer product image)*
 
 Wall charging is one of the clearest upgrades. DJI rates it at 0-80% in 37 minutes and a full charge in 56 minutes. These figures assume controlled conditions; outlet, room temperature, and battery state affect the results. Maximum grid input also depends on battery level and temperature, so the headline rate is a peak rather than a constant.
 
@@ -132,8 +128,6 @@ The V2 accepts up to 1,800W of solar input, though panels cannot connect directl
 
 ![DJI Power 1000 V2 top angle showing the front control panel](/images/posts/portable-power-stations/dji_power_1000_v2/dji_power_1000_v2_angle4.webp)
 
-*DJI product page (Manufacturer product image)*
-
 The same proprietary approach is valuable for DJI drone owners. With separately sold charging cables, selected drone batteries charge from 10% to 95% in roughly 30 minutes by DJI's figures, with the Inspire 3 battery listed at 28 minutes by Mashable. Those are specific ecosystem benefits that ordinary power stations cannot duplicate. They also disappear if you do not own compatible DJI aircraft.
 
 Expansion is unusually ambitious for a station this size. Up to five 2,048Wh DJI Power Expansion Battery 2000 units can raise the system's stated capacity to 11,264Wh. That makes the V2 a credible starting point for a staged backup system, although the batteries, connecting hardware, and transport solution add substantial cost and weight. It is expansion potential, not portable capacity.
@@ -143,8 +137,6 @@ Expansion is unusually ambitious for a station this size. Up to five 2,048Wh DJI
 **Anker SOLIX C1000 Gen 2:** The Anker is the more straightforward general-purpose choice if you want a 1kWh station with ordinary charging connections and a lower carry weight. It has five AC outlets and weighs about 25 lb, according to Mashable's comparison. The DJI counters with higher continuous output, quieter operation, faster headline charging, and native DJI drone integration. Choose Anker when solar simplicity and portability matter more than creator-focused features.
 
 ![DJI Power 1000 V2 with charging cable beside the front panel](/images/posts/portable-power-stations/dji_power_1000_v2/dji_power_1000_v2_angle5.webp)
-
-*DJI product page (Manufacturer product image)*
 
 **EcoFlow DELTA 3:** EcoFlow's 1,024Wh DELTA 3 is a strong alternative for buyers who want a mainstream ecosystem and conventional solar workflow. Its appeal is broad usability rather than DJI-specific charging. The Power 1000 V2 is the better fit for someone who values its quiet operation, 2,600W inverter, and expansion path; EcoFlow is easier to justify when you do not need SDC accessories.
 

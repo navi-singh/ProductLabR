@@ -1,44 +1,64 @@
 ---
 title: "Jabra Elite 10: The Call Quality Champion"
-subtitle: "Jabra's flagship earbuds blend MultiSensor Voice technology, Dolby Atmos spatial audio, and a supremely comfortable fit for work and play"
+subtitle: "Jabra's comfort-first flagship earbuds pair semi-open ComfortFit oval EarGels, 6-microphone call clarity, tactile physical buttons, IP57 durability, and Dolby Atmos head tracking"
 date: "2023-10-30"
+lastReviewed: "2026-12-06"
+evidenceLevel: "independent-source-synthesis"
 category: "headphones"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."
 
 specs:
-  Driver Size: "10mm full-range drivers"
-  ANC Technology: "Adjustable ANC with 6 microphones"
-  Battery Life (Buds): "6 hours (ANC on), 8 hours (ANC off)"
-  Battery Life (Case): "27 hours total (ANC on)"
+  Driver Size: "10mm full-range dynamic drivers"
+  ANC Technology: "Jabra Advanced ANC (6 mics; automatic adaptation)"
+  Battery Life (ANC On): "Up to 6 hours (buds) / 27 hours total with case"
+  Battery Life (ANC Off): "Up to 8 hours (buds) / 36 hours total with case"
   Quick Charge: "5 min → 1 hour playback"
   Charging: "USB-C and Qi wireless"
-  Bluetooth Version: "Bluetooth LE Audio / 5.3"
-  Codecs Supported: "LC3, AAC, SBC"
-  Water Resistance: "IP57 (buds), IP54 (case)"
-  Weight: "6.4g per bud"
-  Multipoint: "Yes (2 devices)"
-  Spatial Audio: "Dolby Atmos head-tracking"
-  Call Microphones: "6-microphone MultiSensor Voice"
-  Fit: "Open-ear-canal ComfortFit design"
-  Colors: "Titanium Black, Gloss Black, Titanium Beige"
+  Bluetooth Version: "5.3 (LE Audio / LC3 ready)"
+  Codecs Supported: "AAC, SBC, LC3"
+  Water Resistance: "IP57 (earbuds; dust-protected & fresh-water resistant)"
+  Weight: "5.7g per bud"
+  Multipoint: "Yes (2 devices simultaneously)"
+  Spatial Audio: "Dolby Atmos with Dolby Head Tracking"
+  Call Microphones: "6-microphone noise-reducing array (3 per bud)"
+  Fit: "Semi-open ComfortFit with proprietary oval silicone EarGels (4 sizes)"
+  Controls: "Tactile physical buttons on each earbud"
+  Colors: "Titanium Black, Gloss Black, Cream, Cocoa, Matte Black"
   Price: "$249"
 
 pros:
-  - "MultiSensor Voice technology with 6 microphones delivers the most natural call quality in the true wireless class"
-  - "Dolby Atmos Spatial Sound with head tracking creates a convincing spatial audio stage for music and content"
-  - "ComfortFit open-canal design sits in the concha without deep insertion — comfortable for all-day wear without ear fatigue"
-  - "IP57-rated buds withstand 30-minute submersion — most durable premium earbud seal on the market"
-  - "Bluetooth LE Audio with LC3 codec enables future-proof low-latency, high-efficiency audio streaming"
-  - "MySound personal sound profile adapts EQ to your hearing through a guided test in the Jabra Sound+ app"
-  - "6+27 hour total battery with wireless charging case is competitive with the segment"
+  - "Semi-open ComfortFit design with soft oval silicone EarGels eliminates ear-canal pressure for 4–6 hour workday wear"
+  - "6-microphone call array with tactile physical buttons delivers clear, dependable voice pickup for work calls and meetings"
+  - "IP57 dust-and-water resistance on the earbuds handles rain and sweat far better than IPX4 rivals"
+  - "Physical push-buttons eliminate accidental touch swipes when adjusting fit, running, or wearing gloves"
+  - "Bluetooth 5.3 multipoint switches cleanly between a work laptop and smartphone (works well on both iOS and Android)"
+  - "Dolby Atmos with Dolby Head Tracking works across devices, paired with warm, musical 10mm drivers and Qi charging"
+  - "Up to 6 hours ANC-on / 27 hours total (36 hours ANC off) with 5-minute quick charge"
 
 cons:
-  - "Open-canal design sacrifices some passive isolation compared to in-ear tip designs"
-  - "ANC performance is good but not class-leading — Sony WF-1000XM5 and Bose QuietComfort Earbuds II offer stronger noise attenuation"
-  - "Dolby Atmos spatial audio feels more subtle on music; most impactful on movies and TV content"
-  - "LC3 codec currently requires LE Audio-capable source devices not yet widely available"
-  - "Larger bud housing may not sit securely in very small ears without fin tips"
+  - "Semi-open EarGel fit trades away passive seal — ANC trails Sony WF-1000XM5 and Apple AirPods Pro 2 on flights and chatter"
+  - "No LDAC or aptX Adaptive support — relies on AAC and SBC on most current phones"
+  - "Proprietary triangular/oval EarGel mount limits aftermarket replacement tip choices"
+  - "GN/Jabra announced it is winding down its consumer Elite earbuds line — long-term stock and successor availability are limited"
+  - "5-band EQ in Sound+ app is handy, though less granular than Sony or Samsung's custom equalizers"
+
+bestFor:
+  - "Remote workers, commuters, and all-day earbud wearers who hate the plugged-up pressure of deep-sealing in-ear tips"
+  - "Frequent callers switching between a laptop and smartphone who want clear 6-mic voice pickup and reliable multipoint"
+  - "Buyers who strongly prefer tactile physical buttons and IP57 everyday weather resistance"
+
+skipIf:
+  - "Maximum noise cancellation on loud flights or busy trains is your main goal — choose Sony WF-1000XM5 or Apple AirPods Pro 2"
+  - "You want LDAC or aptX hi-res wireless codecs on Android — look at Sony WF-1000XM5"
+  - "You want a brand with a long multi-generation consumer earbud roadmap — keep in mind Jabra is exiting consumer Elite earbuds"
+
+keyStrength: "Pressure-free semi-open ComfortFit all-day comfort, tactile physical buttons, IP57 durability, and clear 6-mic calls"
+mainTradeoff: "Lighter passive isolation limits peak ANC versus Sony/Apple, and Jabra is winding down its consumer Elite lineup"
+testedAgainst:
+  - "sony_wf1000xm5"
+  - "apple_airpods_pro_2"
+  - "jabra_elite_8_active"
 
 price: "$249"
 retailerLinks:
@@ -84,87 +104,132 @@ gallery:
     license: "Manufacturer product image"
 ---
 
-## Overview: the call-quality specialist that's comfortable all day
+## Overview: the all-day comfort and workday call specialist
 
-Jabra made professional communication headsets long before consumer earbuds became common. That experience shows in the Elite 10's focus on call quality, alongside a comfortable open-canal fit and capable music playback. It is one of the strongest voice-call options in the true wireless category.
+Jabra spent decades building enterprise communication headsets before entering true wireless audio, and the **Jabra Elite 10** shows those priorities clearly. Instead of chasing maximum ear-canal seal at the expense of comfort, Jabra built a **semi-open ComfortFit** flagship designed to stay comfortable through six-hour workdays, deliver crisp 6-microphone calls, use foolproof physical buttons, and survive rain and dust with an **IP57** rating.
 
-At $249, the Elite 10 competes with the Sony WF-1000XM5 and Apple AirPods Pro 2. Its call clarity through MultiSensor Voice, Dolby Atmos spatial audio with head tracking, and ComfortFit open-canal design set it apart from earbuds whose main selling point is ANC.
+At $249 MSRP (and often discounted well below that as remaining stock clears out), the Elite 10 competes with the [Sony WF-1000XM5](/articles/sony_wf1000xm5), [Apple AirPods Pro 2](/articles/apple_airpods_pro_2), and [Google Pixel Buds Pro 2](/articles/google_pixel_buds_pro_2). One important market note for buyers: parent company GN announced in 2024 that it is **winding down its consumer Jabra Elite earbuds lineup** (following the Gen 2 refresh) to focus on enterprise headsets and hearing aids, while maintaining warranty and Sound+ app support for existing owners. That makes the Elite 10 most appealing when discounted rather than at full $249 retail.
 
-This review draws on Jabra's published specifications, independent reviewer comparisons, and owner reports. The Elite 10's appeal rests on comfort, call quality, and balanced performance for commuting, work calls, exercise, and travel.
-
-The Elite 10 is a less suitable choice if class-leading ANC is your main priority. For frequent callers who value long-wear comfort and spatial audio, it is one of the stronger options.
-
-The Jabra Elite 10's six microphones and MultiSensor Voice system give it a clear role for work calls. The open-canal design is also useful for people who want to hear nearby activity without switching to transparency mode. It is a more specialized choice than an ANC-first earbud.
+This review draws on Jabra's published specifications, independent lab measurements, and owner reports across office calls, commuting, travel, and daily listening.
 
 ---
 
-## Design and comfort: an open-canal fit you can wear all day
+## Design and comfort: semi-open relief and physical buttons
 
-The Elite 10's ComfortFit design takes a different approach to earbud ergonomics. Instead of inserting a silicone tip deep into the ear canal, it rests in the concha, the curved bowl of the outer ear, with the driver housing at the canal entrance. This design affects comfort, awareness, and isolation.
+Most ANC earbuds cram a round silicone or foam tip deep into your ear canal to maximize passive blocking — which also traps pressure and causes soreness after two hours. The Elite 10 uses Jabra's **ComfortFit semi-open design** paired with soft, triangular-oval silicone **EarGels** (four sizes included) that rest gently at the entrance of the ear canal while venting internal pressure.
 
 ![Jabra Elite 10](/images/posts/headphones/jabra_elite_10/jabra_elite_10_angle2.png)
 
-*GN Audio / Jabra (Manufacturer product image)*
+At **5.7 grams per bud** with a silky matte silicone coating, the Elite 10 all but disappears during back-to-back conference calls and multi-hour desk sessions. The ergonomic trade-off is gentler grip and lower passive isolation than deep-sealing buds: they stay comfortable for walking and light gym work, though intense runners who want a locked-in sport shell should look at the [Jabra Elite 8 Active](/articles/jabra_elite_8_active). Note also that the oval EarGel mount is proprietary, so standard round aftermarket tips will not fit properly.
 
-The open-canal shape avoids the pressure of a sealed tip inside the ear canal. That can help during long conference calls or multi-hour listening sessions, when some users find conventional in-ear earbuds uncomfortable. The Elite 10 is designed for 4 to 6-hour continuous sessions without that pressure.
-
-The Jabra Elite 10 rests at the canal entrance rather than pressing a tip deep into it. Ambient sound can still reach the ear, so walking, cycling, and commuting may feel less isolating even before HearThrough is enabled.
-
-Second, situational awareness is naturally enhanced. The open-canal design allows ambient sound to reach the ear even without transparency mode, which makes walking, cycling, and commuting feel safer and less isolating. For users who find fully occluded earbuds claustrophobic or socially awkward, this is a genuine differentiator.
-
-Passive isolation is also reduced. Without an acoustic seal, bass frequencies bleed outward and ambient mid-frequencies enter more freely. ANC compensates for some of this, but the Elite 10 cannot match the isolation of a deeply sealing Sony WF-1000XM5 or Bose QC Earbuds II. That is the trade-off for its open-canal fit.
-
-The buds weigh 6.4 grams each, light enough for extended sessions. The IP57 rating leads the premium earbud segment. The buds can survive submersion to one meter for 30 minutes, making them suitable for heavy rain and pool use. That durability adds practical value for active users who want a pair they can also use during a workday.
+Two hardware touches deserve special praise:
+1. **Tactile physical buttons:** Every tap is a crisp, light mechanical click (with zero accidental hair or hoodie triggers) that you can remap inside the Jabra Sound+ app.
+2. **IP57 durability:** The earbuds resist dust and brief fresh-water immersion up to 1 meter for 30 minutes (not intended for swimming, and the compact case is not IP-rated) — beating the IPX4 splash rating of the Sony WF-1000XM5.
 
 ---
 
-## Sound quality: warm, voice-forward, and easy to tune
+## Call quality and microphones: built for real workdays
 
-Jabra tuned the Elite 10 for warm, balanced playback of both voices and music. The 10mm full-range drivers deliver clean low-frequency extension and good sub-bass presence, more articulate than the thin bass response of some competing earbuds. Midrange is its strongest range, with voice frequencies (300 Hz to 3 kHz) reproduced clearly.
+Voice pickup is one of the Elite 10's strongest practical advantages. Six microphones (three per bud) paired with Jabra's voice-isolation algorithms keep speech natural, warm, and crisp on Zoom, Teams, and cell calls. Unlike many earbuds that make your voice sound robotic or gated when filtering noise, the Elite 10 preserves vocal tone indoors and stays dependable in moderate street noise and office chatter.
+
+Pairing strong call quality with **Sidetone** (adjustable in the Sound+ app so you can hear your own voice naturally instead of shouting) and **physical mute/unmute button control** makes the Elite 10 feel like a pocket-sized office headset.
+
+---
+
+## Sound quality: warm, spacious, and Atmos-equipped
+
+Inside each bud sits a **10mm full-range dynamic driver** tuned for a warm, rich, inviting sound. Bass is punchy and well-rounded, vocals sit smoothly forward for podcasts and acoustic tracks, and treble avoids harshness even at higher volumes. Inside the **Jabra Sound+ app** (available on both iOS and Android), a **5-band equalizer** and presets let you brighten detail or pull back low-end warmth easily.
 
 ![Jabra Elite 10](/images/posts/headphones/jabra_elite_10/jabra_elite_10_angle3.png)
 
-*GN Audio / Jabra (Manufacturer product image)*
+**Dolby Atmos with Dolby Head Tracking** works across both iOS and Android devices (not locked to a single phone brand), keeping movies and spatial audio tracks anchored convincingly as you turn your head — great for watching video on a tablet or laptop, while easily toggled off for pure stereo music.
 
-The Jabra Sound+ app provides a six-band equalizer and the MySound feature. A brief audio test, similar to an audiogram, characterizes your hearing response and creates an EQ profile. The effect is subtle but measurable, particularly for listeners over 35 who have begun to lose sensitivity in the upper frequency ranges.
-
-Dolby Atmos Spatial Sound uses the Elite 10's motion sensors to track head rotation and reposition the stereo image. If the sound stage is anchored "in front of you" and you turn left, the image stays in its original position. The effect is convincing for movies and TV, while some listeners prefer standard stereo for music.
-
-LC3 codec support via Bluetooth LE Audio is forward-looking: when paired with a LE Audio-capable device, LC3 delivers higher audio quality at lower power consumption than SBC, along with reduced latency. As of this writing, LE Audio source devices are not yet mainstream, but the Elite 10's support means it will benefit from the ecosystem as it matures.
+Wireless codecs include **AAC, SBC, and LC3** (via Bluetooth LE Audio on compatible newer Android devices). There is **no LDAC or aptX Adaptive**, so Android audiophiles chasing maximum Bluetooth bitrate will still prefer the [Sony WF-1000XM5](/articles/sony_wf1000xm5).
 
 ---
 
-## ANC and transparency: good, not class-leading
+## ANC and HearThrough: balanced quiet, not airtight isolation
 
-The Elite 10's ANC is effective, though the open-canal design provides less passive isolation than a sealed design. The six-microphone feed-forward/feedback hybrid system attenuates low-frequency noise such as commuter rumble, HVAC, and road noise. It suppresses keyboard clicks and nearby conversations less thoroughly than the Sony WF-1000XM5 or Bose QuietComfort Earbuds II.
+Jabra's **Advanced ANC** automatically adapts to your ear fit and surroundings using six microphones, cutting low-frequency commuter rumble, HVAC hum, and road drone cleanly. Because the semi-open EarGels intentionally relieve ear-canal occlusion, however, passive high-frequency isolation is lower than on foam-tipped or deep-sealing rivals.
 
 ![Jabra Elite 10](/images/posts/headphones/jabra_elite_10/jabra_elite_10_angle5.png)
 
-*GN Audio / Jabra (Manufacturer product image)*
-
-The ANC Adjustable slider in the Sound+ app controls how much ambient noise comes through, which is useful when full isolation would be unsafe (cycling) or socially undesirable (office use). HearThrough transparency mode sounds natural and avoids the processing artifacts found in some competing modes.
-
-For ANC-first buyers, the Elite 10 is not the optimal choice. For buyers who want comfortable, aware earbuds with good-but-not-maximum noise reduction, the balanced approach is well-suited to real-world use.
+Side by side on an airplane or in a loud cafe, the [Sony WF-1000XM5](/articles/sony_wf1000xm5) and [Apple AirPods Pro 2](/articles/apple_airpods_pro_2) block noticeably more nearby voices and shrill clatter. For open-office work where you want comfortable focus without feeling hermetically sealed, the Elite 10 strikes a pleasant middle ground. **HearThrough** transparency mode sounds open and natural, with minimal artificial hiss.
 
 ---
 
-## Battery and connectivity: competitive endurance, painless multipoint
+## Battery life and connectivity: painless cross-platform multipoint
 
-The Elite 10 delivers 6 hours per charge with ANC enabled, consistent with the premium true wireless segment. The case adds 21 hours for a total of 27 hours, enough for several days of typical use. With ANC off, earbud life extends to approximately 8 hours, among the longer single-charge runtimes in the segment.
+Endurance covers a full workday with room to spare:
+- **ANC On:** Up to **6 hours** in the earbuds / **27 hours total** with the charging case.
+- **ANC Off:** Up to **8 hours** in the earbuds / **36 hours total** with the charging case.
+- **Quick Charge:** **5 minutes** in the case yields roughly **1 hour** of playback, and the pocketable case supports both **USB-C** and **Qi wireless charging**.
 
 ![Jabra Elite 10](/images/posts/headphones/jabra_elite_10/jabra_elite_10_angle4.png)
 
-*GN Audio / Jabra (Manufacturer product image)*
+**Bluetooth 5.3 multipoint** connects simultaneously to two devices — such as an iPhone or Android smartphone plus a Windows or Mac laptop — switching automatically when a call rings. Combined with Google Fast Pair, Microsoft Swift Pair, and full feature parity across iOS and Android, the Elite 10 is one of the least frustrating earbuds for mixed-OS workdays.
 
-The five-minute quick charge (delivering 1 hour of playback) is genuinely useful. Wireless charging via Qi makes bedside top-ups convenient. The case itself is compact, with a satisfying magnetic closure and an IP54 rating that protects it against splashes.
+---
 
-Bluetooth 5.3 multipoint connects to two devices simultaneously. Call switching between laptop and phone is handled automatically based on which device receives incoming audio. Connection stability is a consistent strength in owner feedback.
+## How it compares to key alternatives
+
+- **Versus [Sony WF-1000XM5](/articles/sony_wf1000xm5) ($299):** Sony wins decisively on noise cancellation depth, LDAC hi-res audio, and single-charge ANC battery (8h vs. 6h). Jabra wins on pressure-free semi-open comfort, tactile physical buttons, IP57 durability, and natural call feel with Sidetone.
+- **Versus [Apple AirPods Pro 2](/articles/apple_airpods_pro_2) ($249):** AirPods Pro 2 deliver stronger ANC, class-leading Transparency, and effortless iCloud switching for all-Apple households. Jabra wins if you mix an iPhone with a Windows work laptop (true multipoint), prefer physical buttons, or want IP57 durability.
+- **Versus [Google Pixel Buds Pro 2](/articles/google_pixel_buds_pro_2) ($229):** Pixel Buds Pro 2 are lighter (4.7g vs. 5.7g), run longer per charge (8h vs. 6h ANC on), pack stronger ANC, and offer Gemini AI on Android. Jabra wins on physical buttons, iOS app support, Dolby Atmos cross-platform head tracking, and IP57 water resistance.
+- **Versus [Jabra Elite 8 Active](/articles/jabra_elite_8_active) ($149):** If workouts, sweat, and ruggedness come first, the Elite 8 Active adds IP68 waterproofing, MIL-STD-810H durability, 8h ANC battery, and ShakeGrip fit for $100 less — while the Elite 10 wins on richer 10mm sound, Dolby Atmos, and zero-pressure ComfortFit comfort.
+
+---
+
+## Who should buy it (and who should skip it)
+
+**Buy the Jabra Elite 10 if:**
+- You wear earbuds for 4 to 6 hours a day on calls and desk work and hate the plugged-in pressure of deep silicone or foam tips.
+- You want clear 6-microphone calls with Sidetone, reliable two-device multipoint across Windows/Mac/iOS/Android, and foolproof physical buttons.
+- You find the Elite 10 discounted well below its $249 MSRP and value IP57 rain/dust durability.
+
+**Skip the Jabra Elite 10 if:**
+- You fly frequently and want maximum silence against airplane roar and chatter — choose the [Sony WF-1000XM5](/articles/sony_wf1000xm5) or [Apple AirPods Pro 2](/articles/apple_airpods_pro_2).
+- You want LDAC/aptX hi-res codecs or 8+ hours of single-charge ANC runtime.
+- You prefer buying into an actively expanding consumer earbud line given Jabra's exit from consumer Elite earbuds.
 
 ---
 
 ## Verdict
 
-The Jabra Elite 10 earns its premium price with strong call quality and a comfortable design for long sessions. In independent comparisons with the Sony WF-1000XM5, Apple AirPods Pro 2, and Google Pixel Buds Pro 2, the Elite 10's voice reproduction was consistently the most natural and least processed. Its ComfortFit design may also suit people who find conventional in-ear buds uncomfortable. The Elite 10 can handle music and video as well, so callers do not need a second pair for ordinary listening.
+The Jabra Elite 10 earns its reputation as a workday comfort and call specialist. Its semi-open ComfortFit oval EarGels let you wear them for hours without canal fatigue, its tactile physical buttons and 6-microphone call array with Sidetone make hybrid work effortless, and IP57 durability plus cross-platform multipoint add daily polish. Its semi-open fit limits maximum airplane ANC compared with Sony and Apple, and Jabra's exit from consumer earbuds makes paying full $249 retail harder to justify — but on sale, few earbuds feel this comfortable all day long.
 
-If your earbuds are your primary work communication device and you log significant daily call time, the Elite 10 is our pick at this price point. If you want the absolute best ANC and primarily listen to music, the Sony WF-1000XM5 is the better fit. The Jabra Elite 10 is a work-focused recommendation, not a universal winner for every listening habit.
+---
 
+## Frequently Asked Questions
+
+### Why is Jabra Elite 10 ANC weaker than Sony WF-1000XM5?
+
+By design. The Elite 10 uses Jabra's **semi-open ComfortFit** housing and oval EarGels to relieve in-ear pressure for all-day comfort. Because it doesn't plug your ear canal as tightly as Sony's memory-foam tips, it lets slightly more high-frequency chatter through in exchange for far less ear fatigue.
+
+### Is Jabra discontinuing consumer Elite earbuds — should I still buy the Elite 10?
+
+Parent company GN announced in 2024 that it is winding down its consumer Jabra Elite earbud line to focus on business headsets and hearing products, while continuing warranty coverage and Sound+ app support for existing buyers. The Elite 10 remains a great comfort-and-calls earbud, especially when found at a discount, though long-term spare EarGel availability may tighten over time.
+
+### Do the Jabra Elite 10 work well with both iPhone and Windows/Android?
+
+Yes. Unlike AirPods Pro 2 or Galaxy Buds3 Pro, the Elite 10 offers full feature parity across iOS and Android via the Jabra Sound+ app, including 5-band EQ, Dolby Atmos head tracking, button remapping, and true two-device Bluetooth 5.3 multipoint (for example, iPhone + Windows PC).
+
+### Are the Jabra Elite 10 waterproof for swimming or hard workouts?
+
+The earbuds carry an **IP57** rating (dust-protected and resistant to fresh-water immersion up to 1 meter for 30 minutes), so heavy rain and sweat are no problem. However, they are not meant for swimming, the case is not IP-rated, and their relaxed semi-open fit is less locked-in for sprinting than the IP68 [Jabra Elite 8 Active](/articles/jabra_elite_8_active).
+
+### Do the Jabra Elite 10 have physical buttons or touch controls?
+
+They use **tactile physical push-buttons** built into the outer shell of each earbud. They require only a light press, work with wet fingers or gloves, and avoid accidental triggers when adjusting fit.
+
+### How long does the Jabra Elite 10 battery last?
+
+Up to **6 hours** per charge and **27 hours total** with the case when ANC is on, or up to **8 hours** per charge and **36 hours total** with ANC off. Both USB-C and Qi wireless charging are supported, and 5 minutes in the case adds ~1 hour of playback.
+
+### Do the Jabra Elite 10 support LDAC or aptX?
+
+No. They support **AAC, SBC, and LC3** (Bluetooth LE Audio). For Android listeners who specifically want LDAC hi-res streaming, consider the [Sony WF-1000XM5](/articles/sony_wf1000xm5).
+
+### Can you use aftermarket ear tips on the Jabra Elite 10?
+
+Most standard round ear tips will not fit securely because the Elite 10 uses a **proprietary triangular-oval nozzle** designed for Jabra's ComfortFit EarGels. Four sizes are included in the box.

@@ -96,11 +96,7 @@ At 29 lbs, the E1000LFP is portable without being backpacking equipment. It is a
 
 ![Pecron E1000LFP front view with a single folding solar panel](/images/posts/portable-power-stations/pecron_e1000lfp_power_station/pecron_e1000lfp_power_station_angle4.webp)
 
-*Pecron product page (Manufacturer product image)*
-
 ![Pecron E1000LFP straight front view with AC and DC ports](/images/posts/portable-power-stations/pecron_e1000lfp_power_station/pecron_e1000lfp_power_station_angle2.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 Five 120V AC outlets are useful on a station this size. Many alternatives provide two or four, making a power strip necessary sooner. The E1000LFP can run a router, laptop charger, light, fan, and small appliance without adding adapters. Its 12V car socket and 5A barrel connector also suit camping loads.
 
@@ -114,8 +110,6 @@ Pecron rates the inverter at 1,800W with a 3,000W surge figure. In independent t
 
 ![Pecron E1000LFP shown with two folding solar panels behind it](/images/posts/portable-power-stations/pecron_e1000lfp_power_station/pecron_e1000lfp_power_station_angle3.webp)
 
-*Pecron product page (Manufacturer product image)*
-
 The surge rating needs caution. In the same run, a 2,200W load lasted about five seconds before the unit shut down. That is some headroom above 1,800W, but not a guarantee that a 3,000W motor-starting event will succeed. It should run ordinary refrigerators, small kitchen appliances, CPAP machines, and many tools. Check high-startup appliances rather than relying on the headline surge number.
 
 Charging is the E1000LFP's strongest technical story. AC input is 1,000W, and Pecron rates it at 80% in one hour. Solar input tops out at 600W, which is unusually generous for a 1,024Wh station and makes a properly sized panel array useful for daytime replenishment. An independent tester's run completed a full AC charge in almost exactly one hour, beating Pecron's own 1.3-hour full-charge estimate. Pass-through charging also worked, allowing the station to charge while powering connected equipment.
@@ -127,8 +121,6 @@ Idle consumption is the trade-off. With the AC inverter on and no load attached,
 The EcoFlow DELTA 2 is the more polished alternative for buyers who value a mature app, broad availability, and an established ecosystem. The Pecron counters with five AC outlets and a lower current list price, but EcoFlow is the safer choice when software support and accessory availability matter more than outlet count.
 
 ![Pecron E1000LFP stacked on an expansion battery with front ports visible](/images/posts/portable-power-stations/pecron_e1000lfp_power_station/pecron_e1000lfp_power_station_angle5.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 The BLUETTI AC180 is another sensible comparison. It is aimed at the same general class of camping and emergency-backup jobs, with a strong display and a widely documented support ecosystem. The Pecron is easier to justify when its $399 base price holds and when five AC sockets are genuinely useful; BLUETTI is the more comfortable recommendation for shoppers who prefer a better-known platform.
 

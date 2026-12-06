@@ -95,11 +95,7 @@ An independent tester lists the F1000LFP at 24 lb, better suited to a car, RV, o
 
 ![Pecron F1000LFP angled front view showing side handle and output panel](/images/posts/portable-power-stations/pecron_f1000/pecron_f1000_angle5.webp)
 
-*Pecron product page (Manufacturer product image)*
-
 ![Pecron F1000LFP straight front view with AC outlets and display](/images/posts/portable-power-stations/pecron_f1000/pecron_f1000_angle2.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 The front-panel layout is a practical feature. Four 120V outlets, two USB-C ports, two USB-A ports, a 12V car socket, and a barrel connector sit on one face, making up the 10 outputs Pecron counts. The AC outlets are spaced so a large laptop brick should not block the socket beside it, a useful detail on a compact station.
 
@@ -113,8 +109,6 @@ Pecron rates the pure-sine inverter at 1,500W continuous with a 3,000W surge. Pl
 
 ![Pecron F1000LFP shown with a folding solar panel behind it](/images/posts/portable-power-stations/pecron_f1000/pecron_f1000_angle3.webp)
 
-*Pecron product page (Manufacturer product image)*
-
 An independent tester recorded a full AC recharge from empty in 58 minutes, consistent with the 1,000W input rating. Pecron's estimate of 0% to 80% in 50 minutes is not a result you should expect on every wall circuit or at every temperature. An independent tester also logged a little over 90 minutes for a full solar charge from roughly 600W of panels in favorable conditions. Panel angle, clouds, heat, and the array's input voltage all affect solar charging time.
 
 The same measurements put efficiency at roughly 80% with the inverter at its rated output. A 960Wh pack therefore delivers less than 960Wh to an AC appliance because conversion and the station's electronics use some of the stored energy. AC-inverter idle draw measured around 14W. This is manageable for a couple of hours while waiting for a fridge to cycle, but leaving the inverter on overnight with nothing connected wastes a meaningful share of the smaller battery. Switch off AC when it is not in use.
@@ -126,8 +120,6 @@ Pecron claims 25dB operation below a 500W load and 3,500 or more cycles to 80% c
 The [EcoFlow DELTA 2](https://us.ecoflow.com/products/delta-2-portable-power-station) is better known and offers a broader accessory ecosystem and expansion-battery options. The F1000LFP's lower official price is attractive if a smaller fixed battery is enough. Choose EcoFlow if remote monitoring, add-on capacity, and a broader retail footprint justify the extra cost. Choose Pecron for a simple 1kWh-class station if its sale price holds.
 
 ![Pecron F1000LFP front view with two folding solar panels](/images/posts/portable-power-stations/pecron_f1000/pecron_f1000_angle4.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 The [BLUETTI AC180](https://www.bluettipower.com/products/ac180-portable-power-station) suits buyers seeking a larger capacity and conventional home-backup positioning. Its 1,152Wh rating and 1,800W inverter exceed the Pecron's ratings, but it is also heavier. The F1000LFP is easier to justify if you move the battery often and want fast recharging, rather than stretching a fixed battery through a long outage.
 

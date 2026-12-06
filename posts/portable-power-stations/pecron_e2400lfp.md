@@ -92,8 +92,6 @@ The E2400 has a familiar Pecron design: a plain, utilitarian box with rubber cor
 
 ![Pecron E2400LFP front view with four folded solar panels](/images/posts/portable-power-stations/pecron_e2400lfp/pecron_e2400lfp_angle3.webp)
 
-*Pecron product page (Manufacturer product image)*
-
 At about 45 lb, the E2400 is substantial without being unmanageable. It is portable for car camping or a small worksite, not backpacking. That is typical for a 2kWh battery: one person can move it, but it needs a stable place once set down. The front-facing layout is a practical choice. The AC outlets, USB ports, DC socket, and XT60 output are all accessible when the unit sits against a wall or in a tight RV compartment.
 
 The port selection includes three 120V AC outputs, two USB-C ports with 100W PD capability, four USB-A ports, a 12V car socket, a barrel connector, and an XT60 30A output. That mix works for a family campsite or small home-office setup. The 12V socket is useful because many camping accessories still run from DC power, a detail some manufacturers have dropped.
@@ -107,8 +105,6 @@ The E2400 has no built-in light, an omission that becomes frustrating outdoors a
 The battery is the E2400's strongest feature. Pecron rates it at 2,048Wh with a 51.2V/40Ah LiFePO4 pack and "3,500+ cycles to 80%." LiFePO4 is a suitable choice for a station that may be cycled repeatedly and generally outlasts the older NMC chemistry used in some cheaper stations. A 2kWh pack can support weekend cabin trips, emergency electronics, or a few hours of heavier power use.
 
 ![Pecron E2400LFP paired with expansion batteries from an angled rear view](/images/posts/portable-power-stations/pecron_e2400lfp/pecron_e2400lfp_angle5.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 Pecron rates 1,800W AC charging and a full charge in 1.5 hours. An independent tester measured about 1 hour and 21 minutes from a drained battery, a strong result for a 2kWh unit. That charging speed makes the E2400 more useful for work than a slower battery bank.
 
@@ -124,8 +120,6 @@ Pecron rates the inverter at 2,400W continuous with a 4,000W surge. An independe
 
 ![Pecron E2400LFP stacked on two expansion batteries from the front](/images/posts/portable-power-stations/pecron_e2400lfp/pecron_e2400lfp_angle4.webp)
 
-*Pecron product page (Manufacturer product image)*
-
 The E2400 struggles thermally under sustained heavy demand. An independent tester recorded overheating when the battery was low, with the fans running hard as the inverter maintained output. A station may be expected to handle a serious appliance load without stopping mid-task, but the E2400 does not offer that confidence near the top of its rating.
 
 The 4,000W surge figure warrants caution. A rating does not prove the station can start a difficult refrigerator, compressor, pump, or tool. In an independent tester's run, the station struggled under a load close to the continuous ceiling. The E2400 is better suited to managed loads than full-throttle inverter use.
@@ -139,8 +133,6 @@ The E2400 is better suited to planned use than to always-on backup. Run a few de
 The closest comparison is the smaller, more straightforward E1500LFP. The E1500 is lighter, more compact, and easier to carry; the E2400 offers more battery capacity and higher rated output. Choose the E2400 if you need more energy without a dramatic increase in size. The E1500 is easier to manage for everyday use and brings fewer concerns about heavy loads.
 
 ![Pecron E2400LFP angled front view with folding solar panels](/images/posts/portable-power-stations/pecron_e2400lfp/pecron_e2400lfp_angle2.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 The EcoFlow DELTA 2 Max is a more polished alternative, with a familiar ecosystem, mature app, and broader support footprint. The E2400 counters with a lower price and larger battery, but its heavy-load performance is less reassuring than its ratings suggest.
 

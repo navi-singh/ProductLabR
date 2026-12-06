@@ -74,8 +74,6 @@ At 113.5 lbs (51.5kg), the Delta Pro 3 is a substantial piece of equipment. EcoF
 
 ![EcoFlow Delta Pro 3 side profile showing the recessed telescoping handle and rear transport wheels](/images/posts/portable-power-stations/ecoflow_delta_pro_3/ecoflow_delta_pro_3_profile.webp)
 
-*Side profile: the recessed telescoping handle and rear wheels that make 113.5 lbs movable by one person on flat ground. Image: EcoFlow.*
-
 ## Key features and design: big capacity, fast charging, smart control
 
 - **4096Wh LiFePO4 Battery (Expandable to 48kWh):** Days of runtime with a 4000+ cycle lifespan
@@ -89,19 +87,13 @@ The design combines a large chassis with practical transport features. Its footp
 
 ![EcoFlow Delta Pro 3 front panel showing five 20A AC outlets, the 30A locking outlet, TT-30R RV outlet and USB bank](/images/posts/portable-power-stations/ecoflow_delta_pro_3/ecoflow_delta_pro_3_ports.webp)
 
-*The front panel consolidates the AC outlet bank, the 30A locking outlet and the USB-A/USB-C row beneath the display. Image: EcoFlow.*
-
 Around the back sit the charging inputs and the expansion ports that take the system beyond its 4,096Wh base capacity.
 
 ![Rear panel of the EcoFlow Delta Pro 3 showing AC charging input, solar input and two extra battery ports](/images/posts/portable-power-stations/ecoflow_delta_pro_3/ecoflow_delta_pro_3_rear.webp)
 
-*Rear panel: AC and solar charging inputs alongside the two extra-battery ports used for capacity expansion. Image: EcoFlow.*
-
 ## Performance: what 4kWh and 4,000W actually buy you
 
 ![Close-up of the EcoFlow Delta Pro 3 LCD showing 1892W input, 86 percent charge, 23.8 hours remaining and 2386W output](/images/posts/portable-power-stations/ecoflow_delta_pro_3/ecoflow_delta_pro_3_display.webp)
-
-*The display reports input and output wattage, state of charge and estimated runtime simultaneously — the readout buyers rely on during an outage. Image: EcoFlow.*
 
 ### Home backup and UPS
 The 10ms switchover is quick enough for a home office to ride through a cut without equipment rebooting. In an extended outage, it can run a full-size refrigerator, a WiFi router, several laptops, LED lighting, and a security system for roughly 8-12 hours. We haven't evaluated it with medical equipment, and a battery should not be treated as a life-support plan; ask the device manufacturer about that use.
@@ -119,8 +111,6 @@ EcoFlow claims AC charging to 80% in 50 minutes, a fast rate for a unit this siz
 With an 800W+ solar array, a full recharge on a single sunny day is realistic. Combining sources lets you hold the battery level up even under heavy continuous use, and expanding to 48kWh scales the system for long outages, large off-grid installations or commercial work.
 
 ![EcoFlow Delta Pro 3 paired with an extra battery unit to extend total capacity](/images/posts/portable-power-stations/ecoflow_delta_pro_3/ecoflow_delta_pro_3_expansion.webp)
-
-*Capacity scales by docking extra batteries to the rear expansion ports; EcoFlow rates the full stack at up to 48kWh. Image: EcoFlow.*
 
 ### Independent load test
 
@@ -176,7 +166,6 @@ If power, reliability and features matter more to you than portability and cost,
 ## Conclusion
 
 We rate the Delta Pro 3 among the strongest portable power stations for serious backup, off-grid living, and professional work. Its capacity, charging speed, and smart integration suit those jobs. The weight and price rule it out for many buyers, but it is a compelling option if you need this much capability.
-
 
 ### Frequently Asked Questions
 

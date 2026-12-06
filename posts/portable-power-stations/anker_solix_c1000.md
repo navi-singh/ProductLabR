@@ -76,6 +76,21 @@ gallery:
     credit: "Anker"
     source: "Anker"
     license: "Manufacturer product image"
+lastReviewed: "2026-12-06"
+evidenceLevel: "independent-source-synthesis"
+bestFor:
+  - "Campers, remote workers, and home-backup buyers wanting 1,056Wh LiFePO4 with sub-hour HyperFlash wall charging"
+  - "Users needing six 120V AC outlets and 1,800W continuous output in a 28.6 lb carryable chassis"
+  - "Anker buyers who may expand later to 2,112Wh with a BP1000 expansion battery"
+skipIf:
+  - "You want newer, higher solar input or a quieter fan — compare the Anker SOLIX C1000 Gen 2 or EcoFlow DELTA 3 Plus"
+  - "You need a 2kWh base battery for multi-day fridge backup — step up to Anker SOLIX C2000 Gen 2"
+keyStrength: "1,056Wh expandable LiFePO4 pack with 1,800W output and sub-hour HyperFlash wall recharge"
+mainTradeoff: "28.6 lb weight and 400W–600W solar limit trail newer 2kWh and high-solar rivals"
+testedAgainst:
+  - "anker_solix_c1000_gen2"
+  - "ecoflow_delta_3_plus"
+  - "jackery_1000_plus"
 ---
 
 ## Introduction: fast charging is the headline, build quality is the reason
@@ -90,8 +105,6 @@ At 28.6 lbs (13kg), the SOLIX C1000 is substantial. Its box includes an AC charg
 
 ![Anker SOLIX C1000](/images/posts/portable-power-stations/anker_solix_c1000/anker_solix_c1000_angle2.webp)
 
-*Anker (Manufacturer product image)*
-
 Surfaces, buttons, and ports are neatly finished, and the integrated handles provide a secure grip despite the weight. The LCD is easy to read when checking the load in a dim garage or campsite.
 
 ## Key features: what you actually get
@@ -99,8 +112,6 @@ Surfaces, buttons, and ports are neatly finished, and the integrated handles pro
 The SOLIX C1000 combines high output, fast charging, and several useful connections:
 
 ![Anker SOLIX C1000](/images/posts/portable-power-stations/anker_solix_c1000/anker_solix_c1000_angle3.webp)
-
-*Anker (Manufacturer product image)*
 
 - **1,056Wh LiFePO4 Battery**: Long-life chemistry rated for 3,000+ cycles
 - **1,800W Output (2,400W Surge)**: Headroom for demanding appliances and professional equipment
@@ -118,8 +129,6 @@ HyperFlash is the C1000's main differentiator. Anker rates it at 0-80% in roughl
 
 ![Anker SOLIX C1000](/images/posts/portable-power-stations/anker_solix_c1000/anker_solix_c1000_angle4.webp)
 
-*Anker (Manufacturer product image)*
-
 The charging system manages heat and current while charging, with multiple protection layers and a battery management system intended to sustain that speed across thousands of cycles.
 
 ### Power output
@@ -134,8 +143,6 @@ Anker rates the LiFePO4 battery for 3,000+ cycles to 80% capacity, a figure that
 The Anker app provides live battery percentage, input and output wattage, runtime estimates, and charging status. It also lets you control the AC and DC outputs remotely, so you can switch off unused outputs and conserve the battery.
 
 ![Anker SOLIX C1000](/images/posts/portable-power-stations/anker_solix_c1000/anker_solix_c1000_angle5.webp)
-
-*Anker (Manufacturer product image)*
 
 Charging profiles let you trade speed for longevity, load management spreads demand across outputs, and usage history tracks power use. Firmware updates add refinements over time.
 
@@ -238,3 +245,9 @@ A: Yes, though 400W of solar input is moderate next to solar-optimized competito
 
 **Q: How does it compare to other premium brands?**
 A: It leads on charging speed and build quality; whether it beats a specific rival depends on how much you weigh portability, solar input, and price.
+
+**Q: Can the Anker SOLIX C1000 run a full-size refrigerator during a blackout?**
+A: Yes. Its 1,800W continuous inverter (2,400W surge) handles refrigerator compressor startup easily, and the 1,056Wh LiFePO4 battery typically runs a modern kitchen fridge for roughly 10 to 14 hours depending on ambient temperature and door openings. For 24+ hours, add a BP1000 expansion battery or step up to the [Anker SOLIX C2000 Gen 2](/articles/anker_solix_c2000_gen2).
+
+**Q: Should I buy the Anker SOLIX C1000 or the newer C1000 Gen 2 / EcoFlow DELTA 3 Plus?**
+A: Buy the C1000 when steep street discounts put it noticeably below newer rivals. Compare the [Anker SOLIX C1000 Gen 2](/articles/anker_solix_c1000_gen2) for Anker’s latest generation refinements, or the [EcoFlow DELTA 3 Plus](/articles/ecoflow_delta_3_plus) if faster 10ms UPS switchover and dual 140W USB-C ports matter more.

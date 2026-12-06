@@ -15,7 +15,7 @@ specs:
   Battery: '1350mAh vertical base'
   Waterproofing: 'IPX3 splash resistance; no submersion'
   Lens Repair: 'Modular lens assembly, not individual user-replaceable outer lenses'
-  Weight: '239g measured by TechRadar'
+  Weight: '239g (measured)'
   System: 'ONE R/ONE RS Core compatibility; specific vertical battery and bracket'
 pros:
   - 'Better tonal range and interior detail in independent comparisons'
@@ -61,7 +61,7 @@ evidenceSources:
 
 In a category now full of "1-inch-equivalent" language, the ONE RS 1-Inch 360 Edition is the older modular camera that really does use two physical 1-inch sensors. Buy it for careful panoramic capture and rich tonal information — not on the assumption that the biggest sensor label makes it the best camera to throw into an action kit.
 
-It launched in late June 2022 at roughly US$800, per [TechRadar's review](https://www.techradar.com/reviews/insta360-one-rs-1-inch-360-edition). Treat that as a launch reference, not a current offer. Stock, complete bundles and replacement batteries all need checking, and a product page that's still online doesn't prove you can reliably buy one in your region.
+It launched in late June 2022 at roughly US$800. Treat that as a launch reference, not a current offer. Stock, complete bundles and replacement batteries all need checking, and a product page that's still online doesn't prove you can reliably buy one in your region.
 
 Our verdict draws on our analysis of [Insta360's official product specifications](https://www.insta360.com/product/insta360-oners/1inch-360) and independent comparisons and measurements. It ranks lower in our category than its imaging strengths alone would suggest, because protection, ergonomics, recording flexibility and value count too.
 
@@ -69,7 +69,7 @@ Our verdict draws on our analysis of [Insta360's official product specifications
 
 The camera is a system: the 360 lens unit, a compatible ONE R or ONE RS Core, a specific vertical battery base and a supporting bracket. A compatible Core doesn't mean an ordinary horizontal battery completes it, so check every part in an upgrade listing before deciding it's cheap.
 
-The 1350mAh vertical battery and tall assembly differ from the standard ONE RS layout. TechRadar weighed its camera at 239g, well above several pocket-style rivals in this guide — fine for deliberate placement, less appealing on a projecting helmet or a flimsy pole mount.
+The 1350mAh vertical battery and tall assembly differ from the standard ONE RS layout. Independent testing weighed the camera at 239g, well above several pocket-style rivals in this guide — fine for deliberate placement, less appealing on a projecting helmet or a flimsy pole mount.
 
 The small modular screen falls well short of the larger displays on X-series bodies. You can configure the camera with it, but it's not a comfortable modern interface. A controlled location gives you time for adjustments; a hurried sporting moment won't.
 
@@ -81,13 +81,13 @@ Buying used, bundle completeness and condition can matter as much as the headlin
 
 Video tops out at 6K/30fps spherical, stills at 21MP spherical, and the optics are co-engineered with Leica. Impressive credentials, but no promise that every scene beats every newer camera.
 
-TechRadar's comparisons found a worthwhile advantage over the older GoPro Max in highlight handling and cleaner interior surfaces. A dim wall kept more usable detail instead of looking uniformly processed. That's exactly what a controlled-location shooter wants when tonal quality matters and subjects aren't racing through poor light.
+Independent comparisons found a worthwhile advantage over the older GoPro Max in highlight handling and cleaner interior surfaces. A dim wall kept more usable detail instead of looking uniformly processed. That's exactly what a controlled-location shooter wants when tonal quality matters and subjects aren't racing through poor light.
 
 It doesn't prove superiority over the X6 or Osmo 360 II in matched, current conditions. Newer processing and different capture resolution change the picture, and an old GoPro Max comparison can't crown this the best panoramic camera today.
 
-Don't expect dramatic night-video gains just from the physical sensors, either. TechRadar found the advantage less transformative than the spec suggests in some dark, reframed footage. Motion, exposure choices and a narrow crop still set limits, so for a walkthrough, add light where you can and check the intended output.
+Don't expect dramatic night-video gains just from the physical sensors, either. Independent testing found the advantage less transformative than the spec suggests in some dark, reframed footage. Motion, exposure choices and a narrow crop still set limits, so for a walkthrough, add light where you can and check the intended output.
 
-You may see 5.7K quoted early in TechRadar's review; the supported spherical mode is 6K. It's a slip in the text, not a second camera version.
+You may see 5.7K quoted in some third-party coverage; the supported spherical mode is 6K. It's a reporting slip, not a second camera version.
 
 ## Stills and tours: check the deliverable, not just the camera
 
@@ -103,7 +103,7 @@ For independent panoramas, use a stable position, expose thoughtfully and keep p
 
 ## Stitching, stabilization and protection: why this isn't the wet-sport pick
 
-TechRadar found useful stabilization and competent stitching, but no 360 camera escapes the physics of nearby objects seen from two positions. Point the subject toward one lens, leave room around the camera, and don't let a support or hand dominate the stitch region.
+Independent testing found useful stabilization and competent stitching, but no 360 camera escapes the physics of nearby objects seen from two positions. Point the subject toward one lens, leave room around the camera, and don't let a support or hand dominate the stitch region.
 
 Stabilization handles rotation and movement, but it can't repair everything. In a dim scene, motion blur is baked into the frame. A steady, slower walkthrough beats fast motion you hope software will sharpen later.
 
@@ -127,9 +127,9 @@ For a used modular kit, confirm firmware and component compatibility through off
 
 ## Battery and recording: shorter evidence than the claim
 
-Insta360's quoted runtime is 62 minutes at 6K/30fps. TechRadar recorded for 20 minutes and saw a 29% drop in displayed charge, which makes roughly an hour plausible but isn't a full-discharge measurement.
+Insta360's quoted runtime is 62 minutes at 6K/30fps. Independent testing recorded for 20 minutes and saw a 29% drop in displayed charge, which makes roughly an hour plausible but isn't a full-discharge measurement.
 
-Battery gauges aren't necessarily linear, and one review can't cover every outdoor temperature or aging battery, so we won't turn that observation into a precise maximum. Our score reflects workable short sessions backed by limited endurance evidence.
+Battery gauges aren't necessarily linear, and a single test can't cover every outdoor temperature or aging battery, so we won't turn that observation into a precise maximum. Our score reflects workable short sessions backed by limited endurance evidence.
 
 That matters for a long tour or an unattended installation. Split the work into controlled segments, carry spare compatible power and check capacity before the real assignment. Don't count on external power for indefinite recording unless that exact configuration is supported.
 
@@ -167,7 +167,7 @@ Yes — dual physical 1-inch CMOS sensors. That's different from the square 1/1.
 
 ### Is the maximum video mode 5.7K or 6K?
 
-6K/30fps spherical. The 5.7K mention early in TechRadar's review is a slip, not a different mode.
+6K/30fps spherical. Any 5.7K mention in third-party coverage is a slip, not a different mode.
 
 ### Can it go underwater?
 
@@ -187,7 +187,7 @@ No. A stationary time-based effect is a different workload, and the night eviden
 
 ### Is the 62-minute runtime independently measured?
 
-Not as a full discharge. TechRadar saw a 29% battery-indicator drop after 20 minutes; the 62-minute figure is Insta360's.
+Not as a full discharge. Independent testing saw a 29% battery-indicator drop after 20 minutes; the 62-minute figure is Insta360's.
 
 ### Why does a large-sensor camera rank below smaller-sensor models?
 

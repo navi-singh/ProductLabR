@@ -90,8 +90,6 @@ leaves important questions about surge and solar capability unanswered.
 
 ![DJI Power 2000](/images/posts/portable-power-stations/dji_power_2000/dji_power_2000_angle4.jpg)
 
-*DJI (Manufacturer product image)*
-
 The front panel's pair of SDC ports are DJI's proprietary fast-charging
 connectors. They send power directly to DJI drone batteries much faster than an
 ordinary AC charger. For a pilot taking a Mavic or an Air into the field, the
@@ -116,8 +114,6 @@ nine pounds less. The weight buys durability and, presumably, the structure
 needed for the expansion system, but it is not a unit you reposition casually.
 
 ![DJI Power 2000](/images/posts/portable-power-stations/dji_power_2000/dji_power_2000_angle2.jpg)
-
-*DJI (Manufacturer product image)*
 
 The port layout is where DJI's thinking shows through, and it is unusually
 opinionated. There are four AC outputs and a single AC input, four USB-C ports,
@@ -154,8 +150,6 @@ surge ceiling, but buyers cannot confirm from the specifications whether it will
 start a well pump or a power saw. That documentation gap is difficult to excuse.
 
 ![DJI Power 2000](/images/posts/portable-power-stations/dji_power_2000/dji_power_2000_angle3.jpg)
-
-*DJI (Manufacturer product image)*
 
 Charging is a strength. DJI specifies a 0-80% AC recharge in about 55 minutes
 on US 120V power, which is a genuinely fast top-up for a 2,048Wh pack. The company
@@ -198,8 +192,6 @@ budget allow, which is the right architecture for anyone unsure how much backup
 they will eventually want.
 
 ![DJI Power 2000](/images/posts/portable-power-stations/dji_power_2000/dji_power_2000_angle5.jpg)
-
-*DJI (Manufacturer product image)*
 
 Connectivity rounds out the platform: the unit carries Wi-Fi on 802.11 b/g/n and
 Bluetooth 5.0, and DJI's app offers remote control and monitoring. It is a

@@ -61,13 +61,37 @@ evidenceSources:
   - label: "Tim Coleman's independently tested TechRadar review"
     url: "https://www.techradar.com/cameras/action-cameras/dji-osmo-action-4-review"
     type: "independent testing"
+image: "/images/posts/action-cameras/dji_osmo_action_4/dji_osmo_action_4_main.webp"
+productImage: "/images/posts/action-cameras/dji_osmo_action_4/dji_osmo_action_4_main.webp"
+imageCredit: "DJI"
+imageSource: "DJI Store product page"
+imageLicense: "Manufacturer product image"
+imageAlt: "DJI Osmo Action 4 front view showing wide-angle lens and front color touchscreen"
+gallery:
+  - src: "/images/posts/action-cameras/dji_osmo_action_4/dji_osmo_action_4_angle2.webp"
+    credit: "DJI"
+    source: "DJI Store product page"
+    license: "Manufacturer product image"
+    alt: "DJI Osmo Action 4 clipped to a backpack strap mount for hands-free outdoor point-of-view filming"
+  - src: "/images/posts/action-cameras/dji_osmo_action_4/dji_osmo_action_4_angle3.webp"
+    credit: "DJI"
+    source: "DJI Store product page"
+    license: "Manufacturer product image"
+    alt: "DJI Osmo Action 4 rear view showing the widescreen OLED preview touchscreen"
+  - src: "/images/posts/action-cameras/dji_osmo_action_4/dji_osmo_action_4_angle4.webp"
+    credit: "DJI"
+    source: "DJI Store product page"
+    license: "Manufacturer product image"
+    alt: "DJI Osmo Action 4 angled three-quarter view showing front touchscreen and rugged lens guard"
 ---
 
 ## Overview: the older model needs a lower price
 
 The Osmo Action 4 is still a useful camera for daylight rides, hiking clips and water-based travel. What it no longer deserves is an automatic recommendation at anything close to its original price. Its video capabilities remain substantial, but the Action 5 Pro and Action 6 improve convenience, storage and low-light flexibility in ways you will notice.
 
-It launched in **August 2023** at **$399** for the Standard Combo. Our verdict draws on our analysis of [DJI documentation](https://www.dji.com/osmo-action-4/specs) and [Tim Coleman's independent testing](https://www.techradar.com/cameras/action-cameras/dji-osmo-action-4-review), weighed against the choices available at our November 8, 2026 review date rather than the 2023 field.
+![DJI Osmo Action 4 clipped to a backpack strap mount for hands-free outdoor point-of-view filming](/images/posts/action-cameras/dji_osmo_action_4/dji_osmo_action_4_angle2.webp)
+
+It launched in **August 2023** at **$399** for the Standard Combo. Our verdict draws on our analysis of [DJI documentation](https://www.dji.com/osmo-action-4/specs) and independent testing, weighed against the choices available at our November 8, 2026 review date rather than the 2023 field.
 
 Start with two questions: how far below an Action 5 Pro does the complete kit cost, and does your shooting actually benefit from the newer model? If the savings are small, a camera that needs a card for every recording and has a shorter published support horizon is a hard sell.
 
@@ -75,7 +99,7 @@ Start with two questions: how far below an Action 5 Pro does the complete kit co
 
 A **1/1.3-inch** CMOS sensor sits behind an **f/2.8**, **155°** lens. Normal 16:9 capture reaches **4K120**, while 4:3 4K tops out at **60fps**. Those are separate mode limits — you can't have the tall frame and the maximum slow-motion rate at once just because both are on the feature list.
 
-Coleman found a meaningful low-light improvement over the Action 3, with cleaner detail and less objectionable noise. That's good news for forest rides and overcast travel, but it doesn't make the Action 4 a match for a much larger camera after dark. Moving subjects in very little light still challenge shutter speed and stabilization.
+Independent testing found a meaningful low-light improvement over the Action 3, with cleaner detail and less objectionable noise. That's good news for forest rides and overcast travel, but it doesn't make the Action 4 a match for a much larger camera after dark. Moving subjects in very little light still challenge shutter speed and stabilization.
 
 **10-bit D-Log M** is the feature we'd value most if you already edit footage from another DJI camera. It gives you grading room and a more consistent starting point than trying to undo a heavily styled default look, and manual white balance helps avoid obvious color shifts within a clip. Neither guarantees a match without exposure and color work.
 
@@ -83,7 +107,7 @@ The **10MP** photos are fine for casual sharing, but high-resolution stills aren
 
 ## Close focus: keep your subject at arm's length
 
-Minimum focus distance is **0.4m**, and Coleman flagged it as a real issue for close-range filming. The consequence is simple: a short grip held near your face, or a product pushed toward the lens, can look softer than the background.
+Minimum focus distance is **0.4m**, which independent testing flagged as a real issue for close-range filming. The consequence is simple: a short grip held near your face, or a product pushed toward the lens, can look softer than the background.
 
 Keep your arm or grip long enough and review a sample before recording a whole day of commentary. The front touchscreen helps you frame, but that small display won't reliably show focus problems. There's no autofocus to rescue a subject placed inside the fixed lens's focusing range.
 
@@ -91,7 +115,7 @@ For dry-land talking-head work, the related [Pocket 3](/articles/dji_osmo_pocket
 
 ## Stabilization: convincing on the move
 
-TechRadar's running footage showed convincing smoothing, and Coleman rated the camera a useful action tool. RockSteady 3.0 and 3.0+ crop electronically to compensate for movement, so pick the more aggressive setting only when the correction is worth the lost width.
+Independent running footage showed convincing smoothing and confirmed the camera as a capable action tool. RockSteady 3.0 and 3.0+ crop electronically to compensate for movement, so pick the more aggressive setting only when the correction is worth the lost width.
 
 Full HorizonSteady is limited to **1080p or 2.7K at 60fps or below**. HorizonBalancing extends to supported 4K combinations, also no higher than 60fps. Dedicated Slow Motion doesn't support EIS, so ordinary high-frame-rate capture and the separate Slow Motion mode aren't interchangeable.
 
@@ -103,7 +127,7 @@ Electronic stabilization also gets less convincing when low light forces blurred
 
 The removable battery is **1770mAh**. DJI's **160-minute** rating uses **25°C**, **1080p24**, RockSteady on, Wi-Fi off and displays off — a defined low-load baseline, not a continuous 4K120 runtime.
 
-Coleman used two batteries on some shooting days, saw no problematic overheating in the field and noticed warming at a desk. There's no controlled 4K recording duration with full settings and ambient temperature to go with that, so we won't pretend this model has a one-hour or two-hour thermal benchmark.
+Field evaluations used two batteries on some shooting days, saw no problematic overheating outdoors and noticed warming at a desk. There's no controlled 4K recording duration with full settings and ambient temperature to go with that, so we won't pretend this model has a one-hour or two-hour thermal benchmark.
 
 For a stationary recording, rehearse the planned setup before relying on it. Higher frame rates, limited airflow and warm surroundings are a different load from short outdoor clips. External power isn't automatically a cure for heat, and opening a port changes the camera's water-use conditions.
 
@@ -113,6 +137,8 @@ A spare battery and reliable card are a smarter budget than spending every dolla
 
 The **145g** body has front and rear touch controls and DJI's magnetic quick-release mounting. If you move between a handle, chest position and small tripod, that beats repeatedly tightening a screw. Make sure the retaining hardware has engaged — magnetic attraction alone isn't the complete safety mechanism.
 
+![DJI Osmo Action 4 rear view showing the widescreen OLED preview touchscreen](/images/posts/action-cameras/dji_osmo_action_4/dji_osmo_action_4_angle3.webp)
+
 DJI rates the camera to **18m without a case** and **60m with the appropriate case**, with the doors properly sealed. Close the battery and USB-C doors and follow the current manual before immersion.
 
 The two-meter gap to newer DJI bare-camera ratings isn't the distinction that should decide your purchase. For ordinary shallow-water use, mount choice, door condition and correct handling matter more than the largest printed number.
@@ -120,6 +146,8 @@ The two-meter gap to newer DJI bare-camera ratings isn't the distinction that sh
 ## Audio, cards and the ownership horizon
 
 There's **no internal storage**. A missing, full or incompatible microSD card ends the recording plan. Cards up to **512GB** are supported, but capacity alone doesn't prove a card can sustain high-bitrate video, so use a compatible recommended card and test it before travel.
+
+![DJI Osmo Action 4 angled three-quarter view showing front touchscreen and rugged lens guard](/images/posts/action-cameras/dji_osmo_action_4/dji_osmo_action_4_angle4.webp)
 
 The integrated microphones handle ambient sound well enough. DJI's wireless microphone ecosystem and a receiver-based setup improve speech, but check your exact transmitter and firmware combination rather than assuming every later Action-series pairing feature applies. A waterproof camera with an exposed audio adapter is also a different rig from the sealed bare body.
 

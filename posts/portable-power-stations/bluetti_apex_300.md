@@ -79,6 +79,20 @@ gallery:
     credit: "BLUETTI"
     source: "BLUETTI"
     license: "Manufacturer product image"
+lastReviewed: "2026-12-06"
+evidenceLevel: "independent-source-synthesis"
+bestFor:
+  - "Home backup and off-grid buyers wanting native 120V/240V split-phase and 3,800W output around $1,700"
+  - "Solar-heavy planners who want 2,400W base solar input (scalable to 6,400W with SolarX 4K) and expansion up to 58kWh"
+skipIf:
+  - "You want built-in USB-C/12V DC ports right on the base unit without buying the optional D1 Power Hub accessory"
+  - "You want a lightweight camping box under 50 lbs — at 85 lbs it is a home/garage/RV backup anchor"
+keyStrength: "Disruptive ~$1,700 entry price for native 120V/240V split-phase, 3,800W output, and 58kWh B300K scalability"
+mainTradeoff: "Requires optional D1 Power Hub for USB/12V DC outputs and weighs 85 lbs"
+testedAgainst:
+  - "anker_solix_f3800"
+  - "pecron_e3800"
+  - "jackery_homepower_3600_plus"
 ---
 
 ## Overview: 240V split-phase at a price that resets the class
@@ -103,11 +117,7 @@ The Apex 300 ships in substantial packaging, consistent with professional or sem
 
 ![Bluetti Apex 300](/images/posts/portable-power-stations/bluetti_apex_300/bluetti_apex_300_angle5.webp)
 
-*BLUETTI (Manufacturer product image)*
-
 ![Bluetti Apex 300](/images/posts/portable-power-stations/bluetti_apex_300/bluetti_apex_300_angle2.webp)
-
-*BLUETTI (Manufacturer product image)*
 
 At 85 lbs, with no wheels or transport solution in the box, moving it requires two people or careful maneuvering. Its weight makes the Apex 300 better suited to installation than frequent transport.
 
@@ -124,8 +134,6 @@ Build quality is capable and professional, but the out-of-box package is incompl
 Most portable power stations at this price output 120V only, meaning they cannot run electric dryers, well pumps, central AC units, or Level 2 EV chargers.
 
 ![Bluetti Apex 300](/images/posts/portable-power-stations/bluetti_apex_300/bluetti_apex_300_angle3.webp)
-
-*BLUETTI (Manufacturer product image)*
 
 The Apex 300 switches between 120V and 240V split-phase output from a single unit — no daisy-chaining required.
 
@@ -168,8 +176,6 @@ Left on 24/7, the Apex 300 consumes only 480Wh per day from idle — far lower t
 The 3,840W AC charging option (via 30A or 50A cable) fills 2,764Wh in approximately 45 minutes.
 
 ![Bluetti Apex 300](/images/posts/portable-power-stations/bluetti_apex_300/bluetti_apex_300_angle4.webp)
-
-*BLUETTI (Manufacturer product image)*
 
 At 120V/15A standard household charging, the rate drops to 1,800W and extends recharge to around 90 minutes.
 
@@ -270,3 +276,12 @@ Additional batteries increase capacity but don't change output voltage options.
 A: Bluetti typically offers 2 years on the base unit, matching EcoFlow and Anker.
 The OUPES Guardian 6000's 6-year warranty is the category standout if warranty coverage is a priority.
 Bluetti's support response time (24–48 hours) lags behind Anker's typical few-hour response.
+
+**Q: How long will the Bluetti Apex 300 base 2,764Wh battery run essential home circuits?**
+A: At ~85% inverter efficiency (~2,350Wh usable AC energy), the base unit runs a refrigerator, Wi-Fi, and lights (~150W average) for roughly 14 to 16 hours. Add B300K expansion batteries for multi-day outages or 240V well-pump duty.
+
+**Q: Can the Bluetti Apex 300 charge from both AC and solar simultaneously?**
+A: Yes. Combining grid/generator AC input with its 2,400W solar input refills the base 2,764Wh pack rapidly, and adding the SolarX 4K accessory opens up to 6,400W of solar harvesting for large battery stacks.
+
+**Q: How does the Bluetti Apex 300 compare to the Pecron E3800 and Anker SOLIX F3800?**
+A: The Apex 300 gives you native single-unit 240V at ~$1,700, whereas the [Pecron E3800](/articles/pecron_e3800) includes built-in USB/DC ports and 3.84kWh for less money but requires a Connect Box for 240V. Step up to the [Anker SOLIX F3800](/articles/anker_solix_f3800) if you need 6,000W continuous output on one unit.

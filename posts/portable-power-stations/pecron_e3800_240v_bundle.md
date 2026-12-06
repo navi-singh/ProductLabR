@@ -95,11 +95,7 @@ The E3800 has enough capacity and inverter headroom for a substantial set of ess
 
 ![Pecron E3800 240V bundle with solar panels dual stations and accessories](/images/posts/portable-power-stations/pecron_e3800_240v_bundle/pecron_e3800_240v_bundle_angle4.webp)
 
-*Pecron product page (Manufacturer product image)*
-
 ![Pecron E3800 240V bundle angled side view with stacked batteries](/images/posts/portable-power-stations/pecron_e3800_240v_bundle/pecron_e3800_240v_bundle_angle2.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 The dual-unit 240V kit pairs two stations with a 240V box and cart. It targets bigger loads, home backup, and off-grid arrangements that require more than a single station. The 240V configuration adds cost and equipment, so buyers should compare the full bundle with the base unit rather than assuming the two are interchangeable. This setup provides a way into 240V use without moving to a premium high-end platform.
 
@@ -112,8 +108,6 @@ The base E3800LFP has substantial capacity, while the available solar and multi-
 The E3800's 3,840Wh LiFePO4 pack and 4,200W continuous inverter put it at the larger end of the portable-power-station category. That combination is suited to essential household or workshop loads, beyond the smaller loads associated with a phone charger or compact fridge-backup unit. The battery capacity gives those loads more reserve than a small station can provide, while the inverter rating determines which devices can run at the same time. Neither figure removes the need to check the actual draw of appliances that will share the system.
 
 ![Pecron E3800 240V bundle front view of the station on caster wheels](/images/posts/portable-power-stations/pecron_e3800_240v_bundle/pecron_e3800_240v_bundle_angle5.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 LiFePO4 chemistry suits a large station intended for repeated use. Buyers who plan to cycle it regularly may prefer its long-term durability to that of lower-cost lithium alternatives. That is particularly relevant when the E3800 is being considered for routine backup or off-grid use rather than occasional emergency storage; the battery chemistry supports the system's intended role as an energy platform.
 
@@ -130,8 +124,6 @@ The E3800 targets sustained household essentials, off-grid use, workshop loads, 
 Capacity and output answer different questions when planning a setup. Stored energy affects how long loads can run, while continuous output limits how much equipment can operate together. The peak burst helps with brief startup demand but does not replace checking an appliance's running draw. Buyers should compare those requirements with the actual mix of devices they expect to use, especially if several loads may run at once.
 
 ![Pecron E3800 240V bundle with two stations and split phase hub accessories](/images/posts/portable-power-stations/pecron_e3800_240v_bundle/pecron_e3800_240v_bundle_angle3.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 The E3800's capacity and output matter most when you need to run equipment beyond a laptop or a few lights. We judge it by how well it meets those load needs, rather than by app polish or support-channel breadth.
 

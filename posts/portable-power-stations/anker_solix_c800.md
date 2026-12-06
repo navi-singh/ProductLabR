@@ -2,6 +2,8 @@
 title: "Anker SOLIX C800 Review: 768Wh of LiFePO4 for Weekend Trips and Short Outages"
 subtitle: "A 1,200W inverter and long-life battery at $399 — a lot of capable station for camping and small loads"
 date: "2024-01-04"
+lastReviewed: "2026-12-06"
+evidenceLevel: "independent-source-synthesis"
 capacityWh: 768
 features:
   - "van-life"
@@ -9,24 +11,41 @@ features:
 
 specs:
   Capacity: "768Wh"
-  Output: "1200W"
-  Battery Chemistry: "LiFePO4"
-  Weight: "19.8 lbs"
-  Charging: "AC, Solar, Car"
-  UPS: "Yes"
-  Dimensions: "TBD"
+  Output: "1,200W continuous (1,600W SurgePad)"
+  Battery Chemistry: "LiFePO4 (3,000+ cycles)"
+  Weight: "23.1 lbs (10.5 kg)"
+  Charging: "AC (up to 1,100W UltraFast), Solar (up to 300W), Car"
+  UPS: "Yes (<20ms switchover)"
+  Dimensions: "14.6 × 8.1 × 9.8 in (371 × 205 × 250 mm)"
   App: "Bluetooth & Wi-Fi enabled"
   
 pros:
-  - "Excellent value proposition"
-  - "High surge power rating"
-  - "Long warranty coverage"
-  - "Fast charging capability"
+  - "Strong value proposition: 768Wh of LiFePO4 and 1,200W output around $399"
+  - "1,600W SurgePad headroom handles compact camp kettles and light appliances"
+  - "Fast sub-hour AC recharge plus 300W solar input and <20ms UPS mode"
+  - "5-year warranty and 3,000-cycle LiFePO4 cell longevity"
 
 cons:
-  - "Newer brand in power stations"
-  - "Limited service network"
-  - "Basic app features"
+  - "768Wh capacity cannot be expanded — limited to weekend trips and short outages"
+  - "App features are functional but simpler than EcoFlow's ecosystem"
+  - "Heavier than ultra-compact 300Wh–500Wh packs"
+
+bestFor:
+  - "Weekend campers, van-lifers, and CPAP users wanting LiFePO4 longevity and 1,200W output around $399"
+  - "Remote workers and commuters needing sub-hour wall recharge and <20ms UPS standby for desk gear"
+  - "Budget shoppers comparing mid-sized stations who want far more output than 300W–800W rivals"
+
+skipIf:
+  - "You need multi-day home fridge backup or battery expansion — step up to Anker SOLIX C1000 or EcoFlow DELTA 3"
+  - "You want the built-in removable camping lights and top storage lid — look at Anker SOLIX C800X"
+  - "You need airline carry-on legality — 768Wh far exceeds the 100Wh cabin limit"
+
+keyStrength: "768Wh LiFePO4 battery with 1,200W inverter and sub-hour AC charging around $399"
+mainTradeoff: "Non-expandable 768Wh capacity tops out at weekend camping and brief outages"
+testedAgainst:
+  - "anker_solix_c800x"
+  - "ecoflow_river_2_pro"
+  - "bluetti_eb70s"
 
 price: "$399"
 retailerLinks:
@@ -86,8 +105,6 @@ At 19.8 pounds, the C800 is light for its capacity, and recessed side handles ma
 
 ![Anker SOLIX C800](/images/posts/portable-power-stations/anker_solix_c800/anker_solix_c800_angle2.webp)
 
-*Anker (Manufacturer product image)*
-
 The port count is generous for the price: multiple AC outlets from the 1,200-watt inverter, several USB-A ports, high-wattage USB-C Power Delivery ports for fast-charging laptops, and a 12-volt car socket. USB-C lets you charge laptops and phones without using the AC inverter, improving efficiency and extending runtime. The mix can handle a laptop, phone, and cooler at once without an adapter shuffle.
 
 The C800 uses lithium iron phosphate cells, which typically endure several thousand charge cycles before meaningful capacity loss, often 3,000 or more, compared with a few hundred to low thousands for older NMC packs. A LiFePO4 station can be cycled almost daily for years and still hold most of its capacity. For a unit used every weekend, that lifespan can save money over time. Spread the $399 price across a decade of weekend trips and the cost per use is low.
@@ -97,8 +114,6 @@ The C800 uses lithium iron phosphate cells, which typically endure several thous
 The C800 stores 768Wh. At roughly 88 percent inverter efficiency, about 675Wh is available at the AC outlets. USB-C output avoids the inverter's conversion loss and preserves more energy.
 
 ![Anker SOLIX C800](/images/posts/portable-power-stations/anker_solix_c800/anker_solix_c800_angle3.webp)
-
-*Anker (Manufacturer product image)*
 
 A 60-watt laptop runs for roughly 11 hours from a full charge. A typical phone, holding 12 to 19 watt-hours, can be recharged more than 30 times. A 50-watt 12-volt cooler runs overnight and well into the next day. A CPAP drawing 40 watts without heated humidification can run for around 15 hours, or a night or two. Confirm your machine's numbers before depending on it.
 
@@ -112,15 +127,11 @@ The C800 charges quickly from a wall outlet, letting you refill a large part of 
 
 ![Anker SOLIX C800](/images/posts/portable-power-stations/anker_solix_c800/anker_solix_c800_angle4.webp)
 
-*Anker (Manufacturer product image)*
-
 ## Alternatives: the Yeti 500X looks overpriced
 
-The C800 compares favorably with the Goal Zero Yeti 500X. Anker offers 768Wh to the Yeti's 505, a 1,200-watt inverter to the Yeti's 300, longer-lived LiFePO4 chemistry rather than the Yeti's older NMC, and faster charging, all for well under the Yeti's $699 price. On value, the Anker is the stronger option. Jackery's Explorer 1000 and EcoFlow's River and Delta stations are closer competitors, matching the C800's chemistry and often its capacity. Compare them on price, weight, and port layout.
+The C800 compares favorably with the [Goal Zero Yeti 500X](/articles/goal_zero_yeti_500x). Anker offers 768Wh to the Yeti's 505, a 1,200-watt inverter to the Yeti's 300, longer-lived LiFePO4 chemistry rather than the Yeti's older NMC, and faster charging, all for well under the Yeti's $699 price. On value, the Anker is the stronger option. If you want built-in removable camping lights on the same chassis, look at the [Anker SOLIX C800X](/articles/anker_solix_c800x); if you want similar capacity from rivals, compare the [EcoFlow RIVER 2 Pro](/articles/ecoflow_river_2_pro), [Bluetti EB70S](/articles/bluetti_eb70s), or [Jackery Explorer 1000 v2](/articles/jackery_explorer_1000_v2) on price, weight, and port layout.
 
 ![Anker SOLIX C800](/images/posts/portable-power-stations/anker_solix_c800/anker_solix_c800_angle5.webp)
-
-*Anker (Manufacturer product image)*
 
 The C800's weaker points are Anker's power-station track record and service network. Anker has less experience with power stations than charging accessories, and its service footprint for large batteries is less established than some rivals'. The app is functional but basic, with monitoring and port control but limited polish. These caveats do not erase the value: at $399 for 768Wh of LiFePO4 and a 1,200-watt inverter, the C800 is one of the better deals in its size class. Buyers who value a longer service record may prefer Jackery or EcoFlow, usually at a higher price.
 

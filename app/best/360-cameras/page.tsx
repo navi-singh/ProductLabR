@@ -142,7 +142,7 @@ export default function Cameras360Page() {
                 },
                 {
                   title: 'Match the frame rate to the light and duration',
-                  body: 'Osmo 360 II supports native 8K/60fps, but TechRadar reported a shutdown after about 19 minutes indoors without airflow at that setting. X6 supports 8K/50fps; its 136-minute reported battery test was at 8K/30fps. Neither finding predicts your conditions.',
+                  body: 'Osmo 360 II supports native 8K/60fps, but independent testing reported a shutdown after about 19 minutes indoors without airflow at that setting. X6 supports 8K/50fps; its 136-minute reported battery test was at 8K/30fps. Neither finding predicts your conditions.',
                 },
                 {
                   title: 'Protect the stitch and the lenses',
@@ -150,7 +150,7 @@ export default function Cameras360Page() {
                 },
                 {
                   title: 'Budget for the entire workflow',
-                  body: 'A stick, a safe mount, a spare battery and storage may matter more than a bundle badge. TechRadar encountered X6 mobile-app crashes on beta software; check current phone support and try a sample edit. Free desktop editors handle local reframing; optional cloud products should not be confused with mandatory editing subscriptions.',
+                  body: 'A stick, a safe mount, a spare battery and storage may matter more than a bundle badge. Early beta-software testing encountered X6 mobile-app crashes; check current phone support and try a sample edit. Free desktop editors handle local reframing; optional cloud products should not be confused with mandatory editing subscriptions.',
                 },
                 {
                   title: 'Tours and action are different purchases',
@@ -205,10 +205,10 @@ export default function Cameras360Page() {
               <p className="mt-3 text-sm leading-relaxed text-neutral-600">
                 All seven requested models are confirmed, including X6 and Osmo 360 II. X6&apos;s
                 official launch announcement dates availability to August 12, 2026. DJI announced
-                Osmo 360 II on September 3, 2026; TechRadar lists September 15 availability, so we
-                distinguish announcement from retail timing. Digital Camera World still labels its
-                Osmo 360 II coverage an early verdict; the scored review here also uses
-                TechRadar&apos;s fuller recorded testing.
+                Osmo 360 II on September 3, 2026, with retail availability following on September
+                15, so we distinguish announcement from retail timing. Early Osmo 360 II coverage
+                remains preliminary in places; the scored review here relies on fuller recorded
+                independent testing where available.
               </p>
               <p className="mt-3 text-sm leading-relaxed text-neutral-600">
                 We omit unverified sensor-superiority claims, projected AI features and promises of
@@ -231,14 +231,6 @@ export default function Cameras360Page() {
                     className="text-primary hover:underline"
                   >
                     DJI Osmo 360 II official announcement
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://www.techradar.com/cameras/360-cameras/dji-osmo-360-ii-review"
-                    className="text-primary hover:underline"
-                  >
-                    TechRadar Osmo 360 II testing and conditions
                   </a>
                 </li>
               </ul>

@@ -81,8 +81,6 @@ At 32lb (14.5kg), the Explorer 1000 Plus is manageable rather than light. That's
 
 ![Jackery Explorer 1000 Plus straight front view showing display and outlets](/images/posts/portable-power-stations/jackery_1000_plus/jackery_1000_plus_angle2.webp)
 
-*Jackery product page (Manufacturer product image)*
-
 The layout is straightforward: three 120V AC outlets, two USB-C ports rated up to 100W each, two USB-A ports rated up to 18W, and a 12V/10A car port. Three AC sockets will cover a refrigerator, a charger, and a light, but a family running several small appliances will quickly reach for a power strip. The two high-output USB-C ports earn their place over a row of low-wattage phone ports — they charge modern laptops and other USB-C gear without tying up an AC outlet.
 
 An independent tester found the handle comfortable and the enclosure sturdy, while noting that the display covers only the essentials. It shows battery level and input/output activity; consumption history, runtime estimates, and deeper configuration are available in the Jackery app.
@@ -94,8 +92,6 @@ Setup is simple. The station works fine from its local controls, and Wi-Fi or Bl
 The 1,264.64Wh battery uses LiFePO4 chemistry, and Jackery rates it for 4,000 cycles to 70% or more of original capacity. This is an advantage over older stations with shorter-lived lithium-ion packs. The rating does not mean full capacity for 4,000 cycles, nor does it remove the effects of heat, poor storage, or unusually deep cycling. It does support regular use beyond occasional emergencies.
 
 ![Jackery Explorer 1000 Plus shown with four Jackery SolarSaga panels](/images/posts/portable-power-stations/jackery_1000_plus/jackery_1000_plus_angle3.webp)
-
-*Jackery product page (Manufacturer product image)*
 
 The 2,000W rated pure-sine inverter is its second major strength. Jackery quotes a 4,000W surge peak, which gives starting headroom for some motors and compressors, but a surge figure is no promise that every high-startup appliance will run. Check both running and starting wattage for a refrigerator, pump, or power tool before you count on it in an outage.
 

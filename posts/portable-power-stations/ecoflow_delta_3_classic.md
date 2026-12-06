@@ -119,11 +119,7 @@ demanding floor space of its own.
 
 ![EcoFlow DELTA 3 Classic](/images/posts/portable-power-stations/ecoflow_delta_3_classic/ecoflow_delta_3_classic_angle4.webp)
 
-*EcoFlow (Manufacturer product image)*
-
 ![EcoFlow DELTA 3 Classic](/images/posts/portable-power-stations/ecoflow_delta_3_classic/ecoflow_delta_3_classic_angle2.webp)
-
-*EcoFlow (Manufacturer product image)*
 
 The pack uses automotive-grade, full-tab lithium iron phosphate cells inside an
 EV-style cell-to-chassis structure. The practical payoff is thermal stability, tolerance
@@ -160,11 +156,7 @@ at a modest 600W, EcoFlow rates the fan noise at 30dB or below, which is genuine
 
 ![EcoFlow DELTA 3 Classic](/images/posts/portable-power-stations/ecoflow_delta_3_classic/ecoflow_delta_3_classic_angle5.webp)
 
-*EcoFlow (Manufacturer product image)*
-
 ![EcoFlow DELTA 3 Classic](/images/posts/portable-power-stations/ecoflow_delta_3_classic/ecoflow_delta_3_classic_angle3.webp)
-
-*EcoFlow (Manufacturer product image)*
 
 The 2,600W X-Boost figure needs qualification. X-Boost does not add 800 extra watts to an
 1,800W inverter. It works by lowering the output voltage so that resistive, voltage-

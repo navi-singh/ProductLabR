@@ -76,8 +76,6 @@ The Jackery Explorer 3000 Pro is a large, capable power station whose battery ch
 
 ![Jackery Explorer 3000 Pro pair shown from the front on white](/images/posts/portable-power-stations/jackery_explorer_3000_pro/jackery_explorer_3000_pro_angle4.webp)
 
-*Jackery product page (Manufacturer product image)*
-
 The rest of the package holds up. Jackery rates the Explorer 3000 Pro for 3,000W of continuous AC output, a 6,000W surge, 1,800W wall input, and up to 1,400W of solar input. independent run showed it sustaining the full 3,000W, charging at the advertised 1,800W rate, and drawing only about 7W with the inverter on and no load. Those are practical strengths for an RV, workshop, cabin, or home-outage kit.
 
 Our verdict draws on our analysis of Jackery's published specifications and independent measurements rather than our own testing.
@@ -90,8 +88,6 @@ At 64lb, this is portable the way wheeled luggage is portable — not a large po
 
 ![Jackery Explorer 3000 Pro front view flanked by folding solar panels](/images/posts/portable-power-stations/jackery_explorer_3000_pro/jackery_explorer_3000_pro_angle2.webp)
 
-*Jackery product page (Manufacturer product image)*
-
 The output layout is unusually friendly to mixed loads: four 120V AC outlets rated at 20A, plus a fifth 120V outlet rated at 25A. There are two USB-C ports with up to 100W output, two USB-A ports rated up to 18W, a 12V car socket, and a 30A-style RV outlet. Read that last one carefully: the inverter tops out at 3,000W, so the RV-style connection is effectively limited to 25A rather than a full 30A continuous supply.
 
 The display is clear enough for basic battery and load checks, and the Jackery app adds remote monitoring and settings — handy when the station sits beside a refrigerator or at the back of an RV. It doesn't turn the product into a whole-home energy-management system, though. There's no expansion battery port, and the fixed enclosure leaves little room to change the system's role later.
@@ -101,8 +97,6 @@ The display is clear enough for basic battery and load checks, and the Jackery a
 The 3,024Wh battery can cover meaningful outage loads or several days of moderate campsite use. Its chemistry is the main ownership concern: it uses older lithium-ion cells rather than LiFePO4. That does not make the station unusable or unsafe, but it is a reason to be cautious about daily cycling, especially when newer stations offer longer-cycle-life designs at similar capacity.
 
 ![Jackery Explorer 3000 Pro shown beside an expansion battery](/images/posts/portable-power-stations/jackery_explorer_3000_pro/jackery_explorer_3000_pro_angle3.webp)
-
-*Jackery product page (Manufacturer product image)*
 
 Charging is much easier to praise. It takes up to 1,800W from AC and up to 1,400W from solar through two inputs. An independent tester hit the full 1,800W wall rate and estimated a full AC charge in roughly 1.2 to 1.5 hours under normal conditions, plus a full solar refill in about two hours with a sufficiently large array. Those are good results, not promises for a cloudy roof, a partially shaded campsite, or an aged battery.
 

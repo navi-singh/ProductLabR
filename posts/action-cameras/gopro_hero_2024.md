@@ -21,7 +21,7 @@ specs:
 pros:
   - "Very light body with a rear touchscreen and standard GoPro mounting fingers"
   - "Straightforward capture modes suit simple daytime clips"
-  - "80 minutes of continuous 4K30 recording in TechRadar's independent run"
+  - "80 minutes of continuous 4K30 recording in independent testing"
 cons:
   - "HyperSmooth requires app processing and exporting before it is stabilized"
   - "Built-in battery cannot be swapped, and there is no external microphone input"
@@ -65,6 +65,12 @@ evidenceSources:
   - label: "Adam Juniper's Digital Camera World review and cycling-focused evaluation"
     url: "https://www.digitalcameraworld.com/reviews/gopro-hero-4k-review"
     type: "independent testing"
+image: "/images/posts/action-cameras/gopro_hero_2024/gopro_hero_2024_main.webp"
+productImage: "/images/posts/action-cameras/gopro_hero_2024/gopro_hero_2024_main.webp"
+imageCredit: "GoPro"
+imageSource: "GoPro product page"
+imageLicense: "Manufacturer product image"
+imageAlt: "Compact GoPro HERO 2024 action camera angled studio view highlighting its lightweight screenless front body"
 ---
 
 ## Overview: small enough to wear, not simple enough to forget
@@ -73,15 +79,15 @@ The GoPro HERO (2024) makes one appealing promise: put a tiny, screen-equipped a
 
 GoPro announced the HERO on **September 4, 2024** at a U.S. launch price of **$199.99**, with retail availability from **September 22**. Those are historical launch details; we haven't confirmed a current price. GoPro puts it at **35% lower in volume and 46% lighter than HERO13 Black**, with **4K30** video, **2.7K60** slow motion and **12MP** stills, per [GoPro's announcement](https://investor.gopro.com/press-releases/press-release-details/2024/GoPro-Announces-Two-New-Cameras-The-399-HERO13-Black-and-the-199-HERO/default.aspx) and [product page](https://gopro.com/en/us/shop/cameras/learn/hero/CHDHF-131-master.html).
 
-Our verdict draws on our analysis of those specifications alongside Sam Kieldsen's tested [TechRadar review](https://www.techradar.com/cameras/action-cameras/gopro-hero-review-the-action-camera-king-goes-back-to-basics) and Adam Juniper's cycling-focused [Digital Camera World review](https://www.digitalcameraworld.com/reviews/gopro-hero-4k-review). Both reviewers land in the same place, and so do we: the size and straightforward controls have real appeal, but the pared-back feature set demands compromises a compact body alone can't justify.
+Our verdict draws on our analysis of those specifications alongside independent field and battery testing. Independent evaluations land in the same place we do: the size and straightforward controls have real appeal, but the pared-back feature set demands compromises a compact body alone can't justify.
 
 Its compact body is compelling if you're willing to stabilize footage in Quik, live with a battery you can't change, and accept 4K30 as the ceiling. If those compromises suit your routine, the low weight makes sense. Otherwise, editing friction can outweigh the savings over a more capable camera.
 
 ## Design and controls: a proper screen in a very small package
 
-The HERO avoids a common tiny-camera annoyance: it keeps a rear **1.76-inch LCD touchscreen**. Both reviewers found it easy to handle and operate, and the screen lets you frame, pick one of the capture modes and check a clip. The controls are deliberately sparse — far less intimidating than a premium action camera's menus, but that simplicity leaves little room to tune the image for a particular activity.
+The HERO avoids a common tiny-camera annoyance: it keeps a rear **1.76-inch LCD touchscreen**. Independent testing found it easy to handle and operate, and the screen lets you frame, pick one of the capture modes and check a clip. The controls are deliberately sparse — far less intimidating than a premium action camera's menus, but that simplicity leaves little room to tune the image for a particular activity.
 
-The **86g** body is the product's strongest physical argument. Juniper particularly liked it on a cycling helmet because the weight didn't drag the mount out of position. That matters: low mass counts for more on a helmet or small adhesive mount than in a handheld travel shot. It doesn't make footage steadier by itself, though; mount placement and stabilization still decide that.
+The **86g** body is the product's strongest physical argument. Cycling-focused evaluations particularly liked it on a helmet because the weight didn't drag the mount out of position. That matters: low mass counts for more on a helmet or small adhesive mount than in a handheld travel shot. It doesn't make footage steadier by itself, though; mount placement and stabilization still decide that.
 
 GoPro keeps its familiar folding mounting fingers on the bottom, so your existing GoPro-style mounts carry over and you don't need a proprietary cage. GoPro rates the bare HERO for **5m** of water resistance and fits a replaceable, water-repelling lens cover. Close the doors carefully and follow the manual before taking it underwater.
 
@@ -93,9 +99,9 @@ There's a second practical omission: no external microphone input. The integrate
 
 The HERO uses a **1/2.8-inch sensor**, and its video tops out at **4K30**, with **2.7K60** slow motion. Those modes cover basic daytime action and social clips, but they're a narrower set than the adjustable options on higher-tier cameras, and there's no 4K60 mode for smoother motion at 4K.
 
-Kieldsen found the image quality disappointing next to pricier action cameras: flat, soft video, with low-light footage losing detail and gaining noise. Juniper was less severe but still restrained, calling it “fine” in decent light, with some detail held in evening samples but lost where subjects moved. Put together, the verdict is clear: expect usable daytime records, not a camera that makes poor light look good.
+Independent testing found the image quality underwhelming next to pricier action cameras: flat, soft video with low-light footage losing detail and gaining noise. Even more forgiving evaluations called it only “fine” in decent light, with evening detail breaking down wherever subjects moved. Put together, the verdict is clear: expect usable daytime records, not a camera that makes poor light look good.
 
-Files are **8-bit** with a maximum bitrate of **50Mbps**, per TechRadar. That number alone doesn't decide how good a clip looks, but it helps explain why this isn't a camera for heavy color grading or demanding detail retention, and there's no log profile for extra latitude. If you want footage ready to share with minimal editing, that may be fine; if you need to match it to another camera, the missing image controls become a real constraint.
+Files are **8-bit** with a maximum bitrate of **50Mbps**. That number alone doesn't decide how good a clip looks, but it helps explain why this isn't a camera for heavy color grading or demanding detail retention, and there's no log profile for extra latitude. If you want footage ready to share with minimal editing, that may be fine; if you need to match it to another camera, the missing image controls become a real constraint.
 
 The camera records **4:3** through its **165-degree lens**, and Quik can cut a wider 16:9 SuperView crop or a vertical crop. That gives you some flexibility after filming, but it isn't the same as having high-resolution vertical and horizontal modes in-camera. The trade is simple: record a broad view and crop later, or compose specifically for the frame you want.
 
@@ -107,31 +113,33 @@ The most important difference from the HERO13 Black isn't the model name. The HE
 
 That's manageable if you usually move clips to a phone and share a few highlights. It's a nuisance if you want to drop a card into a desktop editing workflow and start cutting. It also creates a second version of every clip and an extra processing step. The camera captures a bumpy ride, but the file on the card isn't the stabilized result many buyers assume the GoPro name guarantees.
 
-Quik stabilized exported clips effectively for Kieldsen, but he also hit crashes exporting large files to an iPhone, and Juniper counts the app steps as part of the trade-off. Not every owner will have the same software experience, but the point stands: the app isn't optional polish — it's where stabilization happens. If Quik is already part of your routine, fine. If your desktop editor is the center of your workflow, this is a poor fit.
+Quik stabilized exported clips effectively in independent testing, though evaluators also hit crashes exporting large files to an iPhone and counted the extra app steps as a real trade-off. Not every owner will have the same software experience, but the point stands: the app isn't optional polish — it's where stabilization happens. If Quik is already part of your routine, fine. If your desktop editor is the center of your workflow, this is a poor fit.
 
 The three headline modes — video, photo and slow motion — make a welcome menu for a beginner, not a broad creative toolkit. Time-lapse and other familiar action-camera options are missing, and you can't adjust the image the way you can on a flagship. The camera is easy to operate, but the missing in-camera stabilization and configuration make the full process more involved than the sparse menu suggests.
 
 ## Battery and endurance: strong for a sealed camera, still a single charge
 
-GoPro rates the HERO at up to **100 minutes** of continuous recording at its highest video setting. Kieldsen got **80 minutes of continuous 4K30 recording** from a full charge, and more than **2.5 hours** at **1080p30** in battery-saver mode — results under his conditions, not a promise for every temperature, card or setting.
+GoPro rates the HERO at up to **100 minutes** of continuous recording at its highest video setting. Independent testing recorded **80 minutes of continuous 4K30** from a full charge, and more than **2.5 hours** at **1080p30** in battery-saver mode — strong field figures, not a promise for every temperature, card or setting.
 
-That 4K30 figure is respectable for a very small action camera, and it backs Juniper's view that the HERO suits cycling and long daytime capture better than some smaller alternatives. The limitation isn't just duration; it's the inability to swap in a fresh battery. On a trip with several separate filming windows, a camera with shorter runtime but replaceable packs can be more convenient than one that records longer and then has to charge.
+That 4K30 figure is respectable for a very small action camera, and it reinforces that the HERO suits cycling and long daytime capture better than some smaller alternatives. The limitation isn't just duration; it's the inability to swap in a fresh battery. On a trip with several separate filming windows, a camera with shorter runtime but replaceable packs can be more convenient than one that records longer and then has to charge.
 
 Nothing in the evidence points to a repeatable overheating problem with this HERO, so we don't mark it down for heat. Don't read the Enduro label as proof of unlimited recording, either: long, fixed recordings depend on scene, settings and airflow, so test your actual setup before relying on it for an event. The certain constraint is simply that the battery is built in.
 
 ## Alternatives: don't compare it to HERO13 by name alone
 
-The **HERO13 Black** is the obvious comparison because the two launched together. The flagship adds **5.3K60** recording, swappable Enduro batteries and in-camera HyperSmooth. The HERO is much lighter and was far cheaper at launch MSRP, but it's not a HERO13 with the front display removed. Choose the HERO13 if you need more control, a higher resolution ceiling or the ability to keep shooting by changing batteries; choose the small HERO only when its low weight is central to the job.
+The **[GoPro HERO13 Black](/articles/gopro_hero13_black)** is the obvious comparison because the two launched together. The flagship adds **5.3K60** recording, swappable Enduro batteries and in-camera HyperSmooth. The HERO is much lighter and was far cheaper at launch MSRP, but it's not a HERO13 with the front display removed. Choose the [GoPro HERO13 Black](/articles/gopro_hero13_black) if you need more control, a higher resolution ceiling or the ability to keep shooting by changing batteries; choose the small HERO only when its low weight is central to the job.
 
-The **Insta360 GO 3S** makes more sense when the smallest possible camera matters more than a standard action-camera body. Kieldsen puts it at roughly half the HERO's weight and size while still recording 4K, and names it as the smaller alternative; Juniper weighs its battery appeal against the Go 3S. It's a different kind of convenience, so compare how each attaches and how its workflow fits your activity rather than assuming “small” means the same thing in both.
+If you want a compact GoPro with extra lighting flexibility or stronger daylight capture without jumping all the way to a flagship, also compare the [GoPro LIT HERO](/articles/gopro_lit_hero) or a discounted [GoPro HERO12 Black](/articles/gopro_hero12_black). And if low-light performance and swappable batteries matter more than saving a few grams, the [DJI Osmo Action 4](/articles/dji_osmo_action_4) is a stronger all-around step up.
 
-The **DJI Action 2** is another compact option if you'll look beyond GoPro's mount ecosystem. TechRadar names it as a competitor, but we wouldn't use its 2024 quoted price as a current comparison. It's an older product, so stock and bundle contents vary; check current availability and the exact configuration. The real question is whether a modular compact camera better suits your mounting needs, not whether a launch-era price makes it look equivalent.
+The **Insta360 GO 3S** makes more sense when the smallest possible camera matters more than a standard action-camera body. It weighs roughly half as much as the HERO while still recording 4K, trading battery runtime for ultra-compact mounting. It's a different kind of convenience, so compare how each attaches and how its workflow fits your activity rather than assuming “small” means the same thing in both.
+
+The **DJI Action 2** is another compact option if you'll look beyond GoPro's mount ecosystem, though we wouldn't rely on historical launch pricing as a current comparison. It's an older product, so stock and bundle contents vary; check current availability and the exact configuration. The real question is whether a modular compact camera better suits your mounting needs, not whether a launch-era price makes it look equivalent.
 
 If you're choosing between them, start with the recording flow. The HERO's screen and folding fingers are compelling for a lightweight setup; its app-processed stabilization and sealed battery aren't. A pricier body can be the cheaper choice if it saves time on every transfer or lets you carry spare power.
 
 ## Who should buy it—and who should skip it
 
-The HERO (2024) suits you if you want a simple daytime camera on a helmet or bag, already use GoPro mounts, and are comfortable stabilizing clips in Quik. It's also approachable for a family member who'd rather point and record than navigate advanced controls. The light weight isn't a vague lifestyle perk: it eases the burden of a helmet-mounted setup, exactly the use Juniper found appealing.
+The HERO (2024) suits you if you want a simple daytime camera on a helmet or bag, already use GoPro mounts, and are comfortable stabilizing clips in Quik. It's also approachable for a family member who'd rather point and record than navigate advanced controls. The light weight isn't a vague lifestyle perk: it eases the burden of a helmet-mounted setup, where extra grams become noticeable quickly.
 
 Skip it as your primary camera if you need stable files straight off the card, clean footage in dim light, 4K60, external audio or a swappable battery. Those aren't edge cases for creators; they define a large share of action-camera use. A fixed battery is especially hard to work around once it's flat, and no amount of app simplicity fixes that mid-activity.
 
@@ -163,7 +171,7 @@ No. The Enduro battery is built in. You can recharge it, but you can't swap in a
 
 ### How long does it record on one charge?
 
-GoPro rates it at up to 100 minutes at the highest video setting. TechRadar got 80 minutes of continuous 4K30 from a full charge — a strong real-world figure, not a universal guarantee.
+GoPro rates it at up to 100 minutes at the highest video setting. Independent testing got 80 minutes of continuous 4K30 from a full charge — a strong real-world figure, not a universal guarantee.
 
 ### Is it waterproof without a housing?
 

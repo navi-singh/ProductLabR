@@ -79,6 +79,20 @@ gallery:
     credit: "Jackery"
     source: "Jackery"
     license: "Manufacturer product image"
+lastReviewed: "2026-12-06"
+evidenceLevel: "independent-source-synthesis"
+bestFor:
+  - "Home-backup buyers wanting 3,584Wh expandable up to 21.5kWh with 3,600W continuous / 7,200W surge output at frequent $1,699 sales"
+  - "RV owners needing a built-in 30A outlet and reliable ~89% efficiency from a widely supported brand"
+skipIf:
+  - "You want single-unit 240V split-phase without buying two units and a 240V Hub — compare Anker SOLIX F3800 or Bluetti Apex 300"
+  - "You need 2,000W–3,000W of solar input for off-grid recharging — 1,000W solar is modest for a 3.6kWh battery"
+keyStrength: "3,584Wh expandable LiFePO4 with 3,600W/7,200W surge, 30A RV plug, and strong ~89% efficiency around $1,699 on sale"
+mainTradeoff: "Requires two units for 240V, 1,000W solar ceiling is modest, and ~34W idle draw"
+testedAgainst:
+  - "ecoflow_delta_3_ultra_plus"
+  - "pecron_e3800"
+  - "jackery_homepower_3000"
 ---
 
 ## Overview: Jackery's most home-focused station yet
@@ -95,11 +109,7 @@ At 77 lbs, the HomePower 3600 Plus sits in the middle of the 3 to 4kWh weight ra
 
 ![Jackery HomePower 3600 Plus](/images/posts/portable-power-stations/jackery_homepower_3600_plus/jackery_homepower_3600_plus_angle5.webp)
 
-*Jackery (Manufacturer product image)*
-
 ![Jackery HomePower 3600 Plus](/images/posts/portable-power-stations/jackery_homepower_3600_plus/jackery_homepower_3600_plus_angle2.webp)
-
-*Jackery (Manufacturer product image)*
 
 The wheel and handle mechanism uses durable casters with good load ratings, and the suitcase-style handle telescopes smoothly to multiple heights. Independent reviews repeatedly note that the handle does not lock securely when extended. It wobbles slightly while rolling at full extension. This does not affect function, but it is a detail Jackery should fix on a $1,699 unit.
 
@@ -114,8 +124,6 @@ The hardware is solid and designed for home use rather than adapted from a campi
 The 7,200W surge rating is the spec that separates the HomePower 3600 Plus from similarly priced competition.
 
 ![Jackery HomePower 3600 Plus](/images/posts/portable-power-stations/jackery_homepower_3600_plus/jackery_homepower_3600_plus_angle3.webp)
-
-*Jackery (Manufacturer product image)*
 
 During outages, the most common failure mode for power stations is tripping when a refrigerator compressor, well pump, or central AC unit starts up.
 
@@ -168,8 +176,6 @@ The display is readable in typical indoor lighting, though the Anker SOLIX C2000
 An independent tester reported repeated surges up to 5,900W without tripping, below the advertised 7,200W. That is one tester's result, not a guarantee for every motor-start condition.
 
 ![Jackery HomePower 3600 Plus](/images/posts/portable-power-stations/jackery_homepower_3600_plus/jackery_homepower_3600_plus_angle4.webp)
-
-*Jackery (Manufacturer product image)*
 
 ### Idle and refrigerator backup
 
@@ -271,3 +277,12 @@ The arrays can face different orientations (east/west) as long as each stays wit
 A: No. The HomePower line uses a different expansion battery ecosystem from the Explorer line.
 Jackery's HomePower expansion batteries are specific to the HomePower platform.
 Confirm compatibility with Jackery directly before buying expansion batteries.
+
+**Q: How long will the Jackery HomePower 3600 Plus run a home refrigerator and essentials?**
+A: At ~89% efficiency (~3,190Wh usable AC energy), expect roughly 30 to 40 hours on a single modern kitchen refrigerator, or a full day powering a fridge, Wi-Fi, lights, and occasional microwave/coffee bursts.
+
+**Q: Is 1,000W of solar input enough for a 3,584Wh power station?**
+A: In strong summer sun, 1,000W of panels takes roughly 4 to 5 peak sun hours to refill an empty 3,584Wh pack — fine for single-unit outages, though slow once you stack expansion batteries. Solar-heavy off-grid users should compare the 3,000W-solar [Pecron E3800](/articles/pecron_e3800) or 1,600W-solar [EcoFlow DELTA 3 Ultra Plus](/articles/ecoflow_delta_3_ultra_plus).
+
+**Q: Should I buy the Jackery HomePower 3600 Plus or HomePower 3000?**
+A: Choose the HomePower 3600 Plus when discounted near $1,699 for expansion up to 21.5kWh, 7,200W surge headroom, and a dual-unit 240V upgrade path. Compare the [Jackery HomePower 3000](/articles/jackery_homepower_3000) if you want a slightly lighter, simpler single-box 3kWh backup unit.

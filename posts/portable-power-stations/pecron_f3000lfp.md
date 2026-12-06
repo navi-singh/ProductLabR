@@ -94,8 +94,6 @@ The F3000LFP is a large horizontal box with a more modern look than Pecron's old
 
 ![Pecron F3000LFP mounted on a wheeled transport cart](/images/posts/portable-power-stations/pecron_f3000lfp/pecron_f3000lfp_angle2.webp)
 
-*Pecron product page (Manufacturer product image)*
-
 The port layout is practical. Five 120V AC outlets, the 30A output, the 12V car socket, two barrel connectors, and USB ports all sit on the front. This makes the F3000LFP easier to use in a vehicle or against a wall than a station with outputs scattered around its sides. During an outage, every active connection is also visible from one spot.
 
 Two USB-A ports handle older cables, and two USB-C ports include a 100W PD connection for a laptop or other high-draw device. The 30A receptacle suits an RV or an appliance that needs more than a household outlet. Spacing is a drawback: bulky laptop chargers, camera power supplies, and appliance plugs can block neighboring outlets. A short power strip may still be useful.
@@ -107,8 +105,6 @@ Removable fan dust covers help at a sandy campsite or dusty work area. The scree
 The 3,072Wh LiFePO4 battery can support refrigerator, lighting, communications, and device-charging backup, provided you manage the loads rather than treat it as a whole-house supply. LiFePO4 also suits a station that you cycle regularly. Pecron rates it for more than 3,500 cycles before capacity drops to 80% of its original level. That is a manufacturer rating, not an independent lifespan guarantee.
 
 ![Pecron F3000LFP on a cart with folding solar panels behind it](/images/posts/portable-power-stations/pecron_f3000lfp/pecron_f3000lfp_angle4.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 AC charging is rated at 1,800W, with a combined AC-and-solar ceiling of 2,800W. An independent tester measured a full AC charge in just over two hours, close to the rated behavior. After a short outage or a day of heavy use, the station can be ready again without charging overnight.
 
@@ -124,8 +120,6 @@ The 3,600W continuous pure-sine inverter separates the F3000LFP from smaller bud
 
 ![Pecron F3000LFP shown beside an expansion battery from the rear](/images/posts/portable-power-stations/pecron_f3000lfp/pecron_f3000lfp_angle3.webp)
 
-*Pecron product page (Manufacturer product image)*
-
 Pecron claims a 4,500W surge for five seconds. An independent tester held a 4,500W load for about 10 seconds before the unit tripped and needed a restart. That is strong behavior for a budget station under one set of conditions, not a promise that every compressor, pump, or motor will start without hesitation.
 
 An independent tester recorded 83% efficiency running the station from full to empty at a sustained 3,600W. Efficiency varies with load and test method, so it is not a universal runtime multiplier, but it is a respectable result for the class. The F3000LFP maintained output near the top of its range in this test.
@@ -139,8 +133,6 @@ The F3000LFP works best as an active battery: charge it, run a planned load, rec
 **Anker SOLIX F3000.** Anker's similarly named F3000 is the more polished platform, with a stronger app and a broader home-backup ecosystem. Pecron counters with a lower base price, a lighter chassis, a higher 3,600W continuous inverter rating, and a strong 1,600W solar ceiling. Pick Anker when support, ecosystem depth, and a more refined ownership experience justify the premium; pick Pecron when output per dollar matters more.
 
 ![Pecron F3000LFP front view with two folding solar panels](/images/posts/portable-power-stations/pecron_f3000lfp/pecron_f3000lfp_angle5.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 **EcoFlow DELTA Pro 3.** EcoFlow is the better-known choice if you're building around a mature app and a larger accessory ecosystem. The DELTA Pro 3 is our safer recommendation for a polished system that will grow into home-integration hardware. The F3000LFP wins when the initial price and the included 30A output are the deciding factors.
 

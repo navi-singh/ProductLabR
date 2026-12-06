@@ -78,6 +78,20 @@ gallery:
     credit: "BLUETTI"
     source: "BLUETTI"
     license: "Manufacturer product image"
+lastReviewed: "2026-12-06"
+evidenceLevel: "independent-source-synthesis"
+bestFor:
+  - "RV owners and van-lifers wanting 3,014Wh LiFePO4 and a built-in 30A RV plug in a manageable 58 lb footprint"
+  - "Off-grid travelers who value 1,200W solar input, 140W USB-C PD, and an XT90 high-current DC output around $1,200"
+skipIf:
+  - "You need expandable multi-battery home backup — compare EcoFlow DELTA 3 Ultra Plus (up to 11kWh) or Jackery HomePower 3600 Plus"
+  - "You need 240V split-phase or more than 2,400W continuous inverter output"
+keyStrength: "3,014Wh LiFePO4 with built-in 30A RV plug, 1,200W solar, and 58 lb compact portability around $1,200"
+mainTradeoff: "Fixed 3,014Wh non-expandable capacity and 2,400W continuous inverter cap"
+testedAgainst:
+  - "ecoflow_delta_3_ultra_plus"
+  - "bluetti_elite_400"
+  - "bluetti_elite_200_v2"
 ---
 
 ## Introduction: a 3kWh station you can actually move
@@ -94,11 +108,7 @@ Its lower weight is the clearest advantage over its peers.
 
 ![Bluetti Elite 300](/images/posts/portable-power-stations/bluetti_elite_300/bluetti_elite_300_angle5.webp)
 
-*BLUETTI (Manufacturer product image)*
-
 ![Bluetti Elite 300](/images/posts/portable-power-stations/bluetti_elite_300/bluetti_elite_300_angle2.webp)
-
-*BLUETTI (Manufacturer product image)*
 
 At 58 lbs, one adult can move it, though it is not a one-hand carry. The integrated handles on both sides are well placed, and the footprint is more compact than typical 3kWh units.
 
@@ -113,8 +123,6 @@ The outlet spacing is snug, though. If you use bulky right-angle plugs, check th
 The combination of 3,014Wh and a 58-lb weight is unusual for a LiFePO4 unit.
 
 ![Bluetti Elite 300](/images/posts/portable-power-stations/bluetti_elite_300/bluetti_elite_300_angle3.webp)
-
-*BLUETTI (Manufacturer product image)*
 
 Bluetti clearly optimized for a lighter form factor. At a storage unit, an RV lot or a cabin with stairs and tight spaces, the difference from 74 to 77 lb competitors is felt immediately.
 
@@ -149,8 +157,6 @@ The XT90 port supports higher-current DC output than a standard 12V car socket. 
 Independent load testing confirmed the 2,400W continuous limit is accurate.
 
 ![Bluetti Elite 300](/images/posts/portable-power-stations/bluetti_elite_300/bluetti_elite_300_angle4.jpg)
-
-*BLUETTI (Manufacturer product image)*
 
 A 1,200W portable AC plus a 1,000W microwave (2,200W combined) ran without tripping. Adding a 300W mini-fridge pushed the total to 2,500W and triggered inverter protection after about 30 seconds. Treat 2,400W as a hard boundary for sustained operation.
 
@@ -225,3 +231,12 @@ At 86%, you lose approximately 422Wh per full charge to heat. That's decent, but
 A: Yes.
 With a proprietary cable, you're stuck if you lose it while traveling without a spare.
 Standard cables are available at any electronics store, which makes the Elite 300 more practical for field use.
+
+**Q: Is the Bluetti Elite 300 expandable with extra batteries?**
+A: No — the Elite 300 is a self-contained 3,014Wh unit. If you want a 3kWh starter box that can scale up to 11kWh later, compare the [EcoFlow DELTA 3 Ultra Plus](/articles/ecoflow_delta_3_ultra_plus).
+
+**Q: How does the Bluetti Elite 300 compare to the Bluetti Elite 400?**
+A: The Elite 300 weighs 27 lbs less (58 vs. 85 lbs), delivers better ~86% efficiency, accepts more solar (1,200W vs. 1,000W), and is far easier to load into an RV. The [Bluetti Elite 400](/articles/bluetti_elite_400) adds 826Wh of raw capacity for stationary home outage duty.
+
+**Q: How long will the Bluetti Elite 300 run a home refrigerator during an outage?**
+A: At ~86% efficiency (~2,590Wh usable AC energy), the Elite 300 can keep a typical modern refrigerator running for roughly 24 to 36 hours before needing solar or wall recharge.

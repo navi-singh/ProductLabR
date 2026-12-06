@@ -56,6 +56,28 @@ evidenceSources:
   - label: 'TechRadar Osmo 360 review: imaging, audio and battery testing'
     url: 'https://www.techradar.com/cameras/360-cameras/dji-osmo-360-review'
     type: 'independent review'
+image: "/images/posts/360-cameras/dji_osmo_360/dji_osmo_360_main.webp"
+productImage: "/images/posts/360-cameras/dji_osmo_360/dji_osmo_360_main.webp"
+imageCredit: "DJI"
+imageSource: "DJI Store product page"
+imageLicense: "Manufacturer product image"
+imageAlt: "DJI Osmo 360 camera front studio view showing large convex 360 lens and integrated touchscreen"
+gallery:
+  - src: "/images/posts/360-cameras/dji_osmo_360/dji_osmo_360_angle2.webp"
+    credit: "DJI"
+    source: "DJI Store product page"
+    license: "Manufacturer product image"
+    alt: "Two DJI Osmo 360 cameras resting outdoors showing both front touchscreen and rear lens faces"
+  - src: "/images/posts/360-cameras/dji_osmo_360/dji_osmo_360_angle3.webp"
+    credit: "DJI"
+    source: "DJI Store product page"
+    license: "Manufacturer product image"
+    alt: "DJI Osmo 360 side profile view displaying the power button, speaker grille, and protruding dual lenses"
+  - src: "/images/posts/360-cameras/dji_osmo_360/dji_osmo_360_angle4.webp"
+    credit: "DJI"
+    source: "DJI Store product page"
+    license: "Manufacturer product image"
+    alt: "DJI Osmo 360 rear view highlighting the opposite 360-degree fisheye lens and clean matte body"
 ---
 
 ## Overview: still good, but now it needs a discount
@@ -64,13 +86,15 @@ The original Osmo 360 earns its appeal through 105GB of usable internal storage 
 
 The catch is the non-replaceable outer lenses. On a camera that looks both ways, damaged glass is a central ownership risk, not an obscure failure case. The Osmo 360 II fixes that, so the older model now needs a meaningful total-price advantage and proper local support before we'd pick it.
 
-It launched on July 31, 2025, at £409.99 for the UK Standard Combo with limited initial US availability, according to [TechRadar's Sam Kieldsen](https://www.techradar.com/cameras/360-cameras/dji-osmo-360-review). That's not a current US retail price. Check the seller, warranty region and exact kit before treating an import listing as a bargain.
+It launched on July 31, 2025, at £409.99 for the UK Standard Combo with limited initial US availability. That's not a current US retail price. Check the seller, warranty region and exact kit before treating an import listing as a bargain.
 
 Our verdict draws on our analysis of [DJI's specifications](https://www.dji.com/360/specs), [its support FAQ](https://www.dji.com/360/faq) and independent test results, scored on our own six-metric rubric rather than borrowed from anyone else's rating.
 
 ## Design and build: compact, with two exposed faces
 
 The body weighs 183g and measures 61 × 36.3 × 81mm, with a 2-inch OLED display rated at 800 nits peak. It's shorter and wider than Insta360's taller X-series; which shape sits better in your hand is personal preference, not something the dimensions settle.
+
+![Two DJI Osmo 360 cameras resting outdoors showing both front touchscreen and rear lens faces](/images/posts/360-cameras/dji_osmo_360/dji_osmo_360_angle2.webp)
 
 The square 1/1.1-inch sensors deliver what DJI calls 1-inch-equivalent panoramic coverage. That doesn't mean they're the physical 1-inch sensor type used in the ONE RS 1-Inch 360 Edition. The square format may use the lens image efficiently, but the footage, not the sensor wording, is what counts.
 
@@ -84,9 +108,11 @@ The body is IP68-rated and waterproof to 10m, yet DJI itself discourages camera-
 
 Spherical video runs at up to 8K/50fps, 6K/60fps and 4K/100fps, with 8K frames measuring 7680 × 3840. Single-lens capture adds 5K/60fps and a 4K/120fps Boost option — keep those separate from the full-sphere modes.
 
-You may see the faster spherical mode quoted as 5K/60fps, including in TechRadar's text; the actual spherical mode is 6K/60fps. Likewise, stills are 120MP spherical, not "120MB" as one third-party table has it. Check the mode itself before planning a shoot around a quoted figure.
+![DJI Osmo 360 side profile view displaying the power button, speaker grille, and protruding dual lenses](/images/posts/360-cameras/dji_osmo_360/dji_osmo_360_angle3.webp)
 
-Kieldsen found high detail in good light and effective results from the larger square sensors. His comparisons didn't show a clean win over the X5 in every scene, and some output looked oversharpened with strongly rendered blue skies. That earns a strong image score, but the default processing is neither neutral nor universally superior.
+You may see the faster spherical mode mistakenly quoted as 5K/60fps in some third-party coverage; the actual spherical mode is 6K/60fps. Likewise, stills are 120MP spherical, not "120MB" as some spec tables list. Check the mode itself before planning a shoot around a quoted figure.
+
+Independent testing found high detail in good light and effective results from the larger square sensors. Side-by-side comparisons didn't show a clean win over the X5 in every scene, and some output looked oversharpened with strongly rendered blue skies. That earns a strong image score, but the default processing is neither neutral nor universally superior.
 
 Whole-sphere 8K isn't equally detailed in every flat crop. A narrow view uses only part of the source, and aggressive zoom exposes the limits quickly. The Osmo 360 shines when you pick a moderately wide viewpoint afterwards, not when you hunt for telephoto-quality faces on a distant horizon.
 
@@ -96,7 +122,7 @@ SuperNight runs at 8K/30fps and 6K/30fps spherical. It's a difficult-light proce
 
 Ten-bit D-Log M gives you far more grading room than a ready-to-share profile, provided you manage the edit and apply the right conversion. Untreated log footage won't look attractive on an ordinary display.
 
-RockSteady and HorizonSteady smooth the output, and spherical capture gives you plenty of reframing freedom. TechRadar found stabilization effective in moving footage, though a level horizon still won't remove every mount vibration or exposure blur.
+RockSteady and HorizonSteady smooth the output, and spherical capture gives you plenty of reframing freedom. Independent testing found stabilization effective in moving footage, though a level horizon still won't remove every mount vibration or exposure blur.
 
 The minimum stitching distance is 0.75m, while focus reaches down to 0.35m. Those are different limits: something can be sharply in focus and still be a tough close stitching subject. Keep faces and key objects away from the join and give the camera space around it.
 
@@ -108,7 +134,7 @@ Initial activation requires the Mimo app on a compatible smartphone. That's a re
 
 For editing, Mimo handles mobile work and DJI Studio offers desktop reframing. Panoramic recordings use DJI's OSV format, while single-lens files are MP4 with HEVC support — a spherical source isn't a standard flat file every application understands.
 
-TechRadar found the core editing path approachable, with tracking and framing tools that help produce finished clips. Desktop editing is especially worthwhile when you need several exports or deliberate color work. Check the current version's features before counting on any advertised integration.
+Independent evaluations found the core editing path approachable, with tracking and framing tools that help produce finished clips. Desktop editing is especially worthwhile when you need several exports or deliberate color work. Check the current version's features before counting on any advertised integration.
 
 As with any 360 system, keep the original if you might want another perspective later. A flat export can't restore the directions you threw away. Internal storage helps you collect footage, but a separate archive and an organized offload routine protect the camera's real creative value.
 
@@ -116,9 +142,11 @@ Don't buy it to avoid deciding what your audience should watch. A 360 source giv
 
 ## Audio: a real ecosystem advantage, within limits
 
-Wind interference from the built-in microphones remained a problem in TechRadar's review. That's the strongest argument for direct microphone pairing, and a better one than hoping onboard processing will cope with every activity.
+Wind interference from the built-in microphones remained a problem in independent testing. That's the strongest argument for direct microphone pairing, and a better one than hoping onboard processing will cope with every activity.
 
-Kieldsen used a Mic Mini while cycling and got clearer voice capture. DJI's FAQ confirms direct support for the Mic 2 and Mic Mini, so our recommendation sticks to those two models rather than assuming every DJI-branded transmitter connects the same way.
+![DJI Osmo 360 rear view highlighting the opposite 360-degree fisheye lens and clean matte body](/images/posts/360-cameras/dji_osmo_360/dji_osmo_360_angle4.webp)
+
+Using a Mic Mini while cycling produced noticeably clearer voice capture. DJI's FAQ confirms direct support for the Mic 2 and Mic Mini, so our recommendation sticks to those two models rather than assuming every DJI-branded transmitter connects the same way.
 
 A worn microphone moves the capture point, solving a problem no in-camera software fully can. Placement and wind protection still matter, so check levels and the connection before relying on narration during a moving activity.
 
@@ -128,7 +156,7 @@ If you already own compatible audio gear, the ecosystem cuts down on extra acces
 
 DJI rates the 1950mAh battery at 100 minutes at 8K/30fps, measured at 25°C with the screen off and specific wireless, voice and assistant functions disabled. Those conditions matter: don't expect the same at 8K/50fps or with every convenience feature on.
 
-Kieldsen got about 90 minutes at 8K/30fps from a full battery. That confirms useful endurance for that workload, just short of DJI's figure — a solid reference point, not a guaranteed minimum.
+Independent testing recorded about 90 minutes at 8K/30fps from a full battery. That confirms useful endurance for that workload, just short of DJI's figure — a solid reference point, not a guaranteed minimum.
 
 DJI's other runtime numbers cover Endurance behavior and a lighter 6K/24fps workload, so don't line them up against another camera's high-resolution normal-mode result. Matching mode labels tells you more than a chart of the biggest runtime numbers.
 
@@ -188,7 +216,7 @@ The Mic 2 and Mic Mini, both confirmed for direct support in DJI's FAQ for this 
 
 ### Will I really get 100 minutes of battery life?
 
-Probably not quite. 100 minutes is DJI's rating under stated laboratory conditions; TechRadar got about 90 minutes at 8K/30fps.
+Probably not quite. 100 minutes is DJI's rating under stated laboratory conditions; independent testing got about 90 minutes at 8K/30fps.
 
 ### Does 10m waterproofing mean good underwater stitching?
 

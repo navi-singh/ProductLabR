@@ -95,8 +95,6 @@ At 124 lb, the F5000LFP is difficult to move without its wheeled trolley. The tr
 
 ![Pecron F5000LFP angled front view with folding solar panels behind it](/images/posts/portable-power-stations/pecron_f5000lfp/pecron_f5000lfp_angle2.webp)
 
-*Pecron product page (Manufacturer product image)*
-
 The F-series enclosure is cleaner and more modern than Pecron's older E-series units. Its touchscreen puts settings and automation controls on the machine rather than making the app the only practical interface. OTA updates, an operation log, and charging statistics also help monitor the F5000LFP as a backup system, though Pecron's software ecosystem is less mature than EcoFlow's.
 
 The port selection suits backup and jobsite use. Four 120V outlets cover ordinary appliances, a 30A RV receptacle handles the common trailer connection, and a 240V twist-lock outlet runs split-phase equipment from one unit. The 100W USB-C ports handle laptops and other demanding electronics, while USB-A supports older cables. There is no conventional 12V car socket despite the larger RV output.
@@ -108,8 +106,6 @@ Setup takes more planning than a compact station. A 240V load needs proper wirin
 The 5,120Wh LiFePO4 battery gives the F5000LFP a useful reserve for a long outage. It can run a refrigerator, communications gear, lights, computers, and selected tools for a meaningful stretch. No 5kWh station can provide unlimited whole-home power, and runtime still depends on inverter losses and the combined load.
 
 ![Pecron F5000LFP stacked on two expansion batteries in front view](/images/posts/portable-power-stations/pecron_f5000lfp/pecron_f5000lfp_angle4.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 Pecron rates the pack for more than 4,000 cycles before it falls to 80% of original capacity. That is a manufacturer rating, not an independent longevity result. The chemistry and cycle-life figure are encouraging for a station meant to cycle often. Battery heating and temperature management also help in cabins, garages, and winter work areas where cold charging needs care.
 
@@ -125,8 +121,6 @@ An independent tester measured 84% efficiency, a respectable result for a high-c
 
 ![Pecron F5000LFP stacked on one expansion battery in front view](/images/posts/portable-power-stations/pecron_f5000lfp/pecron_f5000lfp_angle3.webp)
 
-*Pecron product page (Manufacturer product image)*
-
 The 240V output may be the deciding feature. Earlier Pecron systems needed two stations and a 240V Connect Box for this level of output. The F5000LFP puts dual-voltage capability in one enclosure, which can simplify a transfer-switch or workshop setup. It can also charge from 120V wall power while delivering 240V, useful when the available charging circuit is ordinary household power.
 
 The cooling fans were noticeably loud under heavy load in an independent tester's test, making the F5000LFP a poor choice for a bedroom, quiet office, or CPAP setup beside the bed. Its 52W idle draw is a larger concern. Over a day, that uses roughly 1.25kWh before an appliance draws power. An independent tester estimated about four days at idle with the AC inverter on and no connected load; actual appliances shorten that time.
@@ -138,8 +132,6 @@ UPS behavior looks promising, with 10ms bypass switching and a 0ms UPS mode. The
 **EcoFlow DELTA Pro Ultra.** EcoFlow remains the stronger choice if you want a mature app, a broad accessory ecosystem, and a more established home-backup path. The F5000LFP wins when you want comparable system ambition at a lower entry price and are comfortable doing more of the electrical planning yourself.
 
 ![Pecron F5000LFP shown with external batteries beside a tall battery stack](/images/posts/portable-power-stations/pecron_f5000lfp/pecron_f5000lfp_angle5.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 **Anker SOLIX F3800 Plus.** Anker offers a polished 240V-capable platform with a stronger consumer support story. Pecron counters with a larger 5,120Wh base battery and a much higher claimed solar ceiling. Choose Anker for refinement and ecosystem confidence; choose Pecron when input capacity and raw value come first.
 

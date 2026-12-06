@@ -107,11 +107,7 @@ less practical for travel and feels more like an appliance than expedition gear.
 
 ![Anker SOLIX F2600](/images/posts/portable-power-stations/anker_solix_f2600/anker_solix_f2600_angle4.webp)
 
-*Anker (Manufacturer product image)*
-
 ![Anker SOLIX F2600](/images/posts/portable-power-stations/anker_solix_f2600/anker_solix_f2600_angle2.webp)
-
-*Anker (Manufacturer product image)*
 
 Weight is where the tower ambition meets physics. At 69.7 pounds, the F2600 is not a unit
 one person repositions casually. It is heavier than the Jackery Explorer 2000 v2 by
@@ -139,17 +135,13 @@ than the standard three years several rivals offer without a direct-purchase bon
 The F2600's 2,560Wh nameplate capacity is its clearest advantage. Converting DC cell
 voltage to 120V AC costs every power station energy, typically 10 to 15 percent, so
 plan on roughly 2,150 to 2,300Wh of usable output at the outlet. That still exceeds the
-Jackery Explorer 2000 v2, which independent lab OutdoorGearLab measured at about
+Jackery Explorer 2000 v2, which independent lab testing measured at about
 1,740Wh usable. The extra capacity is the reason to consider the F2600 over cheaper
 2kWh options.
 
 ![Anker SOLIX F2600](/images/posts/portable-power-stations/anker_solix_f2600/anker_solix_f2600_angle5.webp)
 
-*Anker (Manufacturer product image)*
-
 ![Anker SOLIX F2600](/images/posts/portable-power-stations/anker_solix_f2600/anker_solix_f2600_angle3.webp)
-
-*Anker (Manufacturer product image)*
 
 The 2,400W continuous inverter can run common household loads such as a 1,500W space
 heater, a 1,000W microwave, a coffee maker, or a full-size refrigerator, one appliance at
@@ -167,8 +159,8 @@ to your plan, the F2600 is built to accept it.
 
 AC charging runs at up to 1,440W in Anker's HyperFlash mode, enabled in the app. There's
 no independently verified 0-100% time, so plan around the input wattage: 1,440W implies a
-full refill in under two hours in favourable conditions, but until OutdoorGearLab or a
-comparable lab measures it, we'd trust the wattage over any derived minute count.
+full refill in under two hours in favourable conditions, but until independent lab
+testing measures it, we'd trust the wattage over any derived minute count.
 
 UPS switchover is rated at 20 milliseconds. That is fast enough to keep a
 desktop computer, a router, a NAS or a CPAP machine running through a grid cut without a
@@ -244,7 +236,7 @@ other models make it a deliberate purchase rather than a default pick.
 **How much usable energy does the F2600 actually deliver?**
 Anker rates the pack at 2,560Wh. After the 10-15% conversion loss that every inverter
 incurs turning DC into 120V AC, plan on roughly 2,150 to 2,300Wh at the outlet. That is
-still a genuine margin above the 2kWh class — for reference, OutdoorGearLab measured the
+still a genuine margin above the 2kWh class — for reference, independent lab testing measured the
 Jackery Explorer 2000 v2 at about 1,740Wh usable.
 
 **What does the 2,800W surge rating mean in practice?**

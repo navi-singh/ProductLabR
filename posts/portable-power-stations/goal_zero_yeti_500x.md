@@ -2,31 +2,49 @@
 title: "Goal Zero Yeti 500X Review: A 505Wh Camping Station That Costs Too Much"
 subtitle: "Solid build and a clean app, undercut by a 300W inverter, older lithium chemistry, and a stubborn $699 price"
 date: "2020-07-02"
-capacityWh: 500
+lastReviewed: "2026-12-06"
+evidenceLevel: "independent-source-synthesis"
+capacityWh: 505
 features:
   - "solar-kit"
   - "van-life"
 
 specs:
   Capacity: "505Wh"
-  Output: "300W"
-  Battery Chemistry: "Li-ion"
-  Weight: "12.9 lbs"
-  Charging: "AC, Solar, Car"
-  UPS: "Yes"
-  Dimensions: "TBD"
-  App: "Bluetooth & Wi-Fi enabled"
+  Output: "300W continuous (1,200W surge)"
+  Battery Chemistry: "Li-ion (NMC; ~500 cycles to 80%)"
+  Weight: "12.9 lbs (5.85 kg)"
+  Charging: "AC brick, Solar (8mm port up to 120W), USB-C PD (60W), Car"
+  UPS: "No (pass-through charging only)"
+  Dimensions: "7.5 × 11.25 × 5.8 in (190.5 × 285.8 × 147.3 mm)"
+  App: "None (app support starts on Yeti 1000X+)"
   
 pros:
-  - "Lightweight and portable"
-  - "Excellent app integration"
-  - "Reliable brand reputation"
-  - "Solar panel compatibility"
+  - "Lightweight 12.9 lb rugged aluminum-framed chassis with fold-flat handle"
+  - "Native plug-and-play compatibility with existing Goal Zero Boulder and Nomad solar panels"
+  - "60W USB-C PD bidirectional port plus regulated 12V car outlet"
+  - "Quiet operation for camping electronics, cameras, and laptops"
 
 cons:
-  - "Lower output power"
-  - "Expensive for capacity"
-  - "Limited AC outlets"
+  - "300W AC inverter ceiling cannot power kettles, coffee makers, or compact heaters"
+  - "Older NMC battery (~500 cycles) lags modern 3,000-cycle LiFePO4 competitors"
+  - "$699 price is steep next to higher-capacity, faster-charging LiFePO4 stations"
+  - "No Wi-Fi/Bluetooth companion app and slow external wall charging"
+
+bestFor:
+  - "Existing Goal Zero solar panel owners who want a lightweight 12.9 lb box strictly for phones, laptops, and cameras"
+  - "Shoppers who find the Yeti 500X heavily discounted well below its $699 retail sticker"
+
+skipIf:
+  - "You are buying at or near $699 — Anker SOLIX C800, EcoFlow RIVER 2 Pro, and Jackery Explorer 1000 v2 offer LiFePO4 and 2–4x the output for less"
+  - "You need to run any appliance above 300W, want fast 1-hour wall charging, or want a smartphone app"
+
+keyStrength: "Lightweight 12.9 lb build with plug-and-play Goal Zero solar panel compatibility"
+mainTradeoff: "300W inverter, 500-cycle NMC cells, no companion app, and steep $699 MSRP"
+testedAgainst:
+  - "anker_solix_c800"
+  - "ecoflow_river_2_pro"
+  - "jackery_explorer_1000_v2"
 
 price: "$699"
 retailerLinks:
@@ -87,8 +105,6 @@ Goal Zero has always built rugged, tidy hardware, and the 500X is a good example
 
 ![Goal Zero Yeti 500X](/images/posts/portable-power-stations/goal_zero_yeti_500x/goal_zero_yeti_500x_angle2.webp)
 
-*Goal Zero (Manufacturer product image)*
-
 The port array covers two AC outlets, multiple USB ports including USB-C Power Delivery, and 12-volt outputs for car-style accessories. The 6mm and Anderson-style inputs make it a natural fit for Goal Zero's own solar panels, which is a real convenience if you are already in that ecosystem. Two AC outlets is enough for a laptop and a fan at once, though you will rarely have the wattage headroom to load both heavily. Fit and finish are a step above budget stations, and the whole thing feels built to be knocked around a campsite for years. The rubberized corners shrug off knocks, and the ports sit under a layout that is easy to read even by headlamp. This is hardware you can hand to a less careful family member without wincing.
 
 The 500X uses lithium-ion NMC cells rather than the lithium iron phosphate common in newer stations. NMC is lighter, which helps keep the unit at 12.9 pounds, but it typically tolerates fewer charge cycles before capacity fades: often a few hundred to the low thousands, compared with the several-thousand-cycle life of LiFePO4. That is a disadvantage if you expect to cycle the station regularly over several years.
@@ -98,8 +114,6 @@ The 500X uses lithium-ion NMC cells rather than the lithium iron phosphate commo
 After roughly 85 percent inverter efficiency, the 505Wh battery provides about 429Wh of usable AC energy. Use that figure when estimating runtime rather than relying on the nameplate capacity alone.
 
 ![Goal Zero Yeti 500X](/images/posts/portable-power-stations/goal_zero_yeti_500x/goal_zero_yeti_500x_angle3.webp)
-
-*Goal Zero (Manufacturer product image)*
 
 A 60-watt laptop draws about 7 hours from a full charge. A string of LED camp lights pulling 10 watts runs for a day and a half or more. A typical phone, holding 12 to 19 watt-hours, can be recharged well over 20 times. A 45-watt 12-volt cooler cycling on and off can run through a night and into the next day, depending on ambient heat and how often you open the lid.
 
@@ -113,17 +127,13 @@ The 500X recharges from a wall outlet, a car's 12-volt socket, or solar. Wall ch
 
 ![Goal Zero Yeti 500X](/images/posts/portable-power-stations/goal_zero_yeti_500x/goal_zero_yeti_500x_angle4.webp)
 
-*Goal Zero (Manufacturer product image)*
-
 ## How it stacks up: outclassed on the numbers
 
-This is where the 500X gets uncomfortable. The Anker SOLIX C800 offers 768Wh, a 1,200-watt inverter, and longer-lived LiFePO4 cells for well under the Yeti's price — more capacity, four times the output, better chemistry, and faster charging, all for less money. On raw value it is not close. Jackery's Explorer 1000 and EcoFlow's River and Delta lines similarly deliver more watt-hours and stronger inverters per dollar. Even within a camping-only frame, the 500X's 300-watt ceiling looks stingy next to rivals that push 600, 1,000, or more watts. A single high-draw device you forgot about — a travel kettle, a small heater — is enough to make you wish you had bought more headroom, and the competing stations give you that headroom for less.
+This is where the 500X gets uncomfortable. The [Anker SOLIX C800](/articles/anker_solix_c800) offers 768Wh, a 1,200-watt inverter, and longer-lived LiFePO4 cells for well under the Yeti's price — more capacity, four times the output, better chemistry, and faster charging, all for less money. On raw value it is not close. The [Jackery Explorer 1000 v2](/articles/jackery_explorer_1000_v2) and [EcoFlow RIVER 2 Pro](/articles/ecoflow_river_2_pro) similarly deliver more watt-hours, LiFePO4 longevity, and stronger inverters per dollar. Even within a camping-only frame, the 500X's 300-watt ceiling looks stingy next to rivals that push 800, 1,200, or 1,500 watts. A single high-draw device you forgot about — a travel kettle, a small heater — is enough to make you wish you had bought more headroom, and the competing stations give you that headroom for less.
 
 ![Goal Zero Yeti 500X](/images/posts/portable-power-stations/goal_zero_yeti_500x/goal_zero_yeti_500x_angle5.webp)
 
-*Goal Zero (Manufacturer product image)*
-
-The Yeti's remaining strengths are Goal Zero's build reputation, its app, and a solar ecosystem familiar to existing Goal Zero panel owners. Those features may justify a modest premium, but not the large one the 500X currently commands. The app's remote port controls can also be convenient when the station is set up at a campsite. Buyers without existing Goal Zero gear can get comparable or better specifications for less elsewhere.
+The Yeti's remaining strengths are Goal Zero's rugged 12.9-pound build and a solar ecosystem familiar to existing Goal Zero panel owners (note also that the Yeti 500X lacks the Wi-Fi app control found on larger Yeti 1000X+ units). Those traits may justify buying it at a steep discount, but not at the $699 price it has historically commanded. Buyers without existing Goal Zero gear can get far better specifications for less elsewhere.
 
 ## Who should buy it — and who should skip
 

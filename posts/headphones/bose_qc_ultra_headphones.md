@@ -2,43 +2,62 @@
 title: "Bose QuietComfort Ultra Headphones: Best-in-Class ANC Reimagined"
 subtitle: "Bose's flagship over-ear headphones combine their most powerful noise cancellation yet with spatial Immersive Audio and a refined premium design"
 date: "2023-12-01"
+lastReviewed: "2026-12-06"
+evidenceLevel: "independent-source-synthesis"
 category: "headphones"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."
 
 specs:
   Driver Size: "35mm TriPort acoustic drivers"
-  ANC Technology: "CustomTune personalized acoustic calibration + Quiet Mode"
-  Battery Life (ANC On): "24 hours"
-  Battery Life (ANC Off): "24 hours (ANC always active)"
+  ANC Technology: "CustomTune acoustic calibration + Quiet, Aware (ActiveSense) & Custom modes"
+  Battery Life (ANC On): "Up to 24 hours (up to 18 hours with Immersive Audio)"
   Quick Charge: "15 min → 2.5 hours playback"
-  Charging: "USB-C and Qi wireless"
+  Charging & Wired Audio: "USB-C (charging only) + 2.5mm-to-3.5mm analog cable (powered on)"
   Bluetooth Version: "5.3"
-  Codecs Supported: "aptX Adaptive, AAC, SBC"
+  Codecs Supported: "aptX Adaptive (Snapdragon Sound), AAC, SBC"
   Weight: "254g"
-  Water Resistance: "IPX4"
+  Water Resistance: "Not rated"
   Multipoint: "Yes (2 devices)"
-  Immersive Audio: "Head-tracked spatial audio"
-  Microphones: "6-mic beamforming array"
-  Foldable: "Yes (flat-fold with case)"
-  Colors: "Black, White Smoke, Cypress Green"
+  Wear Detection: "Yes (auto-pause + wake on wear)"
+  Immersive Audio: "Head-tracked spatial audio (Still & Motion modes)"
+  Microphones: "Beamforming voice-pickup array"
+  Foldable: "Yes (compact inward fold into hard-shell zippered case)"
+  Colors: "Black, White Smoke, Sandstone, Lunar Blue, Diamond Edition"
   Price: "$299"
 
 pros:
-  - "CustomTune technology acoustically calibrates ANC to your unique ear canal shape in seconds"
-  - "Immersive Audio mode provides head-tracked spatial audio for music, movies, and podcasts"
-  - "Quiet Mode ANC and CustomTune personalization make noise cancellation the headline feature"
-  - "aptX Adaptive codec support gives compatible Android devices a higher-quality path than SBC"
-  - "Foldable design packs into a premium hard-shell case, while charging supports USB-C and Qi wireless"
-  - "IPX4 sweat and weather resistance makes it viable for outdoor use"
-  - "Six-microphone beamforming array supports call pickup and background-noise reduction in busy environments"
+  - "Class-leading ANC with CustomTune acoustic calibration erases airplane cabin roar, rail rumble, and office chatter"
+  - "All-day lightweight comfort (254g) with plush ear cushions and gentle clamping pressure"
+  - "Compact inward-folding hinges pack cleanly inside the included protective hard-shell zippered case"
+  - "Aware Mode with ActiveSense handles sudden loud outdoor noise smoothly without harsh mic artifacts"
+  - "Immersive Audio brings device-independent spatial sound (Still and Motion modes) to any audio source"
+  - "Snapdragon Sound / aptX Adaptive codec support for compatible Android devices plus reliable Bluetooth 5.3 multipoint"
+  - "Wear detection auto-pauses playback on removal and wakes the headphones smoothly"
 
 cons:
-  - "24-hour battery falls short of the Sony WH-1000XM5's 30-hour ANC runtime"
-  - "No LDAC support means iOS and some Android users miss out on highest-quality codec"
-  - "Immersive Audio can reduce battery life and may add latency that is not ideal for video"
-  - "Price of $299 remains premium despite shorter battery life than some competitors"
-  - "CustomTune recalibration may be needed if ear cup seal changes (e.g., wearing glasses)"
+  - "24-hour battery (dropping to ~18 hours with Immersive Audio on) lags Sony WH-1000XM5 (30h) and Sennheiser Momentum 4 (60h)"
+  - "No Qi wireless charging and no USB-C digital audio — wired listening requires the 2.5mm cable AND battery power"
+  - "No official IP water-resistance rating — not suited for heavy rain or sweaty workouts"
+  - "No LDAC support on Android, and Bose Music app EQ is limited to a basic 3-band slider"
+  - "Touch-capacitive volume strip on the right ear cup can feel finicky compared with traditional volume buttons"
+
+bestFor:
+  - "Frequent flyers and open-office workers who want the strongest, lowest-fatigue ANC in a compact-folding 254g frame"
+  - "Listeners who value plush long-haul comfort, hard-shell travel protection, and customizable Wind Block / Quiet modes"
+  - "Mixed-device travelers wanting Bluetooth 5.3 multipoint, aptX Adaptive on Android, and spatial audio across any source"
+
+skipIf:
+  - "30-to-60-hour battery life or passive dead-battery wired playback matters most — choose Sony WH-1000XM5 or Sennheiser Momentum 4"
+  - "You need Sony LDAC, USB-C lossless wired audio, or deep parametric app EQ"
+  - "You want sweatproof gym headphones — the QC Ultra Headphones carry no IP water-resistance rating"
+
+keyStrength: "Best-in-class CustomTune ANC and featherweight 254g folding travel comfort"
+mainTradeoff: "24h battery (18h with Immersive Audio), no passive wired fallback, and basic 3-band EQ"
+testedAgainst:
+  - "sony_wh1000xm5"
+  - "apple_airpods_max"
+  - "sennheiser_momentum_4_wireless"
 
 price: "$299"
 retailerLinks:
@@ -61,105 +80,99 @@ ratingBreakdown:
       score: 7.7
     - name: "Call Quality"
       score: 9.0
+image: "/images/posts/headphones/bose_qc_ultra_headphones/bose_qc_ultra_headphones_main.webp"
+productImage: "/images/posts/headphones/bose_qc_ultra_headphones/bose_qc_ultra_headphones_main.webp"
+imageCredit: "Bose"
+imageSource: "Bose product page"
+imageLicense: "Manufacturer product image"
+imageAlt: "Bose QuietComfort Ultra over-ear headphones in Sandstone showing metallic yoke hinges and padded earcups"
 ---
 
-## Overview: Bose puts noise cancellation first
+## Overview: Bose puts noise cancellation and travel comfort first
 
-The Bose QuietComfort Ultra Headphones are aimed at listeners who put quiet ahead of codec range or maximum battery life. Their 35mm TriPort acoustic drivers, CustomTune calibration, and Quiet Mode ANC sit alongside a 24-hour battery, a 15 min quick charge for 2.5 hours of playback, USB-C and Qi wireless charging, Bluetooth 5.3, aptX Adaptive, AAC, SBC, 254g weight, IPX4 resistance, multipoint for 2 devices, head-tracked Immersive Audio, and a 6-mic beamforming array. Buyers who need longer endurance, LDAC, or a lower price should look elsewhere.
+The **Bose QuietComfort Ultra Headphones** are built for listeners who put quiet and long-haul comfort ahead of marathon battery life or deep manual EQ. Pairing Bose's **CustomTune** ear-canal calibration with Quiet Mode ANC, **Aware Mode with ActiveSense**, head-tracked **Immersive Audio**, **aptX Adaptive**, and a compact inward-folding 254-gram frame, they represent Bose's most refined travel flagship (launched at $429 MSRP and frequently discounted into the $299–$349 street range).
 
-This is not a headphone for chasing the longest battery life or broadest codec support. Bose is prioritizing adaptive noise cancellation, comfort, call clarity, and a foldable design for travel. Those strengths make the Ultra a better match for some listeners than for others.
-
-Our verdict draws on Bose's published specifications, independent reviews, and owner reports. The QuietComfort Ultra is best suited to people who use headphones to reduce fatigue in noisy settings. Commuters, travelers, and office workers are more likely to value that focus than listeners who mainly compare codecs in quiet rooms.
+This is not the headphone for chasing 60-hour endurance, LDAC, or USB-C lossless audio. Instead, Bose prioritizes adaptive noise cancellation, low-pressure comfort, reliable calls, and compact folding packability. Our verdict draws on Bose's published specifications, independent lab measurements, and owner reports across flights, transit, and office work.
 
 ## Design and comfort: light, foldable, and built to travel
 
-Bose has always understood that comfort is not a side feature in noise-canceling headphones. If a headphone becomes irritating after an hour, it fails the travel and office use cases that justify buying it. At 254g, the QuietComfort Ultra stays light enough for long sessions while still feeling more premium than older Bose models. The ear cups have a soft seal, the headband distributes pressure well, and the foldable design makes the headphone easier to pack than rigid competitors.
+Bose understands that comfort is the foundation of a travel ANC headphone. At **254 grams** with plush protein-leather ear cushions, deep ear-cup cavities, and a padded headband wrapped around metal-accented yokes, the QuietComfort Ultra disappear on five-hour flights without crown hot spots or heavy clamping pressure.
 
-The hard-shell case is part of the appeal. A flat-fold design with a case gives the headphones a defined place in a backpack or carry-on, which matters for commuting and flights. Charging should be understood as a headphone feature, not a true-wireless-style battery case: USB-C and Qi wireless charging support the headphones, while the case is primarily protection and organization.
+Unlike the flat-folding [Sony WH-1000XM5](/articles/sony_wh1000xm5) and [Sennheiser Momentum 4 Wireless](/articles/sennheiser_momentum_4_wireless), the QuietComfort Ultra **fold inward** into a genuinely compact **hard-shell zippered case** that slips cleanly into a backpack or carry-on pocket. Note that the QC Ultra Headphones carry **no official IP water-resistance rating** (unlike the QuietComfort Ultra Earbuds), so keep them out of heavy rain and gym workouts.
 
-The control scheme favors certainty over flash. Physical controls are easier to operate by feel than touch panels when you are walking, wearing gloves, boarding a plane, or trying not to trigger the wrong command. A power/pairing button, mode control, and call handling are more predictable than swipes on a glossy surface. That is not as futuristic, but it is friendlier in the real moments where travel headphones get used.
+Controls combine two tactile physical buttons on the right cup (power/Bluetooth and a multifunction/mode button) with a **capacitive touch volume strip** tucked along the rear edge. The physical buttons are easy to use by feel, while the touch volume slider takes a few days to swipe accurately without overshoot. Optical wear detection automatically pauses playback when you remove the headphones.
 
-The IPX4 rating gives the Ultra a little extra freedom outdoors. IPX4 does not make them waterproof, and it does not mean they should be treated as gym headphones without care. It does mean light weather and sweat exposure are less concerning than they would be on headphones with no resistance rating. Combined with the 254g weight and folding case, the design is tuned for mobility rather than living-room-only listening.
+## Sound and Immersive Audio: warm, punchy, with device-agnostic spatial audio
 
-## Sound and Immersive Audio: polished, with a spatial bonus
+The 35mm TriPort drivers deliver a rich, warm, immediately enjoyable sound: deep, punchy bass, smooth forward vocals, and polite treble that stays non-fatiguing over hours of listening. CustomTune runs a quick chime every time you put the headphones on to calibrate frequency response to your ear geometry. Inside the Bose Music app, a simple **3-band equalizer (Bass, Mid, Treble)** lets you dial down the stock bass lift slightly if you prefer a flatter balance.
 
-The 35mm TriPort acoustic drivers deliver the warm, polished Bose sound profile many buyers expect. Bass is present without overwhelming a track, vocals remain forward, and treble stays smooth for long listening. The tuning suits playlists, podcasts, films, calls, and travel audio rather than close analysis of recording flaws.
+On Snapdragon Sound Android phones, **aptX Adaptive** provides cleaner high-bitrate wireless streaming and lower latency than SBC. iPhone and Mac users connect via **AAC**, which sounds crisp and stable, though there is no Sony LDAC support.
 
-aptX Adaptive is the highest-ceiling codec here, and it gives compatible Android devices a better path than basic SBC. Actual quality still depends on the phone, app, source file, and connection behavior, so it should not be treated as a guaranteed audiophile shortcut. iPhone users should understand the limitation: AAC is supported and works well, but there is no LDAC, and iOS listeners do not get the same aptX Adaptive path.
+**Immersive Audio** is Bose's signature extra: unlike Apple Spatial Audio, it works with *any* stereo music, podcast, or video from any phone or laptop, offering both **Still** (anchored in front of you) and **Motion** (moves with you) head-tracking modes. Just keep two trade-offs in mind: Immersive Audio drops battery life from **24 hours down to ~18 hours**, and its extra DSP processing can add subtle latency on timing-sensitive video or gaming.
 
-Immersive Audio is Bose's most distinctive sound feature. It creates a head-tracked spatial presentation for music, movies, and podcasts, making the audio feel less locked inside the ear cups. With the right content, it can make vocals and instruments appear to sit in front of you rather than directly between your ears. That can be enjoyable for relaxed listening and films, especially when you want a wider stage than standard stereo provides.
+## Noise cancellation and calls: where the Ultra earns its crown
 
-Immersive Audio drains battery faster and can introduce slight latency, which may be distracting with video. Use it for music, podcasts, or movies when the wider presentation helps; switch it off when timing or battery life matters more.
+CustomTune plus Bose's latest ANC processing puts the QuietComfort Ultra at the very top of the over-ear noise-cancellation tier alongside — and often slightly ahead of — the [Sony WH-1000XM5](/articles/sony_wh1000xm5). Low-frequency airplane cabin drone, train rumble, and HVAC hum drop away with minimal eardrum pressure, and mid-frequency office voices and cafe clatter fade dramatically. Unlike the older [Bose QuietComfort 45](/articles/bose_quietcomfort_45), the Bose app also lets you create custom ANC levels and enable **Wind Block** for breezy outdoor walks.
 
-## Noise cancellation and calls: where the Ultra earns its price
+**Aware Mode with ActiveSense** passes outside sound through naturally for announcements and conversations while automatically ramping ANC up briefly if a siren or passing train spikes in volume. Voice call pickup from the beamforming microphone array keeps speech clear indoors and handles moderate street noise reliably, sitting close behind the WH-1000XM5 in harsh wind.
 
-CustomTune is the feature that makes the QuietComfort Ultra feel most like a Bose flagship. The system acoustically calibrates to your ear canal shape in seconds, then adjusts noise cancellation and sound behavior around that fit. In practice, this matters because every headphone seal changes with head shape, glasses, hair, and ear position. A fixed ANC profile has to make assumptions; CustomTune tries to respond to the actual seal it has.
+## Battery, wired listening, and connectivity
 
-The Ultra belongs in the same premium ANC conversation as the Sony WH-1000XM5, but the stronger claim is about priorities rather than a universal knockout. Low-frequency cabin drone is where top-tier ANC headphones tend to be good across the board. Bose's argument is broader everyday suppression: voices, office chatter, coffee-shop clatter, and higher-pitched noise can be less distracting because CustomTune adapts to the listener's seal.
+Battery life is the QuietComfort Ultra's clearest compromise:
+- **Standard ANC (Quiet or Aware Mode):** Up to **24 hours**.
+- **With Immersive Audio On:** Up to **18 hours**.
+- **Quick Charge:** **15 minutes** over USB-C provides roughly **2.5 hours** of playback (USB-C charging only — there is **no Qi wireless charging**).
 
-Aware Mode is equally important. Good transparency should not sound like a cheap microphone feed; it should let you talk to a colleague, hear an announcement, or walk outside with less isolation. The 6-mic beamforming array helps here and also supports calls by giving the headphones more information to focus on your voice and reduce background distractions.
-
-There is one maintenance-like habit to know. If the ear cup seal changes, CustomTune may need recalibration. Glasses are the obvious example because the arms can break the seal between pad and head. That is not a deal-breaker, but it is a reason to pay attention when the ANC suddenly feels less impressive. Reseating the cups or letting the system recalibrate can restore the expected performance.
-
-## Battery and connectivity: the clearest weakness
-
-Battery life is the QuietComfort Ultra's clearest weakness. Runtime is 24 hours with ANC on and 24 hours with ANC off because ANC is always active. That is enough for daily commuting, office work, and most flights, but it trails the Sony WH-1000XM5's commonly advertised 30-hour ANC runtime and sits far behind the Sennheiser Momentum 4's 60-hour figure.
-
-The quick-charge behavior helps. A 15 min charge for 2.5 hours of playback is exactly the kind of safety net people notice before leaving for work or heading to an airport. It doesn't erase the battery gap against 30-hour and 60-hour rivals, but it eases the pain when you forget to charge overnight. USB-C charging keeps the cable situation modern, and Qi wireless support is a premium convenience for bedside or desk charging.
-
-Bluetooth 5.3 and multipoint for 2 devices are the everyday productivity features. The Ultra can stay connected to a phone and laptop, then switch between music, video calls, and mobile audio without forcing a full reconnect each time. That reliability matters more in daily use than a codec chart if your workday moves between calls and music.
-
-Codec support is mixed. aptX Adaptive, AAC, and SBC cover many users, but the lack of LDAC is a real omission for some Android listeners. If LDAC is central to your music setup, Sony will be more attractive. If adaptive ANC, comfort, and call quality matter more, the Bose remains compelling despite the codec gap.
+Wired listening also comes with an important travel caveat: Bose includes a **2.5mm-to-3.5mm analog audio cable** for airplane seatback jacks, **but the QuietComfort Ultra must be powered on to play wired audio** (they do not work passively if the battery dies), and the USB-C port is for charging only (no USB-C digital audio). **Bluetooth 5.3 multipoint** connects cleanly to two devices at once (phone + laptop), making daily call-and-music switching effortless.
 
 ## Bose QC Ultra vs Sony WH-1000XM5, Apple AirPods Max, Sennheiser Momentum 4, and Beats Studio Pro
 
-The Sony WH-1000XM5 is the most direct rival. Sony offers excellent ANC, LDAC support, and a commonly advertised 30-hour battery runtime. Bose counters with CustomTune personalization, a foldable design, strong transparency, aptX Adaptive, and a 299 USD price. Choose Sony if battery life and LDAC are higher priorities. Choose Bose if adaptive ANC and travel packing matter more.
-
-Apple AirPods Max are the ecosystem alternative. They make the most sense for people who live entirely inside Apple devices and want the tightest iPhone, iPad, Mac, and Apple TV integration. The Bose is lighter, more travel-friendly, and more practical for mixed-device households. Apple wins on Apple-specific convenience; Bose wins on weight, folding portability, and cross-platform ANC value.
-
-Sennheiser Momentum 4 Wireless is the battery-life challenger, with a widely advertised 60-hour runtime that is dramatically longer than Bose's 24 hours. Sennheiser is the better direction if charging frequency is the deciding factor or if you prefer its sound priorities. Bose is the better direction if you care more about adaptive noise reduction, Aware Mode quality, and a compact folding case.
-
-Beats Studio Pro is a mainstream alternative for buyers who want a more style-forward headphone with broad consumer appeal. Beats may be enough if you want simple wireless listening and do not need Bose's most advanced ANC behavior. The QuietComfort Ultra is the more specialized tool for travelers, commuters, and people who spend hours in noisy offices.
+- **Versus [Sony WH-1000XM5](/articles/sony_wh1000xm5) ($349):** Sony delivers 6 hours longer ANC battery (30h vs. 24h), LDAC hi-res audio on Android, passive 3.5mm wired fallback, deeper 5-band EQ, and slightly sharper windy-street mics. Bose wins on compact inward folding, a hard-shell case, deeper low-pressure ear-cup comfort, and customizable Wind Block / Immersive Audio.
+- **Versus [Apple AirPods Max](/articles/apple_airpods_max) ($549):** AirPods Max win on aluminum craftsmanship, Transparency realism, USB-C lossless wired audio (2024 model), and seamless Apple switching, while Bose is 131 grams lighter, folds compactly, works seamlessly across Android and Windows via multipoint, and costs significantly less.
+- **Versus [Sennheiser Momentum 4 Wireless](/articles/sennheiser_momentum_4_wireless) ($279):** Sennheiser more than doubles battery life (60h vs. 24h), adds USB-C digital audio, and offers a wider audiophile soundstage, while Bose beats Sennheiser decisively on ANC silence, lighter 254g weight, and compact folding.
+- **Versus [Beats Studio Pro](/articles/beats_studio_pro) ($349 MSRP, often ~$199):** Beats brings USB-C lossless audio and Apple/Google Find My at lower sale prices, while Bose delivers vastly superior ANC, roomier comfort, wear detection, and true two-device Bluetooth multipoint.
 
 ## Who should buy the Bose QuietComfort Ultra Headphones?
 
-Buy the Bose QuietComfort Ultra if active noise cancellation is your first, second, and third priority. They are especially strong for frequent flyers, train commuters, open-office workers, students in noisy spaces, and remote workers who need reliable calls. The 6-mic beamforming array, CustomTune calibration, Aware Mode, and 254g weight all support that use case.
+**Buy the Bose QuietComfort Ultra if:**
+- Maximum, low-pressure noise cancellation and plush 254g all-day comfort on flights, trains, and open offices are your top priorities.
+- You want a truly compact-folding travel headphone in a protective hard-shell case with customizable Wind Block and ActiveSense Aware Mode.
+- You switch between a smartphone and laptop daily via Bluetooth 5.3 multipoint (plus aptX Adaptive on compatible Android phones).
 
-They are also a strong choice for Android users who can take advantage of aptX Adaptive, as long as LDAC is not required. They make sense for people who want a premium foldable headphone with USB-C, Qi wireless charging, IPX4 resistance, and multipoint for 2 devices. They are not only for travel, but travel is where the design feels most coherent.
-
-Do not buy them if you need the longest battery life in the category. 24 hours is fine, but 30-hour and 60-hour competitors exist. Do not buy them if LDAC is mandatory. Do not buy them if you expect Immersive Audio to be latency-free for every video source. And do not buy them if a lower-cost headphone with decent ANC would already satisfy your needs.
+**Skip the Bose QuietComfort Ultra if:**
+- You want 30-to-60-hour battery life or passive dead-battery 3.5mm listening — choose the [Sony WH-1000XM5](/articles/sony_wh1000xm5) or [Sennheiser Momentum 4 Wireless](/articles/sennheiser_momentum_4_wireless).
+- You need LDAC, USB-C digital lossless audio, or deep parametric EQ.
+- You need sweat or rain protection for gym workouts — the QC Ultra Headphones carry no IP water-resistance rating.
 
 ## Verdict: the ANC-first flagship to beat for comfort and quiet
 
-The Bose QuietComfort Ultra Headphones are not the battery champion, the LDAC choice, or the cheapest premium ANC headphone. They suit buyers who want personalized noise cancellation, low-fatigue comfort, strong transparency, call performance, and a folding design for travel. The 35mm drivers sound polished, the 24-hour battery is acceptable, the 15 min quick charge is useful, and the 254g weight helps them stay wearable.
-
-At 299 USD, the value depends on your priorities. If you want maximum battery endurance, Sennheiser deserves a look. If LDAC and 30-hour ANC runtime matter more, Sony is a better match. If Apple ecosystem integration is the whole point, AirPods Max remain distinct. But if your day is shaped by airplanes, transit, shared offices, and calls, the QuietComfort Ultra is one of the most convincing ANC headphones available.
+The Bose QuietComfort Ultra Headphones aren't the endurance champion or the wired-audiophile pick, and their 24-hour battery (18 hours with Immersive Audio) plus powered-only 2.5mm cable are real trade-offs. Yet for frequent flyers, commuters, and shared-office workers, their combination of CustomTune noise cancellation, featherweight 254-gram comfort, compact folding hard case, and smooth multipoint makes them one of the easiest flagship ANC headphones to live with every day.
 
 ## FAQ
 
 **Q: Should iPhone owners pay extra for aptX Adaptive?**
-A: No. iPhone users should assume AAC or SBC, not aptX Adaptive. Buy the QuietComfort Ultra for Bose's ANC, comfort, calls, and folding design rather than for an Android-focused codec advantage.
+A: No. iPhones use AAC, not aptX Adaptive. Buy the QuietComfort Ultra on iOS for Bose's top-tier ANC, lightweight folding comfort, and multipoint rather than Android-only Snapdragon Sound codecs.
 
-**Q: Is 24 hours of battery enough for long travel?**
-A: It is enough for most flights and daily commuting, but not for people who want to charge once and forget for a week. Battery-first buyers should compare Sony and Sennheiser before choosing Bose.
+**Q: How long does the battery really last on the Bose QuietComfort Ultra?**
+A: Up to **24 hours** with standard ANC (Quiet or Aware Mode), or up to **18 hours** when Immersive Audio is turned on. A 15-minute USB-C quick charge adds about 2.5 hours.
 
-**Q: Is Qi wireless charging a major reason to buy them?**
-A: Treat Qi wireless as a convenience, not the core reason to choose the headphones. USB-C is still the straightforward charging fallback, and the protective case should not be mistaken for a battery case.
+**Q: Do the Bose QuietComfort Ultra Headphones support wireless (Qi) charging or USB-C audio?**
+A: No. Charging is **USB-C only** (no Qi wireless charging), and the USB-C port does not carry digital audio. Wired listening uses the included 2.5mm-to-3.5mm analog cable.
+
+**Q: Do the Bose QuietComfort Ultra work wired if the battery runs out?**
+A: No. Unlike the older [Bose QuietComfort 45](/articles/bose_quietcomfort_45) or [Sony WH-1000XM5](/articles/sony_wh1000xm5), the QuietComfort Ultra require battery power even when connected via the 2.5mm-to-3.5mm cable.
+
+**Q: Are the QuietComfort Ultra Headphones waterproof or safe for the gym?**
+A: No. The over-ear QuietComfort Ultra Headphones carry **no official IP water or sweat resistance rating** (do not confuse them with the IPX4 QuietComfort Ultra Earbuds). Avoid heavy rain and sweaty workouts.
 
 **Q: Will glasses hurt ANC performance?**
-A: They can. Glasses may change the ear-cup seal, and CustomTune may need to recalibrate when the fit changes. Try the headphones with your everyday frames if ANC is the deciding feature.
-
-**Q: Are the QuietComfort Ultra safe for workouts or rain?**
-A: IPX4 helps with light splashes and sweat, but these are not waterproof sport headphones. Avoid submersion, heavy rain, and sweaty abuse if longevity matters.
+A: Thick glasses arms can slightly break any over-ear pad seal, though Bose's plush cushions and CustomTune calibration adapt better than stiffer rivals. Reseating the cups lets CustomTune recalibrate.
 
 **Q: Is Immersive Audio good for gaming or video editing?**
-A: It is better treated as an entertainment effect. Because it can add latency and use more battery, timing-sensitive gaming, editing, or video work is safer in standard listening modes.
+A: Not ideal. Immersive Audio is great for music and casual movies, but its extra processing trims battery to ~18 hours and can introduce slight audio-video delay. Turn it off for gaming or editing.
 
-**Q: Do I need the Bose app to get the best experience?**
-A: Plan on using the app for setup, modes, updates, and personalization. If you dislike companion apps, you may not enjoy how much of the premium behavior depends on configuration.
+**Q: Can you turn ANC completely off on the Bose QuietComfort Ultra?**
+A: You cannot switch ANC circuitry fully off over Bluetooth, though you can create a custom mode in the Bose app with the noise-cancellation slider set to zero (minimum) or use Aware Mode.
 
-**Q: Who should not buy the Bose QuietComfort Ultra?**
-A: Skip them if LDAC is mandatory, if you need class-leading battery life, if you want the cheapest decent ANC, or if you mostly listen in quiet rooms where noise cancellation is not worth the premium.
-
-**Q: Are they a better travel pick than AirPods Max?**
-A: For mixed-device travelers, often yes: the Bose are lighter at 254g and fold into a case. Apple-first households may still prefer AirPods Max for ecosystem integration.
+**Q: Should I buy the Bose QC Ultra or Sony WH-1000XM5?**
+A: Choose the Bose QuietComfort Ultra for compact inward folding, a hard-shell travel case, slightly plusher crown comfort, and customizable Wind Block. Choose the [Sony WH-1000XM5](/articles/sony_wh1000xm5) for 30-hour battery life, LDAC on Android, passive 3.5mm fallback, and cleaner windy-outdoor call microphones.

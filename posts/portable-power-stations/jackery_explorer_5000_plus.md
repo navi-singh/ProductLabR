@@ -105,11 +105,7 @@ join a single system.
 
 ![Jackery Explorer 5000 Plus](/images/posts/portable-power-stations/jackery_explorer_5000_plus/jackery_explorer_5000_plus_angle4.webp)
 
-*Jackery (Manufacturer product image)*
-
 ![Jackery Explorer 5000 Plus](/images/posts/portable-power-stations/jackery_explorer_5000_plus/jackery_explorer_5000_plus_angle2.webp)
-
-*Jackery (Manufacturer product image)*
 
 The chemistry is LiFePO4. Lithium iron
 phosphate trades a little energy density for thermal stability and longevity, and in a
@@ -141,11 +137,7 @@ household's simultaneous load.
 
 ![Jackery Explorer 5000 Plus](/images/posts/portable-power-stations/jackery_explorer_5000_plus/jackery_explorer_5000_plus_angle5.webp)
 
-*Jackery (Manufacturer product image)*
-
 ![Jackery Explorer 5000 Plus](/images/posts/portable-power-stations/jackery_explorer_5000_plus/jackery_explorer_5000_plus_angle3.webp)
-
-*Jackery (Manufacturer product image)*
 
 Jackery rates a full 0-100% recharge at 1.7 hours,
 with five ways to charge overall. Solar is a real strength

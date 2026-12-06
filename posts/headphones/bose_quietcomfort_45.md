@@ -2,6 +2,8 @@
 title: "Bose QuietComfort 45: The Comfort Champion Returns"
 subtitle: "Bose's legendary QC series gets a modern update with USB-C charging, improved sound, and the plush long-wear comfort that the brand has built its reputation on"
 date: "2021-11-21"
+lastReviewed: "2026-12-06"
+evidenceLevel: "independent-source-synthesis"
 category: "headphones"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."
@@ -9,43 +11,59 @@ authorBio: "The Verdict Hound editorial team covers consumer products and buying
 specs:
   Driver Size: "40mm dynamic drivers"
   Frequency Response: "20 Hz – 20,000 Hz"
-  ANC Technology: "11-level adjustable noise cancellation with Aware Mode"
-  Microphones: "6 total (3 per ear cup: 2 external + 1 internal for ANC and voice)"
+  ANC Technology: "Quiet Mode (full ANC) and Aware Mode (transparency); no off mode"
+  Microphones: "6 total (4 for ANC + beamforming voice pickup)"
   Codecs Supported: "AAC, SBC"
   Bluetooth Version: "5.1"
   Bluetooth Range: "Up to 9 meters"
-  Battery Life (ANC On): "24 hours"
-  Battery Life (ANC Off): "24 hours"
+  Battery Life (ANC On): "Up to 24 hours (ANC always on when powered)"
   Quick Charge: "15 minutes → 3 hours playback"
-  Charging: "USB-C"
+  Charging: "USB-C (plus 2.5mm-to-3.5mm analog cable)"
   Multipoint: "Yes (2 devices)"
   Weight: "238g"
-  Foldable: "Yes (flat-fold for travel)"
+  Foldable: "Yes (compact inward fold)"
   Carry Case: "Hard-shell zippered case (included)"
   Ear Cushion Material: "Protein leather over memory foam"
-  Headband: "Stainless steel with synthetic leather wrap"
+  Headband: "Glass-filled nylon with cushioned synthetic leather wrap"
   Water Resistance: "Not rated"
-  Voice Assistants: "Google Assistant, Amazon Alexa, Siri"
-  Aware Mode: "Yes (pass-through with adjustable transparency)"
-  Colors: "White Smoke, Triple Black, Cypress Green, Limited Edition colors"
+  Voice Assistants: "Google Assistant, Amazon Alexa, Siri (native device)"
+  Aware Mode: "Yes (one-button pass-through)"
+  Colors: "White Smoke, Triple Black, Midnight Blue, Eclipse Grey"
 
 pros:
-  - "Unmatched long-wear comfort — lightweight 238g frame with Bose's signature plush ear cushions and minimal clamping force remain class-leading"
-  - "ANC quality is excellent, ranking among the top three for low-frequency noise attenuation in the over-ear category"
-  - "Hard-shell carry case provides better travel protection than soft cases included with Sony or Apple competitors"
-  - "24-hour battery life with ANC active holds up consistently in real-world use"
-  - "Foldable flat design packs efficiently in the hard case — significantly more travel-friendly than the Sony XM5"
-  - "Multipoint Bluetooth pairing allows simultaneous connection to two devices without manual switching"
-  - "Simple, intuitive physical button controls — no accidental triggers from touch sensitivity issues"
+  - "Unmatched long-wear comfort — lightweight 238g frame with deep ear cups and gentle clamping force remain class-leading"
+  - "Strong, reliable ANC cancels airplane drone, transit rumble, and office HVAC without noticeable cabin pressure"
+  - "Compact folding hinges and rigid zippered carry case pack far better than the Sony WH-1000XM5"
+  - "Dependable ~24-hour battery life with USB-C charging and passive 2.5mm-to-3.5mm wired fallback"
+  - "Simple, tactile physical button controls eliminate accidental swipe triggers"
+  - "Multipoint Bluetooth pairs to two devices simultaneously for easy phone-and-laptop switching"
+  - "Frequently discounted well below newer flagships while delivering the classic QuietComfort fit"
 
 cons:
-  - "AAC and SBC codecs only — no LDAC or aptX support limits audio ceiling compared to the Sony WH-1000XM5"
-  - "Sound signature is slightly bass-forward out of the box; EQ adjustment requires the Bose Music app"
-  - "Aware (Transparency) Mode is functional but does not match the naturalness of Apple AirPods Max or Sony's Ambient Mode"
-  - "No wear detection sensor — music continues playing when headphones are placed around your neck"
-  - "Bose Music app is functional but less feature-rich than Sony's Headphones Connect for EQ and personalization"
-  - "Ear cushions use protein leather rather than breathable mesh, which can cause warmth on extended sessions"
-  - "Slightly older Bluetooth 5.1 vs 5.2 or 5.3 on newer competitors"
+  - "Only two listening modes (Quiet and Aware) — ANC cannot be fully turned off wirelessly, and wind noise is noticeable outdoors"
+  - "AAC and SBC codecs only — no LDAC or aptX support limits wireless hi-res listening on Android"
+  - "Aware Mode sounds slightly processed compared with Apple AirPods Max or Bose QuietComfort Ultra"
+  - "No wear detection sensor — playback continues when you place the headphones around your neck"
+  - "Bose Music app EQ is limited to a basic 3-band slider (Bass, Mid, Treble)"
+  - "24-hour battery trails Sony (30h), Beats (40h ANC off), and Sennheiser Momentum 4 (60h)"
+  - "No USB-C digital audio — wired listening relies on the included 2.5mm-to-3.5mm cable"
+
+bestFor:
+  - "Long-haul flyers and all-day desk wearers who rank lightweight comfort and deep ear cups above everything else"
+  - "Buyers who strongly prefer physical buttons and a compact-folding hard case over touch gestures"
+  - "iPhone and laptop listeners looking for proven Bose ANC at a lower price than the QuietComfort Ultra"
+
+skipIf:
+  - "You walk outdoors in windy weather often — the QC45 lacks a dedicated wind-block mode and cannot switch ANC fully off"
+  - "You are an Android listener who wants LDAC or aptX Adaptive wireless audio and deep parametric EQ"
+  - "You want 30–60 hours of battery life, wear-detection auto-pause, or head-tracked spatial audio"
+
+keyStrength: "Featherweight 238g all-day comfort, compact folding case, and simple physical buttons with proven Bose ANC"
+mainTradeoff: "No ANC-off or wind-block toggle, basic 3-band EQ, and AAC/SBC-only Bluetooth codecs"
+testedAgainst:
+  - "bose_qc_ultra_headphones"
+  - "sony_wh1000xm4"
+  - "sony_wh1000xm5"
 
 price: "$279"
 retailerLinks:
@@ -65,79 +83,144 @@ ratingBreakdown:
       score: 9.4
     - name: "Value"
       score: 7.9
+image: "/images/posts/headphones/bose_quietcomfort_45/bose_quietcomfort_45_main.webp"
+productImage: "/images/posts/headphones/bose_quietcomfort_45/bose_quietcomfort_45_main.webp"
+imageCredit: "Bose"
+imageSource: "Bose product page"
+imageLicense: "Manufacturer product image"
+imageAlt: "Bose QuietComfort 45 over-ear headphones in Triple Black studio angle"
+gallery:
+  - src: "/images/posts/headphones/bose_quietcomfort_45/bose_quietcomfort_45_angle2.webp"
+    credit: "Bose"
+    source: "Bose product page"
+    license: "Manufacturer product image"
+    alt: "Listener wearing Bose QuietComfort 45 wireless headphones in White Smoke outdoors in a city"
+  - src: "/images/posts/headphones/bose_quietcomfort_45/bose_quietcomfort_45_angle3.webp"
+    credit: "Bose"
+    source: "Bose product page"
+    license: "Manufacturer product image"
+    alt: "Bose QuietComfort 45 headphones laid flat beside the zippered carry case, USB-C cable, and audio cable"
 ---
 
 ## Overview: the comfort benchmark, still a smart buy
 
-Bose invented the consumer noise-cancelling headphone category. The QuietComfort series, which dates to the early 2000s, has been the preferred companion of business travelers and open-office workers for two decades. Released in 2021, the QuietComfort 45 adds USB-C charging, improved drivers, and a refreshed app while keeping the fit and comfort associated with earlier QC models.
+Bose helped define the consumer noise-cancelling headphone category, and the QuietComfort series has been a staple for business travelers and open-office workers for more than two decades. Released in 2021, the QuietComfort 45 modernized the beloved QC35 II formula with USB-C charging, an Aware transparency mode, stronger ANC, and Bluetooth 5.1 while preserving the featherweight fit that fans expect.
 
-Compared with newer models such as the Sony WH-1000XM5 and Bose QuietComfort Ultra, the QC45 stands out for comfort, ANC, price, and straightforward controls. At $279 (frequently on sale for $229 or less), it can be a strong value in the premium ANC tier.
+![Listener wearing Bose QuietComfort 45 wireless headphones in White Smoke outdoors in a city](/images/posts/headphones/bose_quietcomfort_45/bose_quietcomfort_45_angle2.webp)
 
-Our verdict draws on our analysis of Bose's published specifications, third-party measurements, and owner reports, and we judge the QC45 for travel, commuting, and office use against rivals like the Sony XM5 and Apple AirPods Max.
+Even alongside newer flagships like the [Bose QuietComfort Ultra](/articles/bose_qc_ultra_headphones) and [Sony WH-1000XM5](/articles/sony_wh1000xm5), the QC45 holds a clear niche: unmatched long-session comfort, straightforward physical controls, a compact-folding hard case, and street pricing around $229–$279 (note that Bose's newer 2023 QuietComfort model largely succeeded the QC45 with added wind-block and custom ANC modes, so the QC45 is most compelling when priced noticeably below it).
 
----
-
-## Sound quality: warm, easy, and codec-limited
-
-The QC45's sound signature is warm and full-bodied, a characteristic Bose house sound. Bass is present and forward in the mix without overwhelming the mid-range; vocals sit clearly in the center of the image; treble is smooth and forgiving without significant detail retrieval above 10 kHz.
-
-This tuning serves pop, R&B, electronic, and lo-fi listening extremely well. It is less ideal for classical, jazz, or acoustic genres where transient accuracy, air, and separation matter more. The EQ sliders in the Bose Music app allow adjustment of low, mid, and high frequencies, and the difference between the stock profile and a flatter, more neutral setting is meaningful for critical listening.
-
-The absence of LDAC or aptX is the most significant technical limitation. At $279, competing with the Sony WH-1000XM5 ($349) means accepting that the XM5 delivers substantially better codec performance with LDAC-capable Android devices. For iPhone users on Apple Music, where AAC 256 kbps is the delivery format, the gap is narrower and less practically meaningful.
+Our verdict draws on Bose's published specifications, independent lab measurements, and long-term owner reports across air travel, commuting, and office use.
 
 ---
 
-## Noise cancellation: excellent, a step behind the XM5 down low
+## Sound quality: lively, clear, and codec-limited
 
-The QC45's ANC system uses six microphones across the two ear cups in a feedforward/feedback configuration that delivers excellent attenuation of the low-to-mid frequency noise sources that matter most in travel and work environments. In third-party measurements, the QC45 consistently achieves approximately 22–25 dB of average attenuation across 50 Hz to 1 kHz. It trails the Sony XM5 by a few decibels at the low end but matches or exceeds it at mid-range frequencies.
+The QC45's 40mm drivers deliver a clean, slightly bright V-shaped signature. Bass has satisfying punch without muddying the midrange, vocals sit clearly forward, and upper treble has extra crispness that makes acoustic details and podcasts easy to follow. On already bright pop or rock recordings at high volume, that upper-treble lift can sound slightly sharp out of the box.
 
-On commuter trains, engine rumble and passenger noise fall to comfortable background levels. In open offices, HVAC noise and keyboard clatter become largely inaudible. On aircraft, the QC45 attenuates cabin roar less than the XM5, but enough for music playback to feel private and quiet.
+Fortunately, Bose added a **3-band equalizer (Bass, Mid, Treble)** to the Bose Music app via firmware update, which makes it easy to pull treble down a notch or warm up the low end. It is far simpler than Sony's 5-band EQ or Soundcore's 8-band EQ, but it solves the QC45's stock brightness effectively.
 
-Aware Mode passes through environmental sound for situational awareness. It works adequately for understanding announcements and holding brief conversations, but the processing produces a slight telephonic quality that the Apple AirPods Max's Transparency mode avoids. For users who switch frequently between ANC and awareness modes, the XM5 or AirPods Max deliver more natural transparency.
+The biggest audio ceiling is codec support: the QC45 supports **AAC and SBC only**, with no LDAC or aptX. For iPhone, iPad, and Mac users listening to Apple Music or Spotify over AAC, that limitation rarely matters in practice. Android audiophiles who subscribe to lossless tiers and want LDAC or aptX Adaptive will get more wireless fidelity from the [Sony WH-1000XM4](/articles/sony_wh1000xm4) or [Sennheiser Momentum 4 Wireless](/articles/sennheiser_momentum_4_wireless).
+
+---
+
+## Noise cancellation: strong quiet, two simple modes
+
+The QC45 uses six microphones in a feedforward/feedback array to deliver roughly 22 to 25 dB of broadband attenuation across 50 Hz to 1 kHz. It handles airplane cabin drone, commuter rail rumble, and office HVAC effortlessly, sitting within striking distance of the [Sony WH-1000XM5](/articles/sony_wh1000xm5) while maintaining Bose's famously low "cabin pressure" sensation.
+
+The main caveat is mode flexibility. Unlike the older Bose NC 700 or the newer [Bose QuietComfort Ultra](/articles/bose_qc_ultra_headphones), the QC45 only offers **two modes**: **Quiet Mode** (full ANC) and **Aware Mode** (transparency). You cannot adjust ANC intensity across levels, you cannot turn ANC completely off while listening wirelessly, and there is no dedicated wind-block toggle — meaning brisk outdoor gusts can produce noticeable microphone rustle on windy walks.
+
+Aware Mode passes outside sound through with a single tap of the left-cup button. It works reliably for gate announcements and quick conversations, though voices sound slightly more processed than on the [Apple AirPods Max](/articles/apple_airpods_max).
 
 ---
 
 ## Comfort and design: the QC45's undisputed strength
 
-The QC45 weighs 238 grams, the lightest headphone in this comparison group. Its gentle clamping force and padded memory foam ear cushions make it a leader for comfort. It can be worn for four, five, or six hours without the headache, ear fatigue, or neck strain that heavier headphones produce.
+At **238 grams**, the QC45 is the lightest over-ear ANC headphone in its peer group. Its gentle clamping force, plush protein-leather memory foam ear cushions, and spacious oval ear-cup interiors prevent your ears from pressing against the driver scrim. For six-hour flights or full eight-hour workdays, few headphones cause less crown pressure or jaw fatigue.
 
-The ear cushions use protein leather over memory foam in an oval shape that accommodates a wide range of ear sizes without contact pressure. The headband distributes weight evenly, and the hinged ear cup mechanism allows the cups to rotate and tilt to conform to any head shape. The QC45 fit reflects Bose's decades of refinement and is immediately comfortable for virtually every user.
+![Bose QuietComfort 45 headphones laid flat beside the zippered carry case, USB-C cable, and audio cable](/images/posts/headphones/bose_quietcomfort_45/bose_quietcomfort_45_angle3.webp)
 
-The folding flat design is a practical advantage over the Sony XM5. The QC45 folds into its included hard-shell case, which offers better protection than the XM5's soft pouch for bags and travel. This matters to frequent flyers who want to protect their gear.
+The glass-filled nylon frame keeps weight low and resists creaks, and replacement ear cushions are widely available and quick to swap when the original pads eventually wear down. Like the Sony WH-1000XM4, the QC45 folds inward into a genuinely compact, protective **hard-shell zippered case** that slips cleanly into a backpack without taking up half your bag.
 
-Physical buttons handle volume, playback, and ANC mode switching. The design is less modern than competitors' touch surfaces, but it avoids accidental triggers from hair, glasses, winter hats, or adjusting the cups by hand.
-
----
-
-## Features and connectivity: simple, with a few gaps
-
-The Bose Music app provides EQ adjustment, Aware Mode sensitivity control, and firmware updates. It is functional and stable, if less feature-rich than Sony's Headphones Connect, which offers parametric EQ, adaptive sound control, and more granular ANC customization.
-
-Multipoint Bluetooth allows simultaneous pairing to two devices, switching automatically between a laptop and phone. Voice assistants including Google Assistant, Amazon Alexa, and Siri are accessible via a dedicated button hold. There is no wear detection or automatic pause when headphones are removed, a minor omission that more expensive headphones address.
+Physical buttons handle every control: a sliding power/pairing switch and volume/multifunction buttons on the right cup, plus a dedicated Quiet/Aware toggle on the left cup. They are effortless to find by touch with gloves on and never trigger accidentally from hair or glasses.
 
 ---
 
-## Battery life: 24 hours, no ANC penalty
+## Call quality and microphones
 
-Bose rates the QC45 at 24 hours with ANC active, which remains strong performance for the category. Battery life does not degrade meaningfully with ANC enabled versus disabled, which simplifies usage without requiring ANC management to preserve charge.
-
-The 15-minute quick charge providing three hours of playback is less impressive than the Sony XM5's 3-minute charge for 3 hours, but it remains functional for hurried departures. A full charge from empty takes approximately 2.5 hours via USB-C.
+The QC45 uses four of its six microphones for voice pickup with Bose's noise-rejection algorithm. In quiet offices and moderately busy indoor spaces, voices come through clearly and intelligibly for work calls. Outdoors in strong wind or next to heavy street traffic, however, the mics pick up more ambient hiss and sound slightly thinner than the newer [Sony WH-1000XM5](/articles/sony_wh1000xm5) or [Bose QuietComfort Ultra](/articles/bose_qc_ultra_headphones).
 
 ---
 
-## Who should buy the QC45?
+## Features, wired listening, and battery life
 
-- **Travelers and commuters who prioritize all-day wearing comfort** above any other attribute
-- **Users who want excellent ANC without the Sony XM5 premium.** The QC45 frequently sells for $229 on sale, creating exceptional value.
-- **iPhone and laptop users** who rely on AAC and do not need LDAC
-- **Users who want physical buttons** rather than touch controls that trigger accidentally
-- **Frequent flyers** who pack headphones in checked bags or backpacks and need the hard case protection
+Bose rates the QC45 at **up to 24 hours** per charge via USB-C, and independent runs reliably hit 22 to 25 hours. Because ANC stays active whenever the headphones are powered on, you do not have to juggle modes to predict battery life. A 15-minute quick charge yields roughly 3 hours of listening, and a full charge takes about 2.5 hours.
 
-Not the best choice for Android audiophiles seeking hi-res wireless audio, users who want the most natural transparency mode, or buyers who need automatic wear detection.
+Bluetooth 5.1 supports **multipoint pairing** to two devices simultaneously, making it easy to take a phone call while working on a laptop. There is **no wear detection** (music keeps playing when you lift the headphones off your head) and no spatial audio head-tracking.
+
+For flights and low-latency wired use, Bose includes a **2.5mm-to-3.5mm analog audio cable**. It works both powered on (with ANC active) and passively when the battery is completely dead — a huge safety net on long-haul trips. Note that USB-C is strictly for charging and does not pass digital audio, and the built-in microphones are inactive when using the included 2.5mm-to-3.5mm cable (which has no inline mic).
+
+---
+
+## How it compares to key alternatives
+
+- **Versus [Bose QuietComfort Ultra](/articles/bose_qc_ultra_headphones) ($429):** The QC Ultra adds stronger ANC, customizable wind-block modes, aptX Adaptive, head-tracked Immersive Audio, wear detection, and more refined build materials — at roughly $150 more. The QC45 keeps nearly identical all-day comfort and physical button simplicity for far less money.
+- **Versus [Sony WH-1000XM4](/articles/sony_wh1000xm4) ($248):** Both fold compactly into hard cases and include 3.5mm cables. The XM4 wins on battery life (30 vs. 24 hours), LDAC support on Android, wear detection, and 5-band EQ; the QC45 wins on lighter weight (238g vs. 254g), deeper ear cups, and tactile physical buttons.
+- **Versus [Sony WH-1000XM5](/articles/sony_wh1000xm5) ($349):** The XM5 delivers stronger voice ANC, significantly better outdoor call microphones, LDAC, and 30-hour battery life, but costs more and does not fold compactly.
+- **Versus [Sennheiser Momentum 4 Wireless](/articles/sennheiser_momentum_4_wireless) ($279):** The Momentum 4 offers 60-hour battery life, aptX Adaptive, USB-C audio, and wider audiophile sound, while the QC45 is 55 grams lighter, folds smaller, and cancels low-frequency drone more effectively.
+
+---
+
+## Who should buy it (and who should skip it)
+
+**Buy the Bose QuietComfort 45 if:**
+- All-day wearing comfort (238g, deep ear cups, gentle clamp) is your single highest priority for flights or desk work.
+- You want dependable, low-pressure ANC with physical buttons and a compact-folding hard case.
+- You mostly listen on iPhone, iPad, or laptop over AAC and find the QC45 discounted around $229–$250.
+
+**Skip the Bose QuietComfort 45 if:**
+- You frequently walk or commute in windy weather — without a wind-block mode or ANC-off option, wind rustle can get irritating.
+- You want LDAC or aptX Adaptive wireless audio, wear-detection auto-pause, or 30–60 hours of battery life — look at the [Sony WH-1000XM4](/articles/sony_wh1000xm4) or [Sennheiser Momentum 4 Wireless](/articles/sennheiser_momentum_4_wireless).
+- You see the newer Bose QuietComfort (2023) at the same price, as it adds adjustable ANC modes and wind-block on the same comfortable frame.
 
 ---
 
 ## Verdict: the most livable ANC headphone for long days
 
-The Bose QuietComfort 45 combines comfort, ANC, sound quality, and portability at a competitive price. For listeners who wear headphones through six-hour travel days, the QC45 remains a practical ANC recommendation. The Sony XM5 is technically superior, but the QC45 is easier to live with over long stretches.
+The Bose QuietComfort 45 remains a benchmark for straightforward comfort and travel practicality. Its 238-gram frame, plush ear cups, tactile physical buttons, compact folding hard case, and reliable ANC make it effortless to wear for six hours straight. Its lack of an ANC-off/wind-block toggle, basic 3-band EQ, and AAC-only codec list show its age next to newer rivals — so buy it when discounted well below the [Bose QuietComfort Ultra](/articles/bose_qc_ultra_headphones), or choose the [Sony WH-1000XM4](/articles/sony_wh1000xm4) if you want longer battery life and LDAC.
 
+---
+
+## Frequently Asked Questions
+
+### Can you turn off noise cancellation on the Bose QuietComfort 45?
+
+No. Over Bluetooth, the QC45 only switches between **Quiet Mode** (full ANC) and **Aware Mode** (transparency). There is no true "ANC off" wireless mode, and there is no adjustable 10-level ANC slider.
+
+### Does the Bose QuietComfort 45 work wired if the battery dies?
+
+Yes. Plugging in the included 2.5mm-to-3.5mm cable lets you listen passively even when the battery is completely drained. If the headphones still have charge, you can switch them on while wired to keep ANC active.
+
+### Does the Bose QC45 support USB-C audio?
+
+No. The USB-C port is for charging only. Wired audio requires the 2.5mm-to-3.5mm analog cable.
+
+### How does the Bose QC45 compare to the Sony WH-1000XM4?
+
+The QC45 is lighter (238g vs. 254g), has deeper ear cups, and uses foolproof physical buttons. The [Sony WH-1000XM4](/articles/sony_wh1000xm4) lasts longer per charge (30 vs. 24 hours), adds wear detection, supports LDAC on Android, and lets you switch ANC off.
+
+### Are the Bose QuietComfort 45 good for windy outdoor walks?
+
+Not ideal. Because the QC45 cannot turn ANC off and lacks a Wind Block toggle, strong gusts hitting the external ANC microphones can create audible wind noise. Indoors, on trains, and on airplanes, they perform far better.
+
+### Does the Bose QC45 support multipoint Bluetooth?
+
+Yes. You can stay connected to two devices at once (such as a laptop and smartphone) and switch audio smoothly between them via Bluetooth 5.1.
+
+### Can you use the Bose QC45 microphone when wired to a PC or gaming controller?
+
+No. The included 2.5mm-to-3.5mm cable does not have an inline microphone, and the headphones' built-in Bluetooth mics are disabled in wired analog mode. For calls or gaming chat over a wire, you would need a compatible 2.5mm cable with an inline mic.
+
+### Are replacement ear pads available for the Bose QC45?
+
+Yes. Bose and third-party accessory makers sell replacement ear cushions that snap into place easily, letting you refresh worn protein-leather pads after a couple of years of heavy travel.

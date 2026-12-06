@@ -85,8 +85,6 @@ The Anker SOLIX S2000 is a 2,010Wh portable power station for buyers focused on 
 
 ![Anker SOLIX S2000 angled rear view with AC outlets and charging port](/images/posts/portable-power-stations/anker_solix_s2000/anker_solix_s2000_angle5.webp)
 
-*Anker product page (Manufacturer product image)*
-
 Low idle draw matters when the load cycles on and off, because a large battery can use a significant share of its stored energy just keeping the inverter awake. The limits are also clear: 400W solar input is restrained for a 2kWh station, the capacity is not expandable, and 1,500W continuous output is too low for the highest-demand household equipment.
 
 Anker announced the S-Series and S2000 on May 19, 2026. This review draws on Anker's published specifications and independent test results, not our own testing. The S2000 is a focused backup station rather than a universal generator replacement.
@@ -96,8 +94,6 @@ Anker announced the S-Series and S2000 on May 19, 2026. This review draws on Ank
 The S2000 measures 8.2 by 11.1 by 12.7 inches and weighs 35.7 pounds. Its upright shape takes less floor width than a broad horizontal station, useful beside a refrigerator, under a desk, or against a wall. The weight is manageable for moving from a closet to a car, though it is not a one-handed, carry-anywhere battery.
 
 ![Anker SOLIX S2000 three-quarter front view showing the tall body](/images/posts/portable-power-stations/anker_solix_s2000/anker_solix_s2000_angle2.webp)
-
-*Anker product page (Manufacturer product image)*
 
 Anker puts some AC outlets at the rear so cables can stay behind the unit, leaving the front available for phones and laptops. That arrangement suits a station that stays in one place as a fridge or office backup. It is less convenient when the S2000 is frequently moved outdoors and every connection needs to be visible from the front.
 
@@ -110,8 +106,6 @@ The five-year product warranty is useful for a battery expected to sit ready bet
 Anker rates the S2000 for 1,500W continuous AC output and 1,800W maximum bypass power. That covers many refrigerators, networking devices, lights, chargers, and smaller kitchen appliances when managed one at a time. It cannot run a microwave, kettle, space heater, and compressor simultaneously. The battery's 2,010Wh capacity determines duration; the inverter rating determines which loads can start and run.
 
 ![Anker SOLIX S2000 straight front view with display and outlets](/images/posts/portable-power-stations/anker_solix_s2000/anker_solix_s2000_angle3.webp)
-
-*Anker product page (Manufacturer product image)*
 
 The S2000 is rated for 6W active idle draw and 2W in standby. An independent tester independently reported about 6W with the AC inverter on and no load, and 2W with the inverter off. It reported 91% efficiency in its test; Anker separately reports 88% at a 100W output load. Different loads and methods can change efficiency, so these results are not directly interchangeable.
 
@@ -126,8 +120,6 @@ The UPS mode is rated at 10ms or less, which suits routers, monitors, desktop ac
 At the default 1,150W AC input, Anker rates a full recharge at about 2.3 hours under its laboratory conditions. The optional 1,600W UltraFast mode can help when a storm is approaching or grid power returns for only a short window, provided the owner enables it in the app and the circuit can support the input.
 
 ![Anker SOLIX S2000 rear side view showing fan grille and outlets](/images/posts/portable-power-stations/anker_solix_s2000/anker_solix_s2000_angle4.webp)
-
-*Anker product page (Manufacturer product image)*
 
 The 400W solar ceiling is the S2000's clearest weakness. A suitably sized panel can contribute useful daytime energy, but a 2,010Wh battery cannot be replenished quickly from a larger array. Anker rates it to recharge from solar during a typical day, though winter sun, shade, clouds, or a poorly angled panel can change the result.
 

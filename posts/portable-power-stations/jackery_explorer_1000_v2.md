@@ -99,8 +99,6 @@ At 23.8 lbs (10.8kg), the Explorer 1000 v2 is substantial for its capacity class
 
 ![Jackery Explorer 1000 v2](/images/posts/portable-power-stations/jackery_explorer_1000_v2/jackery_explorer_1000_v2_angle2.webp)
 
-*Jackery (Manufacturer product image)*
-
 The build favors durability over flash. The integrated handle is comfortable, though you'll feel the weight if you move it often. The LCD is basic next to premium rivals, but it shows the essentials clearly. Overall, this is a station that looks made for years of outdoor and emergency duty.
 
 ## Key features: proven parts, no gimmicks
@@ -108,8 +106,6 @@ The build favors durability over flash. The integrated handle is comfortable, th
 The Explorer 1000 v2 focuses on these core features:
 
 ![Jackery Explorer 1000 v2](/images/posts/portable-power-stations/jackery_explorer_1000_v2/jackery_explorer_1000_v2_angle3.webp)
-
-*Jackery (Manufacturer product image)*
 
 - **1,070Wh LiFePO4 Battery** – Industry-leading cycle life with 4,000+ cycles to 70% capacity
 - **1,500W Output (3,000W Surge)** – Higher power capability for demanding appliances and tools
@@ -126,8 +122,6 @@ The controls are clearly labeled, and the construction suits outdoor and emergen
 The 1,500W continuous output and 3,000W surge put appliances such as refrigerators, microwaves, power tools, and space heaters within reach. This output makes it a home-backup option for substantial loads.
 
 ![Jackery Explorer 1000 v2](/images/posts/portable-power-stations/jackery_explorer_1000_v2/jackery_explorer_1000_v2_angle4.webp)
-
-*Jackery (Manufacturer product image)*
 
 The surge headroom is what you need for starting motors and compressors in fridges and power tools. Pure sine wave output keeps sensitive electronics — laptops, medical devices, precision equipment — happy.
 
@@ -177,8 +171,6 @@ Goal Zero's Yeti 1000X brings similar capacity with app connectivity and modular
 The construction puts durability ahead of premium aesthetics. The housing is built to shrug off impacts, moisture, and temperature swings, and the internals are well protected from environmental stress. Jackery's quality control has earned it a reliability reputation across thousands of units.
 
 ![Jackery Explorer 1000 v2](/images/posts/portable-power-stations/jackery_explorer_1000_v2/jackery_explorer_1000_v2_angle5.webp)
-
-*Jackery (Manufacturer product image)*
 
 Ventilation and thermal management are designed to keep it running safely under sustained loads without thermal throttling — important when you need steady power for demanding jobs.
 

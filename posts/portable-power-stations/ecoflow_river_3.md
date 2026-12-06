@@ -86,8 +86,6 @@ The EcoFlow RIVER 3 is a compact device battery with an AC inverter, not a minia
 
 ![EcoFlow RIVER 3 rear side view with vent and handle](/images/posts/portable-power-stations/ecoflow_river_3/ecoflow_river_3_angle3.webp)
 
-*EcoFlow product page (Manufacturer product image)*
-
 EcoFlow announced the RIVER 3 Series on September 3, 2024, and put the RIVER 3 on sale from September 10, 2024. In 2026, that makes it an older entry-level model, but its small size and LiFePO4 chemistry still give it a clear use case.
 
 The RIVER 3 works best as a quick-to-recharge reserve for low-wattage essentials. The series uses EcoFlow's X-GaNPower technology, designed to extend runtime for appliances drawing under 100W. An independent tester measured 83% efficiency at a 273W load and a 58-minute full recharge once the unit was warmed to normal operating temperature. Those are good results for this class, while also showing the limits of a small station.
@@ -99,8 +97,6 @@ Our verdict draws on EcoFlow's published specifications and independent measurem
 At 7.4 pounds, the RIVER 3 is easy to move from a desk to a car, campsite or bedside table. That matters more than a dramatic output headline for a station intended to be carried often. The compact enclosure has two 120V AC outlets, two USB-A ports, one 100W USB-C port and a 12V car outlet, giving the unit enough variety for a laptop-and-phone kit without requiring a power strip.
 
 ![EcoFlow RIVER 3 rear view with integrated carry handle](/images/posts/portable-power-stations/ecoflow_river_3/ecoflow_river_3_angle4.webp)
-
-*EcoFlow product page (Manufacturer product image)*
 
 The 100W USB-C port is the most useful connector on the front panel. It can charge many laptops and tablets without spending energy through the inverter, which avoids some conversion loss and keeps the setup tidy. The AC outlets remain useful for a charger, lamp or small monitor, but the 300W inverter is the hard ceiling for continuous AC loads.
 
@@ -114,8 +110,6 @@ The RIVER 3 stores 245Wh, but the energy available to an AC appliance is lower a
 
 ![EcoFlow RIVER 3 straight front view with display and AC outlet](/images/posts/portable-power-stations/ecoflow_river_3/ecoflow_river_3_angle2.webp)
 
-*EcoFlow product page (Manufacturer product image)*
-
 The 300W inverter is enough for a laptop, monitor, router, camera chargers, lights and many small fans. It isn't enough for most kettles, hair dryers, induction cookers or power tools. EcoFlow rates X-Boost at up to 600W, but don't confuse that with a 600W clean-output inverter. X-Boost manages the load by reducing voltage so some higher-rated resistive appliances can operate at reduced power. A device may run, but not at the performance it gets from a wall outlet. Sensitive electronics should be kept on the normal 300W budget.
 
 Charging is the RIVER 3's strongest practical trait. The 320W AC input is rated for a full charge in under an hour. An independent tester's first run took about 80 minutes with the station cold, then 58 minutes once it had warmed up. That gap is worth remembering: charge time depends on conditions, and the fastest result is not a universal guarantee.
@@ -127,8 +121,6 @@ The 110W solar input is well matched to the battery. A compatible folding panel 
 The RIVER 3 makes sense when the load is intermittent or modest. It can keep a router online during a short outage, charge a laptop at a remote work site, run LED lighting at camp and provide a convenient outlet for camera or drone batteries. A CPAP user may also find the capacity useful, but runtime depends on the machine's pressure settings, humidifier, and whether the inverter or a direct DC connection is used. Confirm the expected draw before treating it as medical backup.
 
 ![EcoFlow RIVER 3 side view showing the carry handle](/images/posts/portable-power-stations/ecoflow_river_3/ecoflow_river_3_angle5.webp)
-
-*EcoFlow product page (Manufacturer product image)*
 
 Its weaknesses are just as clear. A 245Wh station cannot carry a refrigerator through a long outage, and a 300W inverter is not a realistic basis for electric cooking or heating. The 600W X-Boost figure makes the RIVER 3 look more capable on paper than it is in normal operation. Budget around 300W and treat X-Boost as a compatibility feature, not extra battery or extra clean power.
 
@@ -149,7 +141,6 @@ Buy the RIVER 3 if your normal loads are phones, a laptop, a router, lights, cha
 Skip it if you need to run heating elements, refrigeration for many hours, workshop tools or a large entertainment setup. Also skip it if a 600W headline is the reason you are interested. The real product is a 245Wh battery behind a 300W inverter, and that is still the number that should drive the purchase.
 
 ## Verdict: a good small station that knows its size
-
 
 The EcoFlow RIVER 3 is a good small power station because it does not need to pretend to be a large one. It is light, quick to recharge, sensibly equipped and built around LiFePO4 chemistry. The 83% independent efficiency result and sub-hour warm-condition recharge support its value for low-wattage loads.
 

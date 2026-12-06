@@ -88,8 +88,6 @@ A well-built 1kWh unit may be the right amount of battery for that job.
 
 ![Bluetti Elite 100 V2](/images/posts/portable-power-stations/bluetti_elite_100_v2/bluetti_elite_100_v2_angle4.webp)
 
-*BLUETTI (Manufacturer product image)*
-
 Bluetti's Elite 100 V2 fits that use case. It packs 1,024Wh of lithium iron phosphate, an
 1,800W continuous inverter with a 3,600W surge ceiling, and a $499 price. Bluetti rates
 the AC recharge at 0-80% in 45 minutes, and the pack is rated for more than 4,000 charge
@@ -111,8 +109,6 @@ an emergency, especially if someone other than the buyer needs to move it. Plent
 1kWh stations weigh more than 30 pounds, making them less convenient to reposition.
 
 ![Bluetti Elite 100 V2](/images/posts/portable-power-stations/bluetti_elite_100_v2/bluetti_elite_100_v2_angle2.webp)
-
-*BLUETTI (Manufacturer product image)*
 
 Bluetti rates the unit at around 30 decibels with loads under 600 watts. No independent lab
 has confirmed that yet, so we treat it as a rating, not a result. The direction is
@@ -143,8 +139,6 @@ loads or handle an electric kettle and a microwave together. At 1,024Wh and 1,80
 on one big appliance at a time.
 
 ![Bluetti Elite 100 V2](/images/posts/portable-power-stations/bluetti_elite_100_v2/bluetti_elite_100_v2_angle3.webp)
-
-*BLUETTI (Manufacturer product image)*
 
 Bluetti rates the AC recharge at 0-80% in 45 minutes and roughly 70 minutes to a full
 100%. If actual charging comes close, you can top it up during a lull between rolling
@@ -185,8 +179,6 @@ Unless you specifically want EcoFlow's ecosystem or its 2,200W X-Boost ceiling, 
 solar input.
 
 ![Bluetti Elite 100 V2](/images/posts/portable-power-stations/bluetti_elite_100_v2/bluetti_elite_100_v2_angle5.webp)
-
-*BLUETTI (Manufacturer product image)*
 
 **vs. EcoFlow DELTA 3 Classic ($419-$529, 1,024Wh).** This is the closer price fight. The
 DELTA 3 Classic can dip to $419 for the same 1,024Wh, undercutting the Bluetti at the bottom

@@ -94,8 +94,6 @@ in a car, camper, or hard case alongside the drone batteries it can charge.
 
 ![DJI Power 1000 Mini](/images/posts/portable-power-stations/dji_power_1000_mini/dji_power_1000_mini_angle5.jpg)
 
-*DJI (Manufacturer product image)*
-
 The Mini keeps the SDC port that fast-charges DJI's own drone batteries and trims
 the rest of the design around portability. For a pilot with a Mavic or an Air who
 travels light, that port can justify the purchase. Other buyers have to assess it
@@ -119,8 +117,6 @@ lightest 1kWh units on the market, and its footprint takes up little bench or tr
 space for its capacity.
 
 ![DJI Power 1000 Mini](/images/posts/portable-power-stations/dji_power_1000_mini/dji_power_1000_mini_angle2.jpg)
-
-*DJI (Manufacturer product image)*
 
 Two design touches stand out because rivals rarely bother with them. The first is a
 retractable USB-C cable built into the chassis, rated to deliver up to 100 watts on
@@ -181,8 +177,6 @@ significant limit for a company selling a full kilowatt-hour of storage.
 
 ![DJI Power 1000 Mini](/images/posts/portable-power-stations/dji_power_1000_mini/dji_power_1000_mini_angle3.jpg)
 
-*DJI (Manufacturer product image)*
-
 The Mini is also well suited to uninterruptible power. DJI's documentation
 puts the UPS switchover at 0.01 seconds — 10 milliseconds — which is quick enough
 that a desktop, a home router, a NAS, or a CPAP machine rides through a grid cut
@@ -224,8 +218,6 @@ suits a travel unit but rules out growing it into a larger backup. Buyers who
 expect their needs to expand should consider a modular platform.
 
 ![DJI Power 1000 Mini](/images/posts/portable-power-stations/dji_power_1000_mini/dji_power_1000_mini_angle4.jpg)
-
-*DJI (Manufacturer product image)*
 
 On the software side the Mini carries Wi-Fi on 802.11 b/g/n and Bluetooth 5.0, and
 connects to the DJI Home app for remote monitoring, firmware updates and charge-rate

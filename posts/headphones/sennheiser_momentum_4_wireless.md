@@ -1,45 +1,63 @@
 ---
 title: "Sennheiser Momentum 4 Wireless: 60 Hours of Audiophile Sound"
-subtitle: "Sennheiser's flagship wireless headphones deliver industry-leading 60-hour battery life paired with audiophile-grade acoustics and a refined folding design"
+subtitle: "Sennheiser's flagship wireless headphones deliver industry-leading 60-hour ANC battery life paired with audiophile-grade 42mm acoustics, aptX Adaptive, and USB-C digital audio"
 date: "2022-10-19"
+lastReviewed: "2026-12-06"
+evidenceLevel: "independent-source-synthesis"
 category: "headphones"
 author: "Verdict Hound Team"
 authorBio: "The Verdict Hound editorial team covers consumer products and buying guides."
 
 specs:
-  Driver Size: "42mm dynamic drivers"
+  Driver Size: "42mm dynamic transducers"
   Driver Type: "Dynamic, neodymium magnet"
   Frequency Response: "6 Hz – 22,000 Hz"
-  ANC Technology: "Adaptive ANC with 4 microphones"
-  Battery Life (ANC On): "60 hours"
-  Battery Life (ANC Off): "60 hours (always-on ANC)"
-  Quick Charge: "10 min → 5 hours playback"
-  Charging: "USB-C"
+  ANC Technology: "Adaptive Hybrid ANC (4 mics) + Anti-Wind & Transparency Mode"
+  Battery Life (ANC On): "Up to 60 hours"
+  Quick Charge: "5 min → 4 hours playback (10 min → 6 hours)"
+  Charging & Wired Audio: "USB-C (supports 24-bit/96kHz USB-C audio) + 2.5mm-to-3.5mm cable & airplane adapter"
   Bluetooth Version: "5.2"
   Codecs Supported: "aptX Adaptive, aptX, AAC, SBC"
   Weight: "293g"
   Multipoint: "Yes (2 devices)"
-  Tile Tracker: "Built-in"
-  Foldable: "Yes (compact flat-fold)"
-  Colors: "Denim, White, Black, Sandy White"
+  Wear Detection: "Yes (Smart Pause + Auto On/Off)"
+  Foldable: "No (swivels flat into hard-shell fabric case)"
+  Colors: "Black, White, Denim, Graphite, Copper"
   Price: "$279"
 
 pros:
-  - "60-hour ANC battery life is the best of any premium over-ear wireless headphone by a wide margin"
-  - "42mm drivers produce a wide, detailed soundstage with audiophile-grade resolution and tonal accuracy"
-  - "aptX Adaptive codec support delivers up to 24-bit/96kHz wireless audio on compatible devices"
-  - "Built-in Tile tracker means you never lose your headphones — a genuinely useful practical feature"
-  - "Compact folding design is more travel-friendly than the Sony XM5's flat-fold"
-  - "Sound Zones feature stores multiple EQ profiles tied to location for automatic switching"
-  - "Transparent Hearing mode is among the most natural-sounding in the category"
+  - "60-hour ANC battery life doubles the Sony WH-1000XM5 (30h) and more than doubles Bose QC Ultra (24h)"
+  - "42mm transducers deliver spacious, rich, audiophile-grade clarity with deep, controlled bass"
+  - "Supports aptX Adaptive (24-bit/96kHz), USB-C digital wired audio, AND a 2.5mm-to-3.5mm cable with airplane adapter"
+  - "Smart Control app offers a 5-band EQ, Sound Personalization, and GPS-based Sound Zones"
+  - "Natural-sounding Transparency Mode with adjustable passthrough slider"
+  - "Smart Pause wear detection, automatic power-on when picked up, and reliable Bluetooth 5.2 multipoint"
+  - "Protective zippered hard-shell fabric travel case included at a street price around $279"
 
 cons:
-  - "ANC performance is good but not class-leading — noticeably behind the Sony XM5 and Bose QC Ultra at low frequencies"
-  - "293g weight is heavier than Sony XM5 (250g) and Bose QC Ultra (254g)"
-  - "No LDAC support — Sony-ecosystem users who prefer LDAC over aptX will notice the omission"
-  - "Soundstage, while excellent for the price, is slightly narrower than open-back alternatives"
-  - "App is functional but less polished than Sony or Bose equivalents"
-  - "No wireless/Qi charging — USB-C only"
+  - "ANC performance is solid for travel but noticeably behind Sony WH-1000XM5 and Bose QuietComfort Ultra on voices and deep cabin drone"
+  - "Flat-fold-only design (cups swivel flat, do not fold inward) takes up similar bag space to the Sony WH-1000XM5"
+  - "293g weight and warm leatherette pads feel heavier than the 250g Sony XM5 or 238g Bose QC45"
+  - "No LDAC support (uses Qualcomm aptX Adaptive instead) and no Qi wireless charging"
+  - "Touch controls on the right ear cup can occasionally register unintended taps when adjusting fit"
+  - "No built-in Tile or Find My hardware tracker (removed after the older Momentum 3)"
+
+bestFor:
+  - "Music-first listeners who prioritize rich, spacious 42mm sound quality and 60-hour ANC battery above maximum silence"
+  - "Frequent travelers who hate packing charging cables and want both USB-C digital audio and a 3.5mm airplane cable"
+  - "Android and PC listeners who use Qualcomm aptX Adaptive (or USB-C wired audio) and want Sound Personalization EQ"
+
+skipIf:
+  - "Maximum noise cancellation on loud flights or chatty open offices is your #1 goal — choose Sony WH-1000XM5 or Bose QC Ultra"
+  - "You want compact inward-folding portability and featherweight (~240g) comfort — pick Sony WH-1000XM4 or Bose QC45"
+  - "You specifically want Sony's LDAC codec on Android or top-tier noisy-street call microphones"
+
+keyStrength: "Unrivaled 60-hour ANC battery life paired with lush, audiophile-tuned 42mm drivers and USB-C digital audio"
+mainTradeoff: "ANC trails Sony/Bose flagships, and the flat-folding 293g frame packs larger than folding rivals"
+testedAgainst:
+  - "sony_wh1000xm5"
+  - "bose_qc_ultra_headphones"
+  - "sony_wh1000xm4"
 
 price: "$279"
 retailerLinks:
@@ -88,83 +106,131 @@ gallery:
 
 ## Overview: the endurance champion that sounds the part
 
-Sennheiser has made headphones for professional and audiophile markets for decades. The Momentum 4 Wireless brings that experience to a consumer wireless model with 60 hours of battery life with ANC active. The Sony WH-1000XM5 is rated for 30 hours, the Bose QuietComfort Ultra for 24 hours, and the Anker Soundcore Space Q45 for 50 hours.
+Sennheiser has built studio and audiophile headphones for decades, and the **Momentum 4 Wireless** channels that pedigree into a mainstream ANC wireless headphone with one jaw-dropping headline spec: **up to 60 hours of battery life with ANC active**. That doubles the [Sony WH-1000XM5](/articles/sony_wh1000xm5) (30 hours), more than doubles the [Bose QuietComfort Ultra](/articles/bose_qc_ultra_headphones) (24 hours), and even edges out the budget endurance king [Anker Soundcore Space Q45](/articles/anker_soundcore_q45) (50 hours).
 
-Battery life is only part of the $279 case. The Momentum 4 Wireless pairs it with 42mm drivers that produce detailed sound and a wider presentation than the Sony XM5 in its default configuration. It also supports aptX Adaptive, includes a Tile tracker, and folds for storage.
+At street prices around $279 (down from its $349–$379 launch range), the Momentum 4 pairs that marathon battery with lush **42mm dynamic transducers**, **aptX Adaptive**, **USB-C digital audio**, a **2.5mm-to-3.5mm analog cable with an airplane adapter**, and a sturdy fabric hard-shell case.
 
-Independent battery testing logged 61.5 hours in a continuous playback rundown. This review draws on Sennheiser's published specifications, independent lab measurements, and sound and ANC comparisons with the Sony XM5 and Bose QC Ultra in transit, office, and travel settings.
-
-The Sennheiser Momentum 4 Wireless suits buyers who put sound quality and battery life first. Its ANC is good but not exceptional, and comfort is solid rather than class-leading. Sound quality is among the best available from a wireless over-ear headphone under $300.
+This review draws on Sennheiser's published specifications, independent lab measurements, and long-term owner reports. If music fidelity and weekly-rather-than-daily charging sit at the top of your list, few wireless headphones under $300 can touch it — provided you accept ANC that is good rather than class-leading.
 
 ---
 
-## Design and comfort: premium build, a little heavy
+## Design and comfort: understated build, flat-fold case
 
-The Momentum 4 Wireless is built to a premium specification. The headband combines a stainless steel slider mechanism with a cushioned synthetic leather band. The adjustment clicks into defined positions, and ear cup rotation is smooth, allowing the cups to conform to the angle of your head.
-
-The cups rotate to fit the head, and the band keeps the padding against the crown. The design is understated, but its adjustment hardware and cushioned surfaces feel sturdy.
+Sennheiser traded the retro metal sliders of the older Momentum 3 for a cleaner, fabric-wrapped headband with a silicone underside and smooth plastic ear cups. The build feels solid and understated, and deep memory-foam leatherette cushions surround the ears comfortably with a strong passive seal.
 
 ![Sennheiser Momentum 4 Wireless](/images/posts/headphones/sennheiser_momentum_4_wireless/sennheiser_momentum_4_wireless_angle2.webp)
 
-*Sennheiser (Manufacturer product image)*
+At **293 grams**, the Momentum 4 is roughly 40 to 55 grams heavier than the [Sony WH-1000XM5](/articles/sony_wh1000xm5) (250g) and [Bose QuietComfort 45](/articles/bose_quietcomfort_45) (238g). Weight spreads evenly across the crown, so two-to-three-hour listening sessions feel plush, though the snug synthetic-leather seal can feel warm in hot cabins.
 
-The ear cushions are large, deep, and plush. Sennheiser uses a memory foam pad wrapped in soft leatherette that distributes pressure evenly across the pinna. Extended listening sessions of two or three hours produce minimal fatigue. The cushions also create a generous passive seal around the ear, which supports bass response and the ANC system.
+Two packing details buyers should know upfront: first, like the Sony WH-1000XM5, the Momentum 4 **swivels flat only** — it does **not** fold inward into a tiny ball, though its included **fabric-wrapped hard-shell zippered case** offers great crush protection and neatly stores both cables and the dual-prong airplane adapter. Second, unlike the older Momentum 3, Sennheiser **removed the built-in Tile tracker** on the Momentum 4.
 
-At 293 grams, the Momentum 4 Wireless is heavier than the Sony XM5 (250g) and Bose QC Ultra (254g). The weight is noticeable, but its balanced distribution prevents it from feeling top-heavy. Listeners sensitive to clamping pressure may want to try the headphones before purchasing; the steel slider mechanism produces slightly higher clamping force than competing soft-construction headbands.
-
-The folding mechanism is compact. The Momentum 4 Wireless folds down to a smaller footprint than the XM5's flat-fold design and fits into the included hard-shell fabric case. The case has a zipper and internal cable organization. Tile tracking is embedded in the right ear cup, and the Tile app manages location tracking. That tracker works without an external accessory attached to the headphones.
+Controls live on a capacitive touch surface on the right ear cup (swipes for volume/tracks, pinch to adjust ANC/Transparency blend, tap for play/pause) alongside a single physical multifunction button. Smart Pause automatically pauses audio when you remove the headphones, and Auto On powers them up the moment you pick them out of the case.
 
 ---
 
-## Sound quality: the reason to buy
+## Sound quality: the primary reason to buy
 
-The Sennheiser Momentum 4 Wireless stands out for sound quality. Its 42mm neodymium drivers produce a wide, detailed, balanced presentation. The frequency response is measured and neutral with slight warmth in the low-mid range, not bass-heavy or V-shaped. It suits orchestral music, jazz, and acoustic genres particularly well.
+Sound quality is where the Momentum 4 Wireless outshines virtually every mainstream ANC competitor near $279. Its **42mm transducers** deliver a wide, open, authoritative presentation with deep sub-bass punch, natural vocal clarity, and refined, sparkling treble that lets jazz, classical, rock, and electronic tracks breathe. Out of the box, sub-bass is gently elevated for modern excitement, yet stays clean enough not to cloud acoustic instruments.
 
 ![Sennheiser Momentum 4 Wireless](/images/posts/headphones/sennheiser_momentum_4_wireless/sennheiser_momentum_4_wireless_angle3.webp)
 
-*Sennheiser (Manufacturer product image)*
+Sennheiser's **Smart Control app** elevates tuning even further with a **5-band equalizer**, **Sound Personalization** (a guided listening test that builds a custom frequency curve tailored to your ears), and **Sound Zones** (automatically switching EQ and ANC presets based on GPS locations like Home, Office, or Gym).
 
-With aptX Adaptive enabled on a compatible Android device, the Momentum 4 streams at up to 24-bit/96kHz, delivering a high-resolution audio experience that places individual instruments in the stereo field with impressive precision. String quartets occupy distinct space in the soundstage; drum kit elements have genuine weight and impact; vocals sit slightly forward with a lifelike presence. This is the kind of listening experience typically associated with premium wired headphones; achieving it wirelessly at $279 is a meaningful accomplishment.
-
-The Smart Control app provides a five-band EQ and a set of preset sound profiles (Podcast, Movie, Music, and manual Equalizer). Sound Zones is Sennheiser's distinctive location-aware feature: you can assign different EQ profiles to GPS-tagged locations (Office, Gym, Coffee Shop) and the headphones automatically switch profiles when you arrive. It sounds like a novelty but in practice, having a more atmospheric EQ at the gym and a more reference EQ at your desk is a genuine quality-of-life improvement.
-
-The Momentum 4's 42mm driver produces sub-bass weight without bloom or one-note boominess. On electronic music, kick drum impacts have a presence smaller drivers cannot replicate, while the bass remains controlled enough to preserve midrange detail.
+Wireless codecs cover **aptX Adaptive** (up to 24-bit/96kHz on compatible Android phones and USB dongles like Sennheiser's BTD 600), **aptX**, **AAC**, and **SBC**. There is no Sony LDAC support, so iPhone users connect via AAC while Snapdragon Android users enjoy aptX Adaptive — and anyone can plug in via **USB-C** for clean digital wired playback up to 24-bit/96kHz.
 
 ---
 
-## ANC and transparency: good noise cancelling, excellent hear-through
+## ANC and Transparency: good quiet, standout hear-through
 
-The ANC system is the Momentum 4's main weakness compared with the Sony XM5 and Bose QC Ultra. Its adaptive four-microphone system attenuates low-frequency noise such as HVAC hum, commuter rail rumble, and aircraft cabin drone. Performance drops more sharply in the 500 Hz to 2 kHz range, where human voices and mid-frequency mechanical noise occur.
+Adaptive ANC is the Momentum 4's main compromise versus Sony and Bose. Its four-microphone hybrid system quiets low-frequency airplane drone, rail rumble, and HVAC hum well, and includes an effective **Anti-Wind** setting in the app for outdoor walks.
 
 ![Sennheiser Momentum 4 Wireless](/images/posts/headphones/sennheiser_momentum_4_wireless/sennheiser_momentum_4_wireless_angle5.webp)
 
-*Sennheiser (Manufacturer product image)*
+In the mid-frequency voice band (500 Hz–2 kHz), however, the Momentum 4 lets noticeably more office conversation, clattering dishes, and high-pitched cabin noise leak through than the [Sony WH-1000XM5](/articles/sony_wh1000xm5) or [Bose QuietComfort Ultra](/articles/bose_qc_ultra_headphones). For everyday commuting and flights it is plenty comfortable, but silence-first frequent flyers will still hear a clear difference.
 
-In a busy office, the Momentum 4 reduces ambient sound noticeably but leaves a more audible floor of conversation and keyboard noise than the XM5 or QC Ultra. On aircraft, the reduction of engine roar is comparable to top competitors, but the quieting effect is less complete. For dedicated commuters and frequent flyers who lean on ANC as their primary tool for focus and peace, the XM5 or QC Ultra will serve them better.
-
-Transparent Hearing mode is among the best implementations available. Sennheiser's microphone passthrough sounds natural and open, less processed than Sony's Ambient Sound Mode and comparable to Bose's Aware Mode. The app adjusts transparency from fully open to partially filtered.
+**Transparency Mode** is a genuine bright spot: open, clear, and smoothly adjustable via a slider in the app or a quick pinch gesture on the right ear cup.
 
 ---
 
-## Battery and connectivity: a week of listening per charge
+## Call quality and microphones
 
-The 60-hour rating holds up in independent lab runs. Continuous Bluetooth audio at 70 dB SPL with ANC active lasted 61.5 hours before shutdown. The same kind of run puts the Sony XM5 at 30.8 hours and the Bose QC Ultra at 24.1 hours under similar conditions.
+Four beamforming voice microphones with automatic wind-noise reduction produce clear, natural speech in quiet offices and mild outdoor breezes. Voices stay intelligible on Zoom and phone calls, though in loud cafes or beside heavy traffic the Momentum 4 lets slightly more background noise through than the [Sony WH-1000XM5](/articles/sony_wh1000xm5).
+
+---
+
+## Battery, wired listening, and connectivity
+
+Independent lab rundowns confirm Sennheiser's headline rating, logging roughly **60 to 62 hours** of continuous playback at moderate volume with ANC active. In practice, daily commuters charge once every week or two, and travelers can take a multi-flight international trip without packing a charging cable. Quick charging delivers **4 hours of playback from just 5 minutes** on USB-C (or 6 hours from 10 minutes), and a full charge takes roughly 2 hours.
 
 ![Sennheiser Momentum 4 Wireless](/images/posts/headphones/sennheiser_momentum_4_wireless/sennheiser_momentum_4_wireless_angle4.webp)
 
-*Sennheiser (Manufacturer product image)*
+Wired versatility is best-in-class:
+- **USB-C digital audio:** Plug straight into a laptop, tablet, or USB-C smartphone for lossless-capable digital playback (up to 24-bit/96kHz) *while* charging — with ANC still usable.
+- **2.5mm-to-3.5mm analog cable + airplane adapter:** Included right in the case for seatback screens or audio interfaces, working both powered on (with ANC) and passively if the battery ever runs dry.
 
-Practical implications: most users will charge the Momentum 4 once or twice per week rather than daily. Travelers can take them on a week-long trip without bringing a charging cable. The 10-minute quick charge providing 5 hours of playback is a secondary safety net that, given the base battery life, most users will rarely need.
+**Bluetooth 5.2 multipoint** connects smoothly to two devices at once (phone + laptop) and handles call handoffs reliably.
 
-The absence of wireless/Qi charging is a minor miss at $279. The Bose QC Ultra includes it for only $20 more. USB-C charging is fast and convenient, though wireless charging would be useful.
+---
 
-Bluetooth 5.2 multipoint performs reliably. Device switching is automatic and fast. aptX Adaptive's Bluetooth handling includes stability features that maintain connection quality at longer ranges better than the standard Bluetooth stack.
+## How it compares to key alternatives
+
+- **Versus [Sony WH-1000XM5](/articles/sony_wh1000xm5) ($349):** Sony wins clearly on ANC depth (especially voices), outdoor call microphones, lighter 250g weight, and LDAC support. Sennheiser costs ~$70 less, doubles battery life (60h vs. 30h), delivers richer audiophile sound, and adds USB-C digital audio + an airplane adapter.
+- **Versus [Bose QuietComfort Ultra](/articles/bose_qc_ultra_headphones) ($429):** Bose is lighter (254g), folds compactly, and delivers deeper low-frequency ANC, but costs ~$150 more and lasts less than half as long per charge (24h vs. 60h).
+- **Versus [Sony WH-1000XM4](/articles/sony_wh1000xm4) ($248):** The XM4 folds smaller, weighs 39g less, and edges out the Momentum 4 on ANC. The Momentum 4 wins decisively on battery life (60h vs. 30h), audio spaciousness, call clarity, aptX Adaptive, and USB-C audio.
+- **Versus [Beats Studio Pro](/articles/beats_studio_pro) ($349 MSRP, often ~$199):** Beats adds Apple/Google Find My, compact folding, and Personalized Spatial Audio, while Sennheiser dominates on ANC battery (60h vs. 24h), soundstage, standard multipoint, wear detection, and a hard travel case.
+
+---
+
+## Who should buy it (and who should skip it)
+
+**Buy the Sennheiser Momentum 4 Wireless if:**
+- Rich, spacious audiophile sound quality and 60-hour ANC battery life matter more to you than squeezing out the final decibels of ANC.
+- You want maximum connectivity flexibility: Bluetooth 5.2 multipoint, aptX Adaptive, USB-C digital audio, and a 3.5mm cable + airplane adapter all in one box.
+- You love tailoring sound via Sound Personalization and a 5-band EQ around $279.
+
+**Skip the Sennheiser Momentum 4 Wireless if:**
+- Maximum noise cancellation against chatter and airplane cabins is your #1 priority — buy the [Sony WH-1000XM5](/articles/sony_wh1000xm5) or [Bose QuietComfort Ultra](/articles/bose_qc_ultra_headphones).
+- You want ultra-light (~240g) comfort or compact inward folding — pick the [Bose QuietComfort 45](/articles/bose_quietcomfort_45) or [Sony WH-1000XM4](/articles/sony_wh1000xm4).
+- You dislike touch-pad ear-cup controls or specifically need LDAC on Android.
 
 ---
 
 ## Verdict
 
-The Sennheiser Momentum 4 Wireless is for listeners who put sound quality first. Its 60-hour battery leads the category, and the 42mm drivers with aptX Adaptive produce detailed, spacious audio that is more convincing than the Sony XM5 in its stock configuration. A built-in Tile tracker, compact fold, and hard case complete the package. The extended rating also changes how often owners need to think about charging, a useful counterpoint to its heavier frame.
+The Sennheiser Momentum 4 Wireless is the easiest recommendation under $300 for listeners who put music quality and battery life ahead of everything else. Its 42mm drivers sound more spacious and detailed than mainstream ANC rivals, its 60-hour ANC endurance changes how rarely you think about chargers, and its wired USB-C + 3.5mm versatility covers every desk and flight setup. If you don't need Sony-or-Bose-level silence against noisy chatter, the Momentum 4 Wireless hits a sweet spot few headphones match.
 
-Its weaknesses are ANC performance below the XM5 and QC Ultra, slightly heavier weight, and no LDAC or Qi wireless charging. Buyers seeking strong sound and long battery life should put it on their shortlist at $279.
+---
 
+## Frequently Asked Questions
+
+### Do the Sennheiser Momentum 4 Wireless fold up compactly for travel?
+
+No — they **swivel flat only**, similar to the Sony WH-1000XM5, rather than folding inward like the Sony WH-1000XM4 or Bose QuietComfort 45. They do ship with a sturdy, slim zippered fabric hard-shell case that protects them well inside a backpack.
+
+### Does the Sennheiser Momentum 4 Wireless have a built-in Tile tracker?
+
+No. While the older Sennheiser Momentum 3 Wireless included a built-in Tile tracker, Sennheiser removed Tile integration on the Momentum 4 Wireless.
+
+### Does the Sennheiser Momentum 4 support USB-C lossless audio?
+
+Yes. Connecting the Momentum 4 to a computer, tablet, or compatible smartphone with a USB-C cable carries digital audio directly through its internal DAC (up to 24-bit/96kHz) while charging the battery, and ANC remains usable.
+
+### Do the Momentum 4 Wireless work wired if the battery runs out?
+
+Yes. Using the included 2.5mm-to-3.5mm analog cable, you can listen passively even when the battery is completely flat (though powered playback sounds noticeably fuller because Sennheiser's active DSP stays engaged).
+
+### Can you turn ANC completely off on the Sennheiser Momentum 4?
+
+Yes. Following Sennheiser's Smart Control firmware updates, you can toggle ANC between **On** (Adaptive or manual slider), **Anti-Wind**, **Transparency**, and **Off** directly inside the app.
+
+### Does the Sennheiser Momentum 4 support LDAC or aptX Adaptive?
+
+It supports **aptX Adaptive, aptX, AAC, and SBC** — it does **not** support Sony's LDAC. Android phones with Qualcomm Snapdragon chips (or computers using a USB-C dongle like the Sennheiser BTD 600) can take full advantage of aptX Adaptive up to 24-bit/96kHz.
+
+### How does the Sennheiser Momentum 4 compare to the Sony WH-1000XM5?
+
+Choose the Momentum 4 Wireless for **double the battery life** (60h vs. 30h), wider audiophile sound, USB-C digital audio, and a lower ~$279 street price. Choose the [Sony WH-1000XM5](/articles/sony_wh1000xm5) for stronger voice/flight ANC, clearer noisy-street call microphones, lighter 250g weight, and LDAC.
+
+### Does the Sennheiser Momentum 4 support wireless (Qi) charging?
+
+No — charging is via **USB-C only**. With 60 hours of ANC battery and a 5-minute quick charge delivering 4 hours of playback, however, you rarely need to plug it in.

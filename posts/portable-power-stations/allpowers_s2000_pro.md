@@ -87,8 +87,6 @@ The retail kit pairs the S2000 Pro with a 200W foldable solar panel, aimed squar
 
 ![ALLPOWERS S2000 Pro angled side view with handle and front ports](/images/posts/portable-power-stations/allpowers_s2000_pro/allpowers_s2000_pro_angle3.webp)
 
-*ALLPOWERS product page (Manufacturer product image)*
-
 Bluetooth pairing is one area where this model improves on the brand's earlier units. The S2000 Pro's Bluetooth button worked, and it paired with the AllPowers companion app on the first attempt. Neither of the two AllPowers units an independent tester examined before this one managed reliable Bluetooth pairing. App connectivity is a basic expectation for a modern power station, and this one meets it.
 
 Beyond that, the physical ownership picture is thin. With no verifiable weight, dimensions, or full port list, we won't pad out a spec table with invented numbers. If exact port counts or weight matter to you — fitting it into a specific cargo space, say, or carrying it any real distance — confirm those figures against current retail photos and listings before you buy.
@@ -98,8 +96,6 @@ Beyond that, the physical ownership picture is thin. With no verifiable weight, 
 This is the section that matters most, and the evidence comes from an independent tester's bench work.
 
 ![ALLPOWERS S2000 Pro straight front view showing four AC outlets](/images/posts/portable-power-stations/allpowers_s2000_pro/allpowers_s2000_pro_angle2.webp)
-
-*ALLPOWERS product page (Manufacturer product image)*
 
 Early results looked promising. The S2000 Pro passed initial voltage-output checks, delivering correct power to connected appliances. It also handled a surge cleanly — meaningful, because the two prior AllPowers units in an independent tester's hands overheated and shut down the moment they approached a surge condition. Whatever changed in this design, the surge behavior is a genuine improvement.
 
@@ -114,8 +110,6 @@ The 2,400W rating applies only above 70% battery charge. Below that, it is a 2,0
 Hardware issues are one thing; how a company responds to them is another, and AllPowers didn't help itself here. An independent tester sent a support inquiry from an account set up to look like an ordinary customer, separate from the one it normally uses with the company. After a full week, nothing. When the outlet raised the silence through its established contact, AllPowers had no explanation. There's still no listed phone number; email is the only channel if something goes wrong, and in this test, email didn't work either.
 
 ![ALLPOWERS S2000 Pro top angle showing handle rails and front panel](/images/posts/portable-power-stations/allpowers_s2000_pro/allpowers_s2000_pro_angle4.webp)
-
-*ALLPOWERS product page (Manufacturer product image)*
 
 The same independent tester reported that two earlier AllPowers models also fell short of advertised specifications. The S2000 Pro improved on their Bluetooth pairing and surge handling, but its inverter rating still has an important limitation.
 

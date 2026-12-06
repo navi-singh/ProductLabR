@@ -81,6 +81,20 @@ gallery:
     credit: "Pecron"
     source: "Pecron"
     license: "Manufacturer product image"
+lastReviewed: "2026-12-06"
+evidenceLevel: "independent-source-synthesis"
+bestFor:
+  - "Value-maximizing off-grid solar and home-backup buyers wanting 3,840Wh LiFePO4, 4,200W output, and 3,000W solar input around $1,199"
+  - "DIY solar users who want standard panel compatibility, touchscreen controls, and expansion up to 26.8kWh"
+skipIf:
+  - "You want single-unit 240V split-phase out of the box without pairing a second unit and Connect Box — choose Bluetti Apex 300 or Anker SOLIX F3800"
+  - "You prioritize tier-one US retail distribution and polished smartphone software over raw specs per dollar"
+keyStrength: "Unmatched specs per dollar at $1,199: 3,840Wh LiFePO4, 4,200W inverter, 3,000W solar input, and 26.8kWh expandability"
+mainTradeoff: "Heavy 87 lb box, smaller US support footprint than Anker/EcoFlow/Jackery, and 240V requires Connect Box pairing"
+testedAgainst:
+  - "bluetti_elite_400"
+  - "bluetti_apex_300"
+  - "pecron_e3800_240v_bundle"
 ---
 
 ## Overview: the value benchmark for big home backup
@@ -101,11 +115,7 @@ The packaging is utilitarian and provides adequate protection, without the premi
 
 ![Pecron E3800](/images/posts/portable-power-stations/pecron_e3800/pecron_e3800_angle5.webp)
 
-*Pecron (Manufacturer product image)*
-
 ![Pecron E3800](/images/posts/portable-power-stations/pecron_e3800/pecron_e3800_angle2.webp)
-
-*Pecron (Manufacturer product image)*
 
 At 87 lbs, it takes two people to lift. The built-in wheels make it easier to move once it is out of the box.
 
@@ -124,8 +134,6 @@ Build quality is functional and business-like, with no obvious weak points.
 Two 1,500W solar ports accept independent panel arrays.
 
 ![Pecron E3800](/images/posts/portable-power-stations/pecron_e3800/pecron_e3800_angle3.webp)
-
-*Pecron (Manufacturer product image)*
 
 This helps with panels that have different orientations or cannot be efficiently series-combined.
 
@@ -166,8 +174,6 @@ Sensitive electronics may restart during that gap. For standard computer and net
 With a 2,800W panel array under variable cloud, independent testing logged 2,400–2,650W of input.
 
 ![Pecron E3800](/images/posts/portable-power-stations/pecron_e3800/pecron_e3800_angle4.webp)
-
-*Pecron (Manufacturer product image)*
 
 The same setup ran a 1,500W east-facing array and a 1,000W south-facing array simultaneously on the dual independent inputs. This avoids efficiency loss from series-connecting mismatched panels.
 
@@ -264,3 +270,12 @@ A full peak cycle every day could save roughly $1.15/day, or about $420/year.
 A: Yes — the dual inputs accept panels within the specified voltage range.
 Standard MC4, XT60, and Anderson connectors work with adapters.
 You're not locked into proprietary Pecron panels, so most third-party arrays are compatible.
+
+**Q: How long will the Pecron E3800 run a home refrigerator or whole-room backup?**
+A: At ~84% efficiency (~3,225Wh usable AC energy) and a modest ~21W idle draw, a modern refrigerator runs roughly 30 to 40 hours on a single charge — and with up to 3,000W of solar input, a good roof or ground array can refill it in under two hours of peak sun.
+
+**Q: Should I buy the standalone Pecron E3800 or the Pecron E3800 240V Bundle?**
+A: Buy the standalone $1,199 unit if your backup needs are 120V circuits, RVs (30A), and off-grid solar workshops. If you want true 240V split-phase for a well pump or home transfer switch, check our [Pecron E3800 240V Bundle review](/articles/pecron_e3800_240v_bundle) or compare single-unit 240V options like the [Bluetti Apex 300](/articles/bluetti_apex_300).
+
+**Q: How does the Pecron E3800 compare to the Bluetti Elite 400 and Jackery HomePower 3600 Plus?**
+A: The Pecron E3800 beats the [Bluetti Elite 400](/articles/bluetti_elite_400) on inverter power (4,200W vs. 2,600W), solar input (3,000W vs. 1,000W), efficiency, and price, while undercutting the [Jackery HomePower 3600 Plus](/articles/jackery_homepower_3600_plus) by ~$500. You trade away big-box brand polish for dramatically higher hardware specs per dollar.

@@ -115,11 +115,7 @@ energy inside it, small enough to tuck into a closet or under a desk.
 
 ![Jackery HomePower 3000](/images/posts/portable-power-stations/jackery_homepower_3000/jackery_homepower_3000_angle4.webp)
 
-*Jackery (Manufacturer product image)*
-
 ![Jackery HomePower 3000](/images/posts/portable-power-stations/jackery_homepower_3000/jackery_homepower_3000_angle2.webp)
-
-*Jackery (Manufacturer product image)*
 
 At 59.52 pounds, the HomePower 3000 is lighter than the roughly 3,994Wh, 115-pound Goal
 Zero Yeti PRO 4000, but it is still a heavy unit. Moving it up stairs may take two
@@ -145,11 +141,7 @@ circuit.
 
 ![Jackery HomePower 3000](/images/posts/portable-power-stations/jackery_homepower_3000/jackery_homepower_3000_angle5.webp)
 
-*Jackery (Manufacturer product image)*
-
 ![Jackery HomePower 3000](/images/posts/portable-power-stations/jackery_homepower_3000/jackery_homepower_3000_angle3.webp)
-
-*Jackery (Manufacturer product image)*
 
 Solar input is more limited. The HomePower 3000 accepts DC through two DC8020 ports,
 combining to a maximum of 24A and 1,000W. Against a 3,072Wh battery, 1,000W of solar is

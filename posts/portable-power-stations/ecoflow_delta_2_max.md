@@ -89,8 +89,6 @@ The EcoFlow DELTA 2 Max launched on **May 25, 2023, at 11:30 a.m. EDT**, per the
 
 ![EcoFlow DELTA 2 Max angled side view from the right](/images/posts/portable-power-stations/ecoflow_delta_2_max/ecoflow_delta_2_max_angle4.webp)
 
-*EcoFlow product page (Manufacturer product image)*
-
 The DELTA 2 Max suits car campers, buyers who want refrigerator-and-networking backup, and anyone considering a modular system that can grow later. Its 2kWh capacity and weight make it inconvenient to carry far from a vehicle, and the 3,400W X-Boost figure should not be mistaken for a larger inverter.
 
 EcoFlow rates the station at 2,048Wh and 2,400W of continuous pure-sine output. In an independent tester's later lab run it sustained that rated output, hit 86% inverter efficiency, and drew about 13.6W with the AC inverter on and no load. Those are meaningful ownership numbers: the DELTA 2 Max is more than a large battery on a spec sheet, but it is no magic replacement for a higher-output system.
@@ -102,8 +100,6 @@ Our verdict draws on EcoFlow's published specifications and independent measurem
 At approximately 50lb, the DELTA 2 Max belongs in a vehicle, garage, or utility room more than on a backpacking checklist. The weight buys a useful layout. There are six 120V AC outlets, four USB-A ports, two 100W USB-C ports, a 12V car socket, and two DC5521 outputs. That is enough connectivity for a refrigerator, lights, laptops, camera batteries, and small appliances without immediately reaching for a power strip.
 
 ![EcoFlow DELTA 2 Max straight front view with display and ports](/images/posts/portable-power-stations/ecoflow_delta_2_max/ecoflow_delta_2_max_angle2.webp)
-
-*EcoFlow product page (Manufacturer product image)*
 
 The physical arrangement works well for stationary use. USB ports are on the front while the AC outlets sit on the rear, so the unit can sit against a wall or at the back of a vehicle while keeping frequently used low-power ports accessible. The display is clear, and the EcoFlow app pairs over Bluetooth to provide controls and readings not available from the front panel alone.
 
@@ -117,8 +113,6 @@ The 2,048Wh LiFePO4 pack suits repeated cycling better than the older lithium-io
 
 ![EcoFlow DELTA 2 Max rear view with cooling fans](/images/posts/portable-power-stations/ecoflow_delta_2_max/ecoflow_delta_2_max_angle3.webp)
 
-*EcoFlow product page (Manufacturer product image)*
-
 Charging is unusually flexible for this size class. EcoFlow specifies up to 1,800W from AC and up to 1,000W from solar. An independent tester measured roughly 1.2 to 1.5 hours for a full AC charge and about 2 hours from a 1,000W panel setup in strong sun. Your clock will vary — panel orientation, temperature, shading, and the final balancing phase all move it — but the station clearly refills fast when the input is there.
 
 An independent tester measured approximately 13.6W of idle draw with the AC inverter enabled and no load, a modest figure for a station of this size. The 86% inverter-efficiency measurement also compares favorably with the energy lost when converting stored DC power to AC. Turning off unused output sections still preserves more energy for connected devices.
@@ -130,8 +124,6 @@ The DELTA 2 Max can accept solar while powering devices, which is valuable for l
 The rated 2,400W inverter is the number to plan around. An independent tester's load testing found stable operation at that continuous rating and no excessive fan noise or cut-outs under steady resistive loads. That is enough for the ordinary combination of a microwave, lights, a medium refrigerator, and device charging, provided the combined demand stays within the inverter's limits.
 
 ![EcoFlow DELTA 2 Max AC outlet panel and front display](/images/posts/portable-power-stations/ecoflow_delta_2_max/ecoflow_delta_2_max_angle5.webp)
-
-*EcoFlow product page (Manufacturer product image)*
 
 EcoFlow rates X-Boost at up to 3,400W for running many high-wattage household appliances. The feature can be useful with compatible resistive loads, but it does not create the surge headroom of a genuinely larger inverter. An independent tester found that the unit struggled when a load exceeded 2,400W, even with X-Boost enabled. Motors, compressors, air conditioners, well pumps, and demanding power tools are the wrong reason to buy this station.
 
@@ -208,4 +200,3 @@ No. Plan to keep a separate lantern or headlamp with the station, especially if 
 ### Is the EcoFlow app required?
 
 No for basic operation, but the app is useful for monitoring, remote switching, and settings. The DELTA 2 Max can still provide power from its local controls if you do not want to manage it from a phone.
-

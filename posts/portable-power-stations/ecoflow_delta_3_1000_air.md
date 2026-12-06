@@ -91,8 +91,6 @@ The EcoFlow DELTA 3 1000 Air is easiest to understand as a large battery attache
 
 ![EcoFlow DELTA 3 1000 Air rear view with integrated handle](/images/posts/portable-power-stations/ecoflow_delta_3_1000_air/ecoflow_delta_3_1000_air_angle4.webp)
 
-*EcoFlow product page (Manufacturer product image)*
-
 The trade is sensible if the job is keeping one important load alive: a router and modem, a desktop computer, a refrigerator during cycling, a CPAP machine after compatibility testing, or a modest camping setup. It is frustrating if the buyer expects a general-purpose station with several outlets, USB-C laptop charging, a 12V socket, or a path to more battery capacity. The Air has none of those extras.
 
 Our verdict draws on our analysis of EcoFlow's published specifications and independent measurements.
@@ -104,8 +102,6 @@ The standard DELTA 3 was scheduled for release on November 1, 2024, but EcoFlow'
 The 22-pound weight is one of the Air's most useful physical traits. A 960Wh station at that weight is manageable to move from a closet to a car, from a vehicle to a campsite, or between a desk and a networking cabinet. It is not ultralight, but it is easier to place than many 1,000Wh stations with 1,800W or 2,000W inverters.
 
 ![EcoFlow DELTA 3 1000 Air straight front view with single AC outlet](/images/posts/portable-power-stations/ecoflow_delta_3_1000_air/ecoflow_delta_3_1000_air_angle2.webp)
-
-*EcoFlow product page (Manufacturer product image)*
 
 EcoFlow keeps the familiar DELTA screen and a rear handle, but the port layout is unusually sparse. The front gives you one 120V house outlet, one 12W USB-A port, and one 18W USB-C port. There is no second AC outlet, no 12V car socket, no built-in light, and no expansion connector. That is not a missing accessory; it is the design brief.
 
@@ -120,8 +116,6 @@ The EcoFlow app connects over Wi-Fi or Bluetooth and handles output controls, se
 The 500W continuous inverter is the central constraint. It is enough for a router, monitor, laptop charger, small television, lights, and many refrigerator cycles, but it is not enough for the high-wattage appliances people commonly associate with a DELTA-branded station. A kettle, microwave, hair dryer, space heater, or induction cooktop will usually exceed the rating before runtime is even considered.
 
 ![EcoFlow DELTA 3 1000 Air side input panel and front display](/images/posts/portable-power-stations/ecoflow_delta_3_1000_air/ecoflow_delta_3_1000_air_angle3.webp)
-
-*EcoFlow product page (Manufacturer product image)*
 
 The limit is easier to manage when the load is predictable. A computer or network cabinet does not need 1,800W of headroom, and a single low-wattage appliance can run for a useful period from 960Wh. The battery capacity, rather than the output rating, is the reason to choose the Air. Check the wattage of essential devices instead of assuming the DELTA name implies whole-home capability.
 
@@ -138,8 +132,6 @@ UPS behavior still depends on the exact device. A 10ms transfer is not a univers
 The Air accepts up to 500W of solar input, and an independent tester clocked a full solar recharge at around two hours in suitable conditions. That is a useful system ceiling for a folding panel or a modest pair of panels, but it is not a weather guarantee. Shade, cloud, panel angle, cable losses, and the battery's state of charge can make the real day much longer.
 
 ![EcoFlow DELTA 3 1000 Air powering a refrigerator in a kitchen](/images/posts/portable-power-stations/ecoflow_delta_3_1000_air/ecoflow_delta_3_1000_air_angle5.webp)
-
-*EcoFlow product page (Manufacturer product image)*
 
 AC input is rated at 650W, a reasonable rate for refilling the station from a wall outlet. This supports short outage recovery and routine travel, but 650W of input is not 650W of continuous output. Charging power and inverter power are separate limits.
 

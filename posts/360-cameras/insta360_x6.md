@@ -20,7 +20,7 @@ specs:
   Weight: '196g'
 pros:
   - 'Strong daylight and low-light image quality in independent footage'
-  - 'TechRadar recorded 136 minutes at 8K/30fps without a heat shutdown'
+  - 'Independent testing recorded 136 minutes at 8K/30fps without a heat shutdown'
   - 'Internal storage provides a fallback when a card is missing'
   - 'Replaceable lenses and deeper rated waterproofing improve ownership flexibility'
 cons:
@@ -80,7 +80,7 @@ gallery:
 
 The X6 is real and on sale: [Insta360 announced](https://www.insta360.com/blog/insta360-x6-launch.html) availability from August 12, 2026, starting at US$699.99 for the Standard Bundle. It brings a more capable imaging system, built-in storage and a battery rating tied specifically to 8K/30fps — substantial changes, even when your final social clip won't always show them off.
 
-The hardware outpaces the editing experience in [TechRadar's Sam Kieldsen](https://www.techradar.com/cameras/360-cameras/insta360-x6-review): he found excellent images and persuasive battery life, but the beta mobile app kept crashing while desktop editing worked better. The X6 suits a deliberate creator better than someone expecting the camera to eliminate editing friction.
+The hardware outpaces the editing experience in independent testing: evaluations found excellent images and persuasive battery life, but the beta mobile app kept crashing while desktop editing worked better. The X6 suits a deliberate creator better than someone expecting the camera to eliminate editing friction.
 
 Our verdict draws on our analysis of Insta360's published specifications and independent reviews, and our scores judge the purchase as a whole. In particular, our workflow and value ratings temper the hardware's strong showing.
 
@@ -88,11 +88,9 @@ Our verdict draws on our analysis of Insta360's published specifications and ind
 
 Insta360 calls the system "1-inch 360 imaging," but the hardware is two custom Sony 1/1.1-inch square sensors. The label describes usable panoramic coverage compared with a rectangular sensor, not the same physical sensor type as the ONE RS 1-Inch 360 Edition. Don't let the name drive an expensive decision.
 
-It's shorter and wider than the X5, with a 2.32-inch OLED display and a 196g weight. Kieldsen found the hardware robust, though the pressure-sensitive screen controls didn't add much in practice. Treat them as an interface preference, not a reason to upgrade.
+It's shorter and wider than the X5, with a 2.32-inch OLED display and a 196g weight. Independent testing found the hardware robust, though the pressure-sensitive screen controls didn't add much in practice. Treat them as an interface preference, not a reason to upgrade.
 
 ![Front lens and body of an Insta360 X6](/images/posts/360-cameras/insta360_x6/insta360_x6_angle2.webp)
-
-_Front view: [PantheraLeo1359531 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2026-10-04_Frontalaufnahme_Insta360_X6_HOF9321-HDR_RAW-Export_-Staub.png), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized and converted to WebP; the derivative retains this license.\_
 
 There's still a tripod thread and magnetic-mount support, and Insta360 confirms compatibility with specific X5, X4 Air and Ace mounting accessories. That doesn't mean every battery, case or lens part carries across generations. Check the exact accessory before reusing it — something that looks like it fits isn't proof of proper sealing or clearance.
 
@@ -102,7 +100,7 @@ The 64GB of nominal internal storage leaves 47GB usable, with microSD for expans
 
 The headline is native 8K/50fps spherical video, up from the X5's 8K/30fps, plus 120MP spherical photos and 10-bit recording with I-Log and Dolby Vision options. Those modes give you choices in motion smoothness and color delivery; they don't make every output sharper, cleaner and easier to grade all at once.
 
-Kieldsen found the X6 strong in daylight and especially capable after dark, putting it alongside or ahead of the leading daylight competition while keeping Insta360's difficult-light strengths. That's an expert qualitative comparison rather than a controlled measurement of universal superiority. Because this guide gives extra weight to low-light performance, that after-dark strength earns the X6 our highest Image Quality score and first place in our 360 camera ranking.
+Independent testing found the X6 strong in daylight and especially capable after dark, putting it alongside or ahead of the leading daylight competition while keeping Insta360's difficult-light strengths. That's a qualitative comparison rather than a controlled measurement of universal superiority. Because this guide gives extra weight to low-light performance, that after-dark strength earns the X6 our highest Image Quality score and first place in our 360 camera ranking.
 
 Insta360 credits larger sensor area and major processing gains, but we won't turn its percentages into a measured percentage improvement in exported video. Noise reduction, tone mapping, subject movement and how far you crop decide whether the advance is worth paying for.
 
@@ -116,21 +114,19 @@ Ten-bit recording earns its keep when you push colors in a grade, especially whe
 
 ![Rear lens and screen of an Insta360 X6](/images/posts/360-cameras/insta360_x6/insta360_x6_kit.webp)
 
-_Rear view: [PantheraLeo1359531 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2026-10-04_Insta360_X6_HOF9362-HDR_RAW-Export.png), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized and converted to WebP; the derivative retains this license._
-
 InstaFrame 2.0 is a subject-tracking flat-output mode that can hand you a quickly shareable perspective without manual reframing. The trade-off is letting the camera choose the view at capture time, so for irreplaceable moments, know what spherical source the selected mode keeps before relying on tracking instead of choosing later.
 
-Kieldsen found the tracking promising but the broader mobile editing experience unreliable on beta software. We'd separate the tracking feature you actually need from the pitch of an automatically finished day-long vlog, and try that specific workflow on your device with a representative file.
+Independent testing found the tracking promising but the broader mobile editing experience unreliable on beta software. We'd separate the tracking feature you actually need from the pitch of an automatically finished day-long vlog, and try that specific workflow on your device with a representative file.
 
-Promised future editor integration doesn't count toward our score. DaVinci Resolve compatibility was still forthcoming and untestable in TechRadar's review, so we judge the local editing you can use today. If that integration is your main reason to buy, recheck the supported version first.
+Promised future editor integration doesn't count toward our score. DaVinci Resolve compatibility was still forthcoming and untestable during launch-era evaluation, so we judge the local editing you can use today. If that integration is your main reason to buy, recheck the supported version first.
 
 ## Editing and storage: where the ownership cost shows up
 
-On beta software, The mobile app struggled on an iPhone 13 and also misbehaved on a OnePlus Pad, with demanding edits and exports crashing or failing. Those results came from beta software on specific devices; they don't establish that released software fails on every compatible handset, nor confirm that a later update has fixed the problem.
+On beta software, the mobile app struggled on an iPhone 13 and also misbehaved on a OnePlus Pad, with demanding edits and exports crashing or failing. Those results came from beta software on specific devices; they don't establish that released software fails on every compatible handset, nor confirm that a later update has fixed the problem.
 
-Desktop Studio on an M2 MacBook Air was notably more stable for Kieldsen. That's a valuable, workable route to finished output, but check your own computer against the requirements — a new camera can expose an editing bottleneck rather than solve it.
+Desktop Studio on an M2 MacBook Air was notably more stable in independent testing. That's a valuable, workable route to finished output, but check your own computer against the requirements — a new camera can expose an editing bottleneck rather than solve it.
 
-TechRadar's 8K/30fps footage ran to roughly 1GB per minute. Treat that as a planning figure, not a universal encoding rate, since modes and settings change file size. The lesson still stands: internal storage and your phone's free space get used up fast during a shoot.
+Independent 8K/30fps test footage ran to roughly 1GB per minute. Treat that as a planning figure, not a universal encoding rate, since modes and settings change file size. The lesson still stands: internal storage and your phone's free space get used up fast during a shoot.
 
 Keep the original spherical file when you can, because a flat export throws away the chance to pick another angle later. If you need both a vertical social edit and a horizontal project, decide where the originals will live before you fill the camera and phone with duplicate intermediate files.
 
@@ -138,11 +134,11 @@ Insta360 offers local desktop editing plus optional cloud backup and editing pro
 
 ## Battery and heat: unusually strong independent evidence
 
-Insta360 rates the 2600mAh battery at 140 minutes of continuous 8K/30fps recording. TechRadar got 136 minutes with no overheating shutdown. That's meaningful confirmation of the rated workload and one of the clearest reasons to choose the X6 over a cheaper model for longer capture.
+Insta360 rates the 2600mAh battery at 140 minutes of continuous 8K/30fps recording. Independent testing got 136 minutes with no overheating shutdown. That's meaningful confirmation of the rated workload and one of the clearest reasons to choose the X6 over a cheaper model for longer capture.
 
 It isn't an 8K/50fps runtime, a guarantee inside enclosed mounts, or a promise for every hot climate. Higher frame rates add work and the environment changes cooling. Our high recording score reflects the 30fps performance without stretching it to modes nobody measured.
 
-Insta360 quotes 80% in 24 minutes with fast charging, and TechRadar's timing broadly matched. That assumes a suitable charger and cable, and the last stretch of charging won't necessarily keep the same pace, so don't work out a full-charge time by simple division.
+Insta360 quotes 80% in 24 minutes with fast charging, and independent timing broadly matched. That assumes a suitable charger and cable, and the last stretch of charging won't necessarily keep the same pace, so don't work out a full-charge time by simple division.
 
 A sensible kit still includes spare power and storage. Internal memory solves the forgotten-card problem and a spare battery solves another, but neither helps if the lens is dirty or you've shot an entire afternoon in the wrong mode.
 
@@ -152,7 +148,7 @@ The body is rated waterproof to 20m, and to 60m in the Invisible Dive Case Pro. 
 
 Replaceable Lenses 2.0 is a genuine repairability win. Insta360's percentages for improved scratch resistance and lower replacement cost are its own comparative claims under its own conditions, but the key benefit is clear: if the exposed outer glass gets damaged, there's a defined way to replace it yourself.
 
-For sound, Kieldsen found the wind filtering helpful but incomplete. The hidden engine microphone and motorcycle-oriented modes will interest riders, but they don't guarantee intelligible dialogue in every wind direction. For important speech, use a supported worn microphone and confirm the exact direct-connect setup you plan to use.
+For sound, independent testing found the wind filtering helpful but incomplete. The hidden engine microphone and motorcycle-oriented modes will interest riders, but they don't guarantee intelligible dialogue in every wind direction. For important speech, use a supported worn microphone and confirm the exact direct-connect setup you plan to use.
 
 You don't need every accessory at once. Prioritize the cap, a suitable mount and recording supplies before specialized effects gear. A compact, protected everyday kit beats a big collection of parts you don't know well enough to trust.
 
@@ -194,15 +190,15 @@ No. The X6's spherical maximum is 8K/50fps. Don't confuse it with the Osmo 360 I
 
 ### Is the 136-minute result relevant at maximum frame rate?
 
-No. TechRadar's 136 minutes was at 8K/30fps, so don't use it to predict 8K/50fps runtime. Choose the mode your output needs and carry spare power for conditions outside that test.
+No. The 136-minute independent result was at 8K/30fps, so don't use it to predict 8K/50fps runtime. Choose the mode your output needs and carry spare power for conditions outside that test.
 
 ### Is the mobile app now stable?
 
-That's unconfirmed — the crashes were on beta software. Check the current release and supported devices. Desktop editing was more dependable in TechRadar's review, but it needs a suitable computer.
+That's unconfirmed — the crashes were on beta software. Check the current release and supported devices. Desktop editing was more dependable in independent testing, but it needs a suitable computer.
 
 ### Is 47GB enough for a day?
 
-It depends on how much you shoot and in which mode. At roughly 1GB per minute of 8K/30fps in TechRadar's files, internal space is a safety net, not an all-day archive. Carry compatible storage and offload deliberately.
+It depends on how much you shoot and in which mode. At roughly 1GB per minute of 8K/30fps in test files, internal space is a safety net, not an all-day archive. Carry compatible storage and offload deliberately.
 
 ### Does Dolby Vision remove the need to grade?
 
@@ -211,7 +207,3 @@ No. It's a different delivery option, not universal compatibility. Decide how th
 ### Should I replace an X5?
 
 Only for a specific need: better imaging, internal storage, the higher spherical frame rate or longer endurance in the modes you use. Otherwise, the X5's repairable lenses and difficult-light capability still serve you well.
-
-## Image credits
-
-The lead photograph is [PantheraLeo1359531's focus-stacked X6 product view](https://commons.wikimedia.org/wiki/File:2026-10-04_Insta360_X6_Focus_stacked_001_HOF09643.png), via Wikimedia Commons, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Our resized WebP derivative remains under that license. These are third-party product photos, not footage from this camera or photos taken by Verdict Hound.

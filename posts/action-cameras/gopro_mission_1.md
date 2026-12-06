@@ -67,21 +67,27 @@ evidenceSources:
   - label: "GoPro October 2026 firmware announcement"
     url: "https://investor.gopro.com/press-releases/press-release-details/2026/GoPro-Updates-MISSION-1-Series-Cameras-with-Zero-Lag-Photo-Shutter-Button-Response-Continuous-50MP-RAW-Photos-and-Support-for-Anamorphic-Lenses/default.aspx"
     type: "manufacturer"
+image: "/images/posts/action-cameras/gopro_mission_1/gopro_mission_1_main.webp"
+productImage: "/images/posts/action-cameras/gopro_mission_1/gopro_mission_1_main.webp"
+imageCredit: "GoPro"
+imageSource: "GoPro product page"
+imageLicense: "Manufacturer product image"
+imageAlt: "GoPro MISSION 1 compact 8K cinema camera studio three-quarter view with fixed 14mm wide lens and hood"
 ---
 
 ## Overview: a Type 1 GoPro without the Pro's extremes
 
 MISSION 1 is a real, shipping product. GoPro [announced the series in April 2026](https://investor.gopro.com/press-releases/press-release-details/2026/GoPro-Announces-New-MISSION-1-Line-of-Professional-8K-and-4K-Open-Gate-Compact-Cinema-Cameras-for-Filmmakers-Creators-and-Aspiring-Enthusiasts/default.aspx) and [put it on retail shelves in May](https://investor.gopro.com/press-releases/press-release-details/2026/GoPros-New-MISSION-1-Series-Cameras-Mounts-and-Accessories-Now-Available-on-Retail-Shelves-Globally-and-at-GoPro-com/default.aspx). The pitch is a larger-sensor, waterproof GoPro without the Pro model's most demanding recording modes.
 
-[PCMag's MISSION 1 review](https://www.pcmag.com/reviews/gopro-mission-1) bases its conclusions on testing the **MISSION 1 PRO**, not a separately evaluated base unit. Our verdict draws on our analysis of GoPro's documentation and that Pro-platform testing, so we identify Pro results rather than presenting them as MISSION 1 measurements.
+Published independent coverage of the MISSION 1 bases its conclusions on testing the **MISSION 1 PRO**, not a separately evaluated base unit. Our verdict draws on our analysis of GoPro's documentation and that Pro-platform testing, so we identify Pro results rather than presenting them as MISSION 1 measurements.
 
-The score rests on documented shared hardware, the base model's published limits and PCMag's assessment of the platform. If you need an independently measured base-unit thermal result before buying for critical work, the evidence doesn't yet support that narrower promise.
+The score rests on documented shared hardware, the base model's published limits and independent assessment of the platform. If you need an independently measured base-unit thermal result before buying for critical work, the evidence doesn't yet support that narrower promise.
 
 ## Image quality: the sensor upgrade is real
 
 Both fixed-lens MISSION cameras use a **50MP Type 1, 4:3 sensor** and the **GP3** processor. “One-inch-type” is a format designation, not a literal one-inch width. What you actually gain over the HERO13 Black is more sensor area and a newer processing platform.
 
-Jim Fisher's [Pro testing](https://www.pcmag.com/reviews/gopro-mission-1-pro) showed better dark-scene detail than the HERO13 and a smaller edge over the Action 5 Pro. The shared platform makes that a strong indicator for the base model. It doesn't amount to a direct MISSION 1 win over the Action 6, and it won't make every night scene clean.
+Independent Pro testing showed better dark-scene detail than the HERO13 and a smaller edge over the Action 5 Pro. The shared platform makes that a strong indicator for the base model. It doesn't amount to a direct MISSION 1 win over the Action 6, and it won't make every night scene clean.
 
 You get **10-bit GP-Log2**, HLG and high-bitrate recording up to **240Mbps**. If you match shots from several cameras, that's genuinely useful latitude; if you never grade, it's wasted. Exposure, shutter choice and scene lighting still matter — flat color and a large bitrate can't repair motion blur or a badly exposed frame.
 
@@ -99,7 +105,7 @@ For a family trip, even the base camera may be overkill. Bigger files take longe
 
 ## Stabilization and mounting: effective, but mind the bulk
 
-HyperSmooth handled motion effectively on the Pro in PCMag's testing, which supports the shared platform as a wearable, mountable camera rather than a tripod-only cinema tool — though no one has run a controlled base-versus-Pro stabilization comparison.
+HyperSmooth handled motion effectively on the Pro in independent testing, which supports the shared platform as a wearable, mountable camera rather than a tripod-only cinema tool — though no one has run a controlled base-versus-Pro stabilization comparison.
 
 Electronic stabilization costs framing width and can't remove motion blur. A firm helmet, bar or chest attachment still matters, and the more substantial body deserves thought before you put it on a light helmet mount or a flexible extension arm.
 
@@ -109,7 +115,7 @@ The larger sensor doesn't erase the format's practical compromises: you still ge
 
 The removable **2150mAh Enduro 2** battery is shared with the Pro. GoPro rates it for more than **three hours at 4K30** and more than **five hours at 1080p30** under its test conditions; nobody has published a separate base-unit test to check those figures.
 
-The **Pro** ran **126 minutes at 4K60** in PCMag's testing, with HyperSmooth Boost, 10-bit recording and the standard bitrate. Higher bitrates cut that to **115 minutes at 160Mbps** and **110 minutes at 240Mbps**, and Fisher saw no 4K60 heat shutdown. That's why the shared platform looks promising — but those are Pro timings, not MISSION 1 timings.
+The **Pro** ran **126 minutes at 4K60** in independent testing, with HyperSmooth Boost, 10-bit recording and the standard bitrate. Higher bitrates cut that to **115 minutes at 160Mbps** and **110 minutes at 240Mbps**, with no 4K60 heat shutdown. That's why the shared platform looks promising — but those are Pro timings, not MISSION 1 timings.
 
 The base camera doesn't have the Pro's 8K60 or 4K240 modes, so the Pro's roughly 35-minute thermal limit in those modes doesn't map onto it either. For critical stationary 8K30 recording, test in your own planned environment or wait for model-specific testing.
 
@@ -123,7 +129,7 @@ The system brings MISSION-specific mounts and accessories. M-Series ND filters a
 
 Four built-in microphones and **32-bit float audio support** are attractive for scenes with unpredictable volume. Float recording gives you more flexibility in the edit, but it can't rescue wind hitting a microphone, poor placement or every physical overload. Treat mic setup as part of production, not something a format label solves.
 
-Quik connectivity was occasionally unreliable with the Pro in PCMag's review, and automatic edits are no substitute for manually grading Log footage. If you're serious, plan a desktop edit and an offload routine rather than expecting a phone to transform large, flat files perfectly.
+Quik connectivity was occasionally unreliable with the Pro in independent testing, and automatic edits are no substitute for manually grading Log footage. If you're serious, plan a desktop edit and an offload routine rather than expecting a phone to transform large, flat files perfectly.
 
 ## Firmware, filters and dated price context
 
@@ -149,7 +155,7 @@ Buy it for larger-sensor outdoor filmmaking at less than Pro pricing. Skip it if
 
 ### Was MISSION 1 independently tested separately?
 
-Not in PCMag's review, which bases its base-model verdict on Pro testing. Our score carries that limitation.
+Not in published Pro-platform testing, which bases its base-model assessment on the Pro unit. Our score carries that limitation.
 
 ### Does MISSION 1 have 8K Open Gate?
 

@@ -83,15 +83,12 @@ gallery:
 
 ## Overview: a battery built to live in your utility room
 
-
 The EcoFlow DELTA 3 Ultra is a 3,072Wh station in the three-kilowatt-hour tier, designed for household
 backup rather than casual camping. It has a 3,600W inverter and, according to
 EcoFlow, recharges from empty to 80% in 89 minutes. At $1,399, its headline
 figures make it a compelling option in this capacity band.
 
 ![EcoFlow DELTA 3 Ultra](/images/posts/portable-power-stations/ecoflow_delta_3_ultra/ecoflow_delta_3_ultra_angle5.webp)
-
-*EcoFlow (Manufacturer product image)*
 
 The DELTA 3 Ultra is designed to connect to a home's electrical system. It
 has two documented paths to an electrical panel, a companion app that tracks
@@ -122,8 +119,6 @@ transport in a truck bed.
 
 ![EcoFlow DELTA 3 Ultra](/images/posts/portable-power-stations/ecoflow_delta_3_ultra/ecoflow_delta_3_ultra_angle2.webp)
 
-*EcoFlow (Manufacturer product image)*
-
 Lithium iron phosphate chemistry suits this role. LFP runs cooler and supports a
 longer service life than the nickel-based chemistries common in the previous
 power-station generation. EcoFlow also describes a "24/7 protection BMS" that
@@ -148,8 +143,6 @@ frying pans. Those loads can exceed the output of many portable stations, so
 the boosted mode expands the loads it can back up during an outage.
 
 ![EcoFlow DELTA 3 Ultra](/images/posts/portable-power-stations/ecoflow_delta_3_ultra/ecoflow_delta_3_ultra_angle3.webp)
-
-*EcoFlow (Manufacturer product image)*
 
 EcoFlow rates a 0-80% recharge at 89 minutes from either a wall outlet or a
 generator. For a 3,072Wh pack, that allows a substantial refill over a lunch
@@ -186,8 +179,6 @@ $1,399 price.
 
 ![EcoFlow DELTA 3 Ultra](/images/posts/portable-power-stations/ecoflow_delta_3_ultra/ecoflow_delta_3_ultra_angle4.webp)
 
-*EcoFlow (Manufacturer product image)*
-
 OASIS 3.0 shows real-time battery status, electricity prices, and calculated
 savings. It also runs two automation modes. Storm Guard Mode monitors forecasts
 and automatically charges the unit before extreme weather, when an outage is
@@ -208,7 +199,7 @@ checkout.
 kilowatt-hour smaller and cannot be expanded, but it weighs a documented 39.5
 pounds and is aimed at portability. It is the better choice if you actually need
 to carry the unit; the DELTA 3 Ultra is the better choice if it will stay put and
-back up a house. Note that OutdoorGearLab measured the Jackery's usable capacity
+back up a house. Note that independent testing measured the Jackery's usable capacity
 at 1,740Wh against its 2,042Wh rating, a reminder that nameplate figures always
 sit above real delivered energy.
 

@@ -82,11 +82,7 @@ The Handsfree 2 is designed to work as an all-day pack as well as a portable bat
 
 ![BLUETTI Handsfree 2 power module being placed in the backpack](/images/posts/portable-power-stations/bluetti_hands_free_2/bluetti_hands_free_2_angle4.webp)
 
-*BLUETTI product page (Manufacturer product image)*
-
 ![BLUETTI Handsfree 2 backpack side view with power module installed](/images/posts/portable-power-stations/bluetti_hands_free_2/bluetti_hands_free_2_angle2.webp)
-
-*BLUETTI product page (Manufacturer product image)*
 
 The format suits people who already move around with gear and want one bag to do two jobs. It is less compelling for buyers who need a conventional station to sit in a garage, cabin, or home office. For backpack users, it reduces separate hardware and keeps power and essentials together.
 
@@ -97,8 +93,6 @@ The specialized format also limits its broader appeal. It makes a load of gear e
 The Handsfree 2 combines a 512Wh battery, 700W output, and a backpack form factor. That makes it more useful for mobile work than a tiny power bank, but less capable than a larger stationary power station for long outages or higher-draw appliances. It occupies a middle ground between personal charging and conventional backup.
 
 ![BLUETTI Handsfree 2 open backpack compartments with power module](/images/posts/portable-power-stations/bluetti_hands_free_2/bluetti_hands_free_2_angle3.webp)
-
-*BLUETTI product page (Manufacturer product image)*
 
 For a day on the move, the station can cover phones, laptop charging, lights, camera gear, and small accessories. It also suits people carrying tools or devices between locations, such as on-site workers, field teams, campers, and outdoor content creators. In these settings, a conventional power station can be awkward to move.
 
@@ -115,8 +109,6 @@ An independent tester measured about 8.3W with the AC inverter on and nothing co
 The strongest case for the BLUETTI Handsfree 2 is an existing mobile workflow. Field technicians, event crews, mobile creators, and outdoor workers can carry power without dragging a bulky box. Travelers can also use one pack for personal gear and battery power instead of carrying a separate battery tote.
 
 ![BLUETTI Handsfree 2 removable power module rear view](/images/posts/portable-power-stations/bluetti_hands_free_2/bluetti_hands_free_2_angle5.webp)
-
-*BLUETTI product page (Manufacturer product image)*
 
 These users choose the Handsfree 2 for convenience, portability, and power while staying mobile, rather than maximum runtime. In that role, the backpack form is central to the product's use case and distinguishes it from a conventional portable battery.
 

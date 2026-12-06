@@ -95,11 +95,7 @@ The E3600LFP Bundle prioritizes a large battery, broad output selection, and rep
 
 ![Pecron E3600LFP bundle front view with multiple folding solar panels](/images/posts/portable-power-stations/pecron_e3600lfp_bundle/pecron_e3600lfp_bundle_angle4.webp)
 
-*Pecron product page (Manufacturer product image)*
-
 ![Pecron E3600LFP bundle with expansion batteries and transport cart](/images/posts/portable-power-stations/pecron_e3600lfp_bundle/pecron_e3600lfp_bundle_angle2.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 A trolley is practical even if it is not glamorous. If the system lives in a camper, cabin, or home backup corner, a wheeled base makes it easier to move and more portable than a box that stays in the driveway. The panel also gives the battery a solar charging option beyond emergency use.
 
@@ -115,8 +111,6 @@ The core station holds 3,072Wh of LiFePO4, enough for everyday and emergency use
 
 ![Pecron E3600LFP bundle stacked on an expansion battery on the wheeled cart](/images/posts/portable-power-stations/pecron_e3600lfp_bundle/pecron_e3600lfp_bundle_angle5.webp)
 
-*Pecron product page (Manufacturer product image)*
-
 LiFePO4 handles repeated cycling better than lower-quality lithium chemistries, and Pecron rates the pack for 3,500+ cycles to 80% capacity. That is a useful rating for a large station intended for repeated use. The E3600LFP is positioned as a workhorse, and the chemistry supports that role.
 
 AC charging reaches 3,200W with a 30A cable, making the system more practical to refill between uses. A large battery that takes all day to recharge loses value. Solar input reaches 2,400W through dual XT60 inputs, a strong ceiling for this class.
@@ -130,8 +124,6 @@ The 2,400W ceiling is useful only if the panels, wiring, charge controller, and 
 The 3,600W inverter is this model's defining performance feature. Pecron rates it at 3,600W continuous with a 7,000W surge, placing it among stronger mid-sized portable batteries rather than small emergency units. It can cover household or worksite equipment such as routers and laptops, lighting, a refrigerator, power tools, and other moderate loads. Buyers who have outgrown small stations may value the extra headroom.
 
 ![Pecron E3600LFP bundle angled beside stacked expansion batteries and cart](/images/posts/portable-power-stations/pecron_e3600lfp_bundle/pecron_e3600lfp_bundle_angle3.webp)
-
-*Pecron product page (Manufacturer product image)*
 
 The bundle combines a battery pack with a substantial inverter system. For many buyers, that matters more than a polished manual or deeper app ecosystem. It suits someone who wants to run a range of loads without constantly hitting the output limit.
 

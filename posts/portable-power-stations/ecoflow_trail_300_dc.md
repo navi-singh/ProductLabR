@@ -118,11 +118,7 @@ to a pack or put in a camera bag, and its built-in light suits camp and tent use
 
 ![EcoFlow TRAIL 300 DC](/images/posts/portable-power-stations/ecoflow_trail_300_dc/ecoflow_trail_300_dc_angle4.webp)
 
-*EcoFlow (Manufacturer product image)*
-
 ![EcoFlow TRAIL 300 DC](/images/posts/portable-power-stations/ecoflow_trail_300_dc/ecoflow_trail_300_dc_angle2.webp)
-
-*EcoFlow (Manufacturer product image)*
 
 The battery inside is lithium iron phosphate, the same chemistry EcoFlow uses across its
 larger stations. In a small unit that gets charged and drained constantly on trips, LFP's
@@ -151,11 +147,7 @@ gear. It cannot run anything that needs more than 300W or requires AC.
 
 ![EcoFlow TRAIL 300 DC](/images/posts/portable-power-stations/ecoflow_trail_300_dc/ecoflow_trail_300_dc_angle5.webp)
 
-*EcoFlow (Manufacturer product image)*
-
 ![EcoFlow TRAIL 300 DC](/images/posts/portable-power-stations/ecoflow_trail_300_dc/ecoflow_trail_300_dc_angle3.webp)
-
-*EcoFlow (Manufacturer product image)*
 
 The USB-C implementation is the standout. Both USB-C ports are rated at 140W bidirectional,
 meaning each can fast-charge a modern USB-C laptop or recharge the TRAIL itself at up to that

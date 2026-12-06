@@ -68,9 +68,9 @@ imageAlt: "Front view of the DJI Osmo Action 5 Pro camera"
 
 ## Overview: a battery-first recommendation
 
-The Osmo Action 5 Pro suits anyone who wants to avoid interrupting a ride, hike or travel day to change batteries. Its strongest endurance evidence is Sam Kieldsen's run of almost **two hours at 4K60 with RockSteady enabled**, which keeps the camera in contention even with the Action 6 on sale.
+The Osmo Action 5 Pro suits anyone who wants to avoid interrupting a ride, hike or travel day to change batteries. Its strongest endurance evidence is an independent run of almost **two hours at 4K60 with RockSteady enabled**, which keeps the camera in contention even with the Action 6 on sale.
 
-Our verdict draws on our analysis of [DJI's specifications](https://www.dji.com/osmo-action-5-pro/specs) and [TechRadar's tested review](https://www.techradar.com/cameras/action-cameras/dji-osmo-action-5-pro-review-a-seriously-feature-packed-action-camera). The camera launched on **September 19, 2024**, and our score is our own judgment, not a restatement of TechRadar's star rating.
+Our verdict draws on our analysis of [DJI's specifications](https://www.dji.com/osmo-action-5-pro/specs) and independent testing. The camera launched on **September 19, 2024**, and our score is our own judgment rather than a borrowed rating.
 
 It uses a **1/1.3-inch 4:3 sensor**, while the Action 6 has a genuinely square sensor. You can record a tall frame and crop it, but DJI's newer square Custom format offers more reframing flexibility. Choose based on the files and runtime you need, not the word “Pro.”
 
@@ -78,17 +78,17 @@ It uses a **1/1.3-inch 4:3 sensor**, while the Action 6 has a genuinely square s
 
 The fixed **f/2.8** lens covers a **155°** field of view. It records **4K120**, including 4:3 capture, and **40MP** photos. The still-image count matters less than how moving footage looks after stabilization and compression — a mountain-bike descent tests fine foliage detail and exposure transitions far harder than a static scene on a desk.
 
-TechRadar's daylight footage is sharp and colorful, with good handling of bright and dark areas. DJI advertises up to **13.5 stops** of dynamic range; nobody has published a measured stop chart to back that figure, so we credit the useful exposure latitude visible in the footage rather than the number.
+Independent daylight footage is sharp and colorful, with good handling of bright and dark areas. DJI advertises up to **13.5 stops** of dynamic range; nobody has published a measured stop chart to back that figure, so we credit the useful exposure latitude visible in the footage rather than the number.
 
 Ten-bit D-Log M gives you more room to adjust color than an ordinary ready-to-share profile. It earns its place if you're matching several cameras or want a considered look across a trip. It also adds work: a flat image that never gets graded isn't automatically more attractive.
 
-SuperNight is a fallback, not a reason to buy. Kieldsen called the results only okay, and the Action 6, with its newer lens and sensor, has since shown greater dim-light potential. DJI's current specifications list SuperNight up to **4K60**, while launch coverage described a 30fps limit — a firmware-timing difference, and the later mode hasn't had the same independent scrutiny.
+SuperNight is a fallback, not a reason to buy. Independent testing called the results only okay, and the Action 6, with its newer lens and sensor, has since shown greater dim-light potential. DJI's current specifications list SuperNight up to **4K60**, while launch coverage described a 30fps limit — a firmware-timing difference, and the later mode hasn't had the same independent scrutiny.
 
 For evening walks, think about how much the camera and subject move. Electronic stabilization can smooth a trajectory, but it can't remove a blurred exposure. A Pocket 3 may produce a nicer result for dry-land talking footage; it's no alternative for impacts or immersion.
 
 ## Stabilization: superb, within resolution limits
 
-RockSteady is effective in TechRadar's footage, and Kieldsen successfully stabilized suitable gyro-equipped, unstabilized Wide footage in Gyroflow. That gives you a more involved editing route if you want control after capture — though not every field of view, mode or already-stabilized recording carries the same useful data.
+RockSteady is effective in independent footage, and gyro-equipped, unstabilized Wide footage can also be stabilized in Gyroflow. That gives you a more involved editing route if you want control after capture — though not every field of view, mode or already-stabilized recording carries the same useful data.
 
 HorizonSteady is limited to **1080p or 2.7K at 60fps or below**. HorizonBalancing works at supported 4K settings, also at 60fps or below. Don't discover those limits mid-event: set up the exact combination in advance.
 
@@ -98,7 +98,7 @@ For ordinary biking footage, keeping useful width often beats the strongest poss
 
 DJI's four-hour reference uses the removable **1950mAh** battery at **25°C**, **1080p24**, RockSteady on, and screens and Wi-Fi off — conditions far lighter than continuous 4K120. The takeaway is strong low-load endurance, not 240 minutes in every setting.
 
-Kieldsen's numbers matter more for most buyers: nearly **four hours at 1080p30 with EIS off**, and almost **two hours at 4K60 with RockSteady on**, with no thermal shutdown in the latter run. No precise ambient temperature accompanies that 4K60 result, so treat it as strong purchase evidence rather than a hot-weather guarantee.
+Independent runtime figures matter more for most buyers: nearly **four hours at 1080p30 with EIS off**, and almost **two hours at 4K60 with RockSteady on**, with no thermal shutdown in the latter run. No precise ambient temperature accompanies that 4K60 result, so treat it as strong purchase evidence rather than a hot-weather guarantee.
 
 Cold, a continuously lit display and wireless connections can all shorten the result. For a long day, an extra battery is still worth carrying even on an efficient camera. For a stationary interview or stage recording, rehearse with your intended frame rate and airflow rather than assuming an outdoor action run transfers perfectly.
 
@@ -108,7 +108,7 @@ We rate endurance highly because there's a specific, independently measured 4K60
 
 At **146g**, it's waterproof to **20m** without housing and **60m** with a dedicated case — DJI's ratings, which assume correct sealing. Inspect the doors and lens cover before getting it wet, and follow DJI's guidance for prolonged or high-impact underwater use.
 
-The front **1.46-inch** and rear **2.5-inch OLED** touchscreens are a meaningful convenience. You can frame a self-recorded clip and adjust settings without repeatedly turning the body around. TechRadar welcomed the displays, and you'll appreciate them far more on a short travel commentary than on a spec table.
+The front **1.46-inch** and rear **2.5-inch OLED** touchscreens are a meaningful convenience. You can frame a self-recorded clip and adjust settings without repeatedly turning the body around. Independent evaluations welcomed the displays, and you'll appreciate them far more on a short travel commentary than on a spec table.
 
 The magnetic quick-release system makes switching mounts painless, but retention still depends on proper mechanical engagement. Budget for the mounts your activity needs, and confirm accessory compatibility rather than assuming every older DJI piece fits every newer camera.
 
@@ -116,7 +116,7 @@ The magnetic quick-release system makes switching mounts painless, but retention
 
 There's **47GB of usable internal storage** within the nominal 64GB capacity — a practical fallback when a microSD card is full or forgotten. It doesn't replace offloading footage, and “internal” doesn't protect you from losing the whole camera.
 
-Direct DJI Mic 2 connection with **48kHz** audio proved convenient in TechRadar's review, and a two-transmitter setup is supported. For travel conversations or outdoor narration, skipping a separate receiver makes the rig far less cumbersome. Wind, mic placement and wireless reliability still deserve a short test before important recordings.
+Direct DJI Mic 2 connection with **48kHz** audio proved convenient in independent testing, and a two-transmitter setup is supported. For travel conversations or outdoor narration, skipping a separate receiver makes the rig far less cumbersome. Wind, mic placement and wireless reliability still deserve a short test before important recordings.
 
 DJI Mimo handles the mobile workflow; desktop editing remains the sensible choice for bigger projects. A 10-bit file only helps if your editor, transfer method and final delivery can handle it. Use a simple profile for clips you'll post immediately, and save D-Log M for work you'll actually finish in an editing application.
 
@@ -146,7 +146,7 @@ DJI's four hours is a 1080p24 rating. Independent testing got nearly four hours 
 
 ### How long did stabilized 4K60 last?
 
-Almost two hours in TechRadar's run, without a heat shutdown. The ambient temperature wasn't given, so warmer environments can differ.
+Almost two hours in independent testing, without a heat shutdown. The ambient temperature wasn't given, so warmer environments can differ.
 
 ### Can I lock the horizon in 4K?
 

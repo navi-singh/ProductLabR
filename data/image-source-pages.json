@@ -25,22 +25,16 @@
         "url": "https://www.ankersolix.com/products/b1755116"
       }
     ],
+    "anker_solix_f1500": [
+      {
+        "brand": "Anker",
+        "url": "https://www.ankersolix.com/ca/products/f1500"
+      }
+    ],
     "anker_solix_s2000": [
       {
         "brand": "Anker",
         "url": "https://www.ankersolix.com/products/s2000-portable-power-station"
-      }
-    ],
-    "dji_power_1000_v2": [
-      {
-        "brand": "DJI",
-        "url": "https://www.djiusa.com/products/dji-power-1000-v2"
-      }
-    ],
-    "dji_power_500": [
-      {
-        "brand": "DJI",
-        "url": "https://store.dji.com/product/dji-power-500"
       }
     ],
     "bluetti_ac500": [
@@ -67,6 +61,54 @@
         "url": "https://www.bluettipower.com/products/ac200l"
       }
     ],
+    "bose_qc_ultra_headphones": [
+      {
+        "brand": "Bose",
+        "url": "https://www.bose.com/p/headphones/bose-quietcomfort-ultra-headphones/QCUH-HEADPHONEARN.html"
+      }
+    ],
+    "bose_quietcomfort_45": [
+      {
+        "brand": "Bose",
+        "url": "https://www.bose.com/pxp/bose-quietcomfort-45-headphones"
+      }
+    ],
+    "dji_osmo_360": [
+      {
+        "brand": "DJI",
+        "url": "https://us.store.dji.com/products/osmo-360-standard-combo"
+      }
+    ],
+    "dji_osmo_360_ii": [
+      {
+        "brand": "DJI",
+        "url": "https://www.dji.com/media-center/announcements/dji-release-osmo-360-2"
+      }
+    ],
+    "dji_osmo_action_4": [
+      {
+        "brand": "DJI",
+        "url": "https://us.store.dji.com/products/osmo-action-4"
+      }
+    ],
+    "dji_osmo_action_6": [
+      {
+        "brand": "DJI",
+        "url": "https://us.store.dji.com/products/osmo-action-6"
+      }
+    ],
+    "dji_power_1000_v2": [
+      {
+        "brand": "DJI",
+        "url": "https://www.djiusa.com/products/dji-power-1000-v2"
+      }
+    ],
+    "dji_power_500": [
+      {
+        "brand": "DJI",
+        "url": "https://store.dji.com/product/dji-power-500"
+      }
+    ],
     "ecoflow_delta_3_1000_air": [
       {
         "brand": "EcoFlow",
@@ -89,6 +131,72 @@
       {
         "brand": "EcoFlow",
         "url": "https://uk.ecoflow.com/products/river-3-plus-wireless-portable-power-station"
+      }
+    ],
+    "google_pixel_buds_2": [
+      {
+        "brand": "Google",
+        "url": "https://blog.google/products-and-platforms/products/pixel-buds/pixel-buds-now-available/"
+      }
+    ],
+    "gopro_hero12_black": [
+      {
+        "brand": "GoPro",
+        "url": "https://gopro.com/en/is/shop/cameras/hero12-black/CHDHX-121-master.html"
+      }
+    ],
+    "gopro_hero13_black": [
+      {
+        "brand": "GoPro",
+        "url": "https://gopro.com/en/us/shop/cameras/buy/hero13black/CHDHX-131-master.html"
+      }
+    ],
+    "gopro_hero_2024": [
+      {
+        "brand": "GoPro",
+        "url": "https://gopro.com/en/us/shop/cameras/buy/hero/CHDHF-131-master.html"
+      }
+    ],
+    "gopro_lit_hero": [
+      {
+        "brand": "GoPro",
+        "url": "https://gopro.com/en/us/shop/cameras/buy/lit-hero/CHDHF-132-master.html"
+      }
+    ],
+    "gopro_mission_1": [
+      {
+        "brand": "GoPro",
+        "url": "https://gopro.com/en/us/shop/buy-cameras/mission-1-series?product-id=CHDHW-001-master"
+      }
+    ],
+    "gopro_mission_1_pro": [
+      {
+        "brand": "GoPro",
+        "url": "https://gopro.com/en/us/shop/buy-cameras/mission-1-series?product-id=CHDHW-011-master"
+      }
+    ],
+    "gopro_mission_1_pro_ils": [
+      {
+        "brand": "GoPro",
+        "url": "https://gopro.com/en/us/shop/learn-cameras/mission-1-pro-ils"
+      }
+    ],
+    "sony_wf1000xm5": [
+      {
+        "brand": "Sony",
+        "url": "https://electronics.sony.com/audio/headphones/truly-wireless-earbuds/p/wf1000xm5-b"
+      }
+    ],
+    "sony_wh1000xm4": [
+      {
+        "brand": "Sony",
+        "url": "https://electronics.sony.com/audio/headphones/headband/p/wh1000xm4-b"
+      }
+    ],
+    "sony_wh1000xm5": [
+      {
+        "brand": "Sony",
+        "url": "https://electronics.sony.com/audio/headphones/headband/p/wh1000xm5-b"
       }
     ]
   }

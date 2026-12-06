@@ -23,6 +23,7 @@ import {
   WhatWeChecked,
 } from '../../../components/article/ReviewTrustModules';
 import ProductImage from '../../../components/article/ProductImage';
+import { ProductSpecHeroFallback } from '../../../components/article/ProductSpecHeroFallback';
 import RetailerLinks from '../../../components/article/PriceButton';
 import ArticleContent from '../../../components/article/ArticleContent';
 import { AuthorBio } from '../../../components/article/AuthorBio';
@@ -222,8 +223,16 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         className="mb-4 text-center"
       />
 
-      {/* Product Image */}
-      {metadata.productImage && <ProductImage src={metadata.productImage} alt={metadata.imageAlt || metadata.title} />}
+      {/* Product Image or Key Specs Hero Overview */}
+      {metadata.productImage ? (
+        <ProductImage src={metadata.productImage} alt={metadata.imageAlt || metadata.title} />
+      ) : (
+        <ProductSpecHeroFallback
+          metadata={metadata}
+          categoryName={category?.name}
+          calculatedOverallScore={showRating ? calculatedOverallScore : undefined}
+        />
+      )}
 
       {/* Main Content Grid */}
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-4">

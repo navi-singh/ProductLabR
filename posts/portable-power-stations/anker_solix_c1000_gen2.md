@@ -89,8 +89,6 @@ The Anker SOLIX C1000 Gen 2 is a fast 1kWh station for buyers who prefer one com
 
 ![Anker SOLIX C1000 Gen 2 rear panel with DC input ports](/images/posts/portable-power-stations/anker_solix_c1000_gen2/anker_solix_c1000_gen2_angle5.webp)
 
-*Anker product page (Manufacturer product image)*
-
 The C1000 Gen 2 cannot accept an expansion battery. The older Anker SOLIX C1000 is slower and slightly heavier, but it can grow. The Gen 2 is therefore a high-output, quick-refill station for a fridge, networking gear, CPAP machine, tools, and weekend equipment, rather than a starting point for a whole-home battery system.
 
 The Gen 2 is smaller and lighter than the older C1000, and Anker rates it to retain 80% capacity after 4,000 cycles. This review draws on Anker's published specifications and comparison data; the recharge and longevity figures are ratings, not measured results. The C1000 Gen 2 is the better fit when portability and recharge time matter more than future capacity.
@@ -100,8 +98,6 @@ The Gen 2 is smaller and lighter than the older C1000, and Anker rates it to ret
 At 15.12 by 8.19 by 9.61 inches and 24.9 pounds, the unit is substantial but manageable for one adult to lift from a floor or car trunk. Its proportions are practical rather than especially slim. It can fit under a desk or on a shelf, though the depth and weight become noticeable if you carry it down a trail instead of from a vehicle to a campsite.
 
 ![Anker SOLIX C1000 Gen 2 straight front view showing AC outlets](/images/posts/portable-power-stations/anker_solix_c1000_gen2/anker_solix_c1000_gen2_angle2.webp)
-
-*Anker product page (Manufacturer product image)*
 
 The physical layout includes a front display, switched output groups, and separate input controls. Anker rates the unit for 10 connected devices, and the screen shows power flow and remaining capacity. That is useful during an outage because you can check whether a load is drawing power before suspecting a battery problem.
 
@@ -114,8 +110,6 @@ The five-year warranty is an advantage at this price, though it does not promise
 The main upgrade is output. The C1000 Gen 2 is rated for 2,000W continuous and 3,000W peak output, compared with the original C1000's 1,800W continuous rating. That extra margin helps with appliances that have startup surges and with several moderate loads at once. It does not turn a 1,024Wh battery into long-duration home backup: wattage determines what can start, while watt-hours determine how long it can run.
 
 ![Anker SOLIX C1000 Gen 2 rear view showing the back panel](/images/posts/portable-power-stations/anker_solix_c1000_gen2/anker_solix_c1000_gen2_angle3.webp)
-
-*Anker product page (Manufacturer product image)*
 
 AC input reaches 1,600W, and Anker rates a full recharge at 49 minutes with UltraFast Charging enabled. That is a best-case figure. Actual time depends on the starting state, temperature, charging mode, and whether the unit is powering something at the same time. A fast refill can still return the station to service between outages without leaving it connected overnight.
 
@@ -134,8 +128,6 @@ An independent tester observed about 13.8W with the inverter on and no load. Tha
 The missing expansion port is the defining ownership decision. A 1,024Wh station can cover a refrigerator's cycling load, internet equipment, lights, laptops, and phone charging for a useful outage window, but the duration changes quickly when a resistive heater, kettle, microwave, or induction cooktop enters the picture. The C1000 Gen 2 can power those devices within its inverter limit; it cannot make the stored energy last longer.
 
 ![Anker SOLIX C1000 Gen 2 side angle showing the rear panel](/images/posts/portable-power-stations/anker_solix_c1000_gen2/anker_solix_c1000_gen2_angle4.webp)
-
-*Anker product page (Manufacturer product image)*
 
 Fixed capacity also means there is no extra battery to balance, second box to store, or expansion cable to misplace. For an apartment resident, traveler, or camper who wants a self-contained emergency kit, the simpler system is easier to budget and move. The limitation is permanent for a homeowner planning staged backup; Anker points buyers who need expansion toward the older C1000.
 

@@ -79,7 +79,6 @@ gallery:
 
 ## Introduction: the cheapest sensible way into portable power
 
-
 Portable-power coverage often focuses on two-kilowatt-hour boxes that can back a
 refrigerator through an outage, while smaller stations get less attention. First-time
 buyers may have a simpler question: what is the least they can spend to keep phones, a
@@ -106,11 +105,7 @@ footprint suits a desk, a vehicle footwell, or a tent vestibule.
 
 ![EcoFlow RIVER 3 Plus](/images/posts/portable-power-stations/ecoflow_river_3_plus/ecoflow_river_3_plus_angle4.webp)
 
-*EcoFlow (Manufacturer product image)*
-
 ![EcoFlow RIVER 3 Plus](/images/posts/portable-power-stations/ecoflow_river_3_plus/ecoflow_river_3_plus_angle2.webp)
-
-*EcoFlow (Manufacturer product image)*
 
 The compact body limits the port layout. The station carries AC, USB-A, USB-C, and DC
 outputs, but EcoFlow doesn't provide reliable counts or per-port wattages. It does not
@@ -142,8 +137,6 @@ anything sensitive to voltage.
 
 ![EcoFlow RIVER 3 Plus](/images/posts/portable-power-stations/ecoflow_river_3_plus/ecoflow_river_3_plus_angle3.webp)
 
-*EcoFlow (Manufacturer product image)*
-
 Within that 600W envelope, the RIVER 3 Plus covers its intended loads: laptops, phones,
 a monitor, a router, camp lighting, a fan, or a CPAP machine overnight. EcoFlow rates
 it for "up to 2x runtime for light-wattage appliances," a claim tied to its
@@ -172,8 +165,6 @@ capable single unit. The RIVER 3 Plus answers back on price and on the wire-free
 path: start at $299, add capacity only when you actually need it.
 
 ![EcoFlow RIVER 3 Plus](/images/posts/portable-power-stations/ecoflow_river_3_plus/ecoflow_river_3_plus_angle5.webp)
-
-*EcoFlow (Manufacturer product image)*
 
 **vs. Bluetti Elite 100 V2 ($499, 1,024Wh).** These are not really the same purchase.
 The Bluetti holds 1,024Wh, runs an 1,800W inverter and accepts up to 1,000W of solar —

@@ -129,11 +129,7 @@ transitions between a garage, a driveway and a vehicle tailgate manageable for o
 
 ![Anker SOLIX F3000](/images/posts/portable-power-stations/anker_solix_f3000/anker_solix_f3000_angle4.webp)
 
-*Anker (Manufacturer product image)*
-
 ![Anker SOLIX F3000](/images/posts/portable-power-stations/anker_solix_f3000/anker_solix_f3000_angle2.webp)
-
-*Anker (Manufacturer product image)*
 
 The most important construction detail is the certification. The F3000 is UL9540
 certified, the standard for energy-storage systems, covering the
@@ -166,11 +162,7 @@ a campsite, that headroom is exactly the right specification to prioritise.
 
 ![Anker SOLIX F3000](/images/posts/portable-power-stations/anker_solix_f3000/anker_solix_f3000_angle5.webp)
 
-*Anker (Manufacturer product image)*
-
 ![Anker SOLIX F3000](/images/posts/portable-power-stations/anker_solix_f3000/anker_solix_f3000_angle3.webp)
-
-*Anker (Manufacturer product image)*
 
 Capacity behaves the way LiFePO4 capacity always does. The 3,072Wh nameplate becomes
 roughly 2,600 to 2,750Wh at the outlet after inverter conversion losses, and it scales

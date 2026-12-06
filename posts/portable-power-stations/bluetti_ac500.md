@@ -79,8 +79,6 @@ The BLUETTI AC500 is a 5,000W inverter, charger, display, and port hub that draw
 
 ![BLUETTI AC500 three-quarter front view with display and outlets](/images/posts/portable-power-stations/bluetti_ac500/bluetti_ac500_angle4.webp)
 
-*BLUETTI product page (Manufacturer product image)*
-
 Our verdict draws on BLUETTI's published specifications and catalog records rather than our own testing. The AC500 can anchor a fixed home-backup setup, an RV with serious electrical demands, or an off-grid system that will grow over time. It is a poor fit for someone who wants to charge one box and take it camping: there is no internal battery, so the inverter cannot operate by itself. A first-time buyer also needs to budget for at least one expansion battery, the large interconnect cable, and potentially a transfer switch or home-integration hardware.
 
 BLUETTI introduced the AC500 platform in 2022 through its [official crowdfunding campaign](https://www.indiegogo.com/projects/bluetti-ac500-the-most-powerful-solar-generator). The current US catalog record for the AC500+B300S kit dates from late 2024 and was published in January 2025. In 2026, you're buying a mature design, not a new-generation station. Its strengths are still substantial, but newer platforms have made 240V integration and easier portability more common.
@@ -91,8 +89,6 @@ The AC500’s physical design is dominated by its role as stationary equipment. 
 
 ![BLUETTI AC500 front panel mounted above B300S battery](/images/posts/portable-power-stations/bluetti_ac500/bluetti_ac500_angle2.webp)
 
-*BLUETTI product page (Manufacturer product image)*
-
 The port selection is more useful than the usual collection of USB sockets. You get 120V receptacles alongside 30A, L14-30, and 50A connections, which gives the AC500 a plausible path into an RV or a properly installed selected-circuit backup panel. Those connectors are also a warning: this is not just a weekend cooler-and-laptop product. A transfer switch must isolate a home from the grid, and permanent wiring belongs with a qualified electrician. Never backfeed a household panel through an improvised cable.
 
 The front display and BLUETTI app are valuable because the system can be spread across a garage, utility room, or RV compartment. Monitoring input, output, state of charge, and charging behavior remotely is more useful here than on a small station that sits beside your chair. The interface cannot remove the physical friction, though. Batteries must be connected, cables must be routed cleanly, and the units need ventilation and a dry storage location.
@@ -102,8 +98,6 @@ The front display and BLUETTI app are valuable because the system can be spread 
 The AC500’s battery flexibility is its best reason to exist. The B300S is a 3,072Wh LiFePO4 battery, and BLUETTI’s catalog offers configurations with one, two, or three B300S packs: 3,072Wh, 6,144Wh, or 9,216Wh. The batteries are not a hidden accessory; they are the system. A single AC500 without one is effectively an expensive control box.
 
 ![BLUETTI AC500 top view showing wireless charging pads](/images/posts/portable-power-stations/bluetti_ac500/bluetti_ac500_angle5.webp)
-
-*BLUETTI product page (Manufacturer product image)*
 
 This modularity works well for staged buying. A homeowner can begin with one B300S for refrigeration, networking, lighting, and device charging, then add another pack when a longer outage or heavier daily load justifies it. The same inverter remains in service as storage grows. That is more sensible than replacing an all-in-one station every time your backup plan gets bigger.
 
@@ -116,8 +110,6 @@ BLUETTI also supports a two-AC500 arrangement, rated for 240V output and up to 3
 The headline number is 5,000W of continuous AC output, with a 10,000W peak rating. That is enough inverter capacity for demanding tools, kitchen appliances, pumps, and many well-chosen backup circuits. It also gives motor loads more starting headroom than the 1,000W-to-2,000W stations that dominate ordinary camping shelves.
 
 ![BLUETTI AC500 angled front view showing side connectors](/images/posts/portable-power-stations/bluetti_ac500/bluetti_ac500_angle3.webp)
-
-*BLUETTI product page (Manufacturer product image)*
 
 Output capability is not the same as unlimited runtime. At a steady 500W load, a 3,072Wh battery contains roughly 6.1 hours of idealized energy before conversion losses and reserve limits. At 1,000W, the same arithmetic drops to about 3.1 hours. Those are planning estimates, not lab results, and actual runtime varies with temperature, battery age, inverter efficiency, and the load’s duty cycle. A refrigerator that cycles on and off can last far longer than a continuously running 500W heater, even though both may be described loosely as “500W appliances.”
 

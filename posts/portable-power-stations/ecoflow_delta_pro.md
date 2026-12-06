@@ -83,13 +83,11 @@ The EcoFlow DELTA Pro remains a formidable battery, though it is not a casual ca
 
 ![EcoFlow DELTA Pro paired with an extra battery module](/images/posts/portable-power-stations/ecoflow_delta_pro/ecoflow_delta_pro_angle4.webp)
 
-*EcoFlow product page (Manufacturer product image)*
-
 EcoFlow rates the DELTA Pro at 3,600Wh with a 3,600W continuous pure-sine inverter, up to 1,600W of solar input, and up to 2,400W of AC charging. It can accept extra batteries, feed demanding appliances, and integrate with EcoFlow's home-energy accessories. The base station weighs about 99lb before you add anything.
 
 The DELTA Pro suits buyers who need high-output backup power in a garage, vehicle, workshop, or RV and can move it with wheels or a cart. It is a poor fit for anyone planning to carry a battery down a trail regularly. Here, portable describes the form factor and transport options, not the lifting experience.
 
-Our verdict draws on our analysis of EcoFlow's published specifications and independent reviews from TechRadar, PCMag and Tom's Guide.
+Our verdict draws on our analysis of EcoFlow's published specifications and independent reviews.
 
 ## Design, controls, and setup: movable, not liftable
 
@@ -97,11 +95,9 @@ The DELTA Pro has a large central battery with wheels and a telescoping handle. 
 
 ![EcoFlow DELTA Pro straight front view with display and outlets](/images/posts/portable-power-stations/ecoflow_delta_pro/ecoflow_delta_pro_angle2.webp)
 
-*EcoFlow product page (Manufacturer product image)*
-
 At roughly 25 by 11.2 by 16.4 inches, it fits in a utility room or the cargo area of a large vehicle, but needs deliberate storage. Keep the vents, charging ports, and handle accessible instead of burying it under camping gear.
 
-The display and app help manage the operating choices of a system this size. The front panel reports charge and load information; the EcoFlow app adds remote monitoring, output controls, charging settings, and firmware management. TechRadar and PCMag both identify the interface and app as practical strengths, and they matter at this scale.
+The display and app help manage the operating choices of a system this size. The front panel reports charge and load information; the EcoFlow app adds remote monitoring, output controls, charging settings, and firmware management. Independent reviews identify the interface and app as practical strengths, and they matter at this scale.
 
 Setting up the station is straightforward: charge it, connect a load, and select the relevant AC, DC, or USB output. Building a larger system takes more planning. Extra batteries, solar panels, an alternator charger, a Smart Generator, or home-transfer equipment each add compatibility and installation decisions. EcoFlow's broad ecosystem is useful, but the accessories can turn one purchase into a much larger project.
 
@@ -110,8 +106,6 @@ Setting up the station is straightforward: charge it, connect a load, and select
 The 3,600Wh LFP battery is the DELTA Pro's core advantage. EcoFlow's lithium iron phosphate chemistry suits regular cycling better than the older lithium-ion chemistry used in many early high-capacity stations. The capacity can support an outage kit, RV loads, or a workshop without immediately forcing every device into a low-power compromise.
 
 ![EcoFlow DELTA Pro rear side view showing wheels and cooling fans](/images/posts/portable-power-stations/ecoflow_delta_pro/ecoflow_delta_pro_angle3.webp)
-
-*EcoFlow product page (Manufacturer product image)*
 
 Charging flexibility is strong for the platform's age. EcoFlow rates AC input at up to 2,400W and solar input at up to 1,600W. It quotes roughly 0–80% AC charging in 2.7 hours under its stated conditions. That is a manufacturer rating, not a promise for every outlet, temperature, battery age, or charging mode. The last part of a charge can take longer as the system balances and tapers input.
 
@@ -125,15 +119,13 @@ The 3,600W continuous inverter should guide a purchase. It provides meaningful h
 
 ![EcoFlow DELTA Pro with smart generator adapter beside the unit](/images/posts/portable-power-stations/ecoflow_delta_pro/ecoflow_delta_pro_angle5.webp)
 
-*EcoFlow product page (Manufacturer product image)*
-
 EcoFlow advertises X-Boost up to 4,500W. The mode can let some compatible resistive appliances operate by reducing voltage or otherwise managing the load. It does not turn the DELTA Pro into a 4,500W inverter. A compressor, pump, air conditioner, or tool with a difficult startup can still trip the station. Plan around 3,600W continuous output and verify the appliance's running and starting requirements.
 
 This matters for home backup. A refrigerator may run comfortably once its compressor is moving, yet still demand a short startup surge that exposes a marginal setup. The DELTA Pro's published 7,200W surge figure provides useful context, but surge behavior depends on duration and the exact load. Test critical equipment before an outage rather than relying on a headline number.
 
 EcoFlow positions the DELTA Pro as an emergency backup system. Its approximately 20ms EPS transfer specification can keep many household electronics powered when the grid drops, but it does not guarantee zero interruption and is not a substitute for a certified medical UPS. Test computers, network equipment, and sensitive devices in the configuration you intend to rely on.
 
-TechRadar, PCMag, and Tom's Guide share our view of the tradeoff: the DELTA Pro supplies unusually high output and capacity for a consumer station, but its weight and price make it equipment for planned deployment. That assessment is about use cases, not a promise that every appliance will run for a fixed number of hours.
+Independent reviews share our view of the tradeoff: the DELTA Pro supplies unusually high output and capacity for a consumer station, but its weight and price make it equipment for planned deployment. That assessment is about use cases, not a promise that every appliance will run for a fixed number of hours.
 
 ### Idle drain
 
@@ -164,7 +156,6 @@ Buy the original DELTA Pro if you need high continuous AC output, a large LFP ba
 Skip it if you need easy lifting, frequent stair transport, or a compact camping station. It is also a poor choice if you would need to buy every accessory and the total cost approaches that of a newer home-backup platform. The DELTA Pro is most persuasive as discounted equipment with a defined role, not as an impulse purchase at its original premium.
 
 ## Verdict: a specialist buy at the right price
-
 
 The EcoFlow DELTA Pro is now a specialized recommendation. Its 3,600Wh LFP battery, 3,600W inverter, 1,600W solar input, rapid AC charging, app, and expansion path remain useful in 2026. The original July 2021 launch date does not make those capabilities irrelevant, but it does make price and physical design more important.
 
