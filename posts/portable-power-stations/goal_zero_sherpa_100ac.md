@@ -2,7 +2,6 @@
 title: "Goal Zero Sherpa 100AC Review: A 94.7Wh Travel Charger at a Hard-to-Justify $299"
 subtitle: "Pure sine wave AC, USB-C PD, and a Qi pad in a carry-on-legal package — priced far above what its watt-hours are worth"
 date: "2022-11-15"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 capacityWh: 100
 features: []

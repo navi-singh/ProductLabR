@@ -79,7 +79,6 @@ gallery:
     credit: "DJI"
     source: "DJI"
     license: "Manufacturer product image"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 bestFor:
   - "Drone pilots and video crews who want whisper-quiet operation, dual 140W USB-C PD ports, and direct SDC fast-charging for DJI drone batteries"

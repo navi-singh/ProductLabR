@@ -78,7 +78,6 @@ gallery:
     credit: "EcoFlow"
     source: "EcoFlow"
     license: "Manufacturer product image"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 bestFor:
   - "Remote workers, studio creators, and home-office users wanting 10ms UPS protection and dual 140W USB-C PD in a 1kWh expandable box"

@@ -152,9 +152,6 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
   const { metadata, content } = post;
   const formattedDate = formatArticleDate(metadata.date);
-  const displayDate = metadata.lastReviewed
-    ? `Updated ${formatArticleDate(metadata.lastReviewed)}`
-    : formattedDate;
   const calculatedOverallScore = calculateOverallScore(metadata.ratingBreakdown);
   const starRating = scoreToStarRating(calculatedOverallScore);
   const showRating = hasRatingData(metadata);
@@ -217,7 +214,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                   </>
                 )}
               </div>
-              <span className="text-xs font-medium text-neutral-500">{displayDate}</span>
+              <span className="text-xs font-medium text-neutral-500">{formattedDate}</span>
             </div>
 
             <h1 className="mt-3 font-display text-3xl font-semibold leading-[1.12] tracking-tight text-neutral-900 sm:text-4xl lg:text-[2.65rem]">

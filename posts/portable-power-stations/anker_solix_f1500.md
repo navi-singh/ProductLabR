@@ -2,7 +2,6 @@
 title: "Anker SOLIX F1500 Review: A Sensible 1.5kWh Backup Box, If You Can Verify the SKU"
 subtitle: "The 1,536Wh LiFePO4 pack and 1,800W inverter are useful outage numbers; the discontinued-looking listing, 55lb weight, and region-specific port details demand more care than the headline suggests"
 date: "2023-12-15"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 capacityWh: 1536
 features:

@@ -2,7 +2,6 @@
 title: "Bluetti EB70S Review: 716Wh of LiFePO4 That Knows Its Limits"
 subtitle: "An honest look at what an 800W, 716Wh station really runs — a weekend camper and short-outage helper, not a whole-home backup"
 date: "2021-07-15"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 capacityWh: 716
 features:

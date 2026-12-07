@@ -79,7 +79,6 @@ gallery:
     credit: "BLUETTI"
     source: "BLUETTI"
     license: "Manufacturer product image"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 bestFor:
   - "Home backup and off-grid buyers wanting native 120V/240V split-phase and 3,800W output around $1,700"

@@ -81,7 +81,6 @@ gallery:
     credit: "Pecron"
     source: "Pecron"
     license: "Manufacturer product image"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 bestFor:
   - "Value-maximizing off-grid solar and home-backup buyers wanting 3,840Wh LiFePO4, 4,200W output, and 3,000W solar input around $1,199"

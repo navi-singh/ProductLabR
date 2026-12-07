@@ -2,7 +2,6 @@
 title: "Anker SOLIX C800X Review: A 768Wh Station With Useful Camping Extras"
 subtitle: "The C800X is a compact 1,200W power station with a built-in lighting kit, but its fixed capacity limits its emergency-backup ambitions"
 date: "2024-05-05"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 capacityWh: 768
 features:

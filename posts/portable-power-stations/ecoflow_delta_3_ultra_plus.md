@@ -80,7 +80,6 @@ gallery:
     credit: "EcoFlow"
     source: "EcoFlow"
     license: "Manufacturer product image"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 bestFor:
   - "RV owners and home-backup planners wanting 3,072Wh LiFePO4 with 3,600W 120V output, 1,600W solar, and a 30A RV outlet"

@@ -2,7 +2,6 @@
 title: "Beats Studio Pro: The Cross-Platform Premium"
 subtitle: "Beats' flagship over-ears combine USB-C 24-bit/48kHz lossless audio, Personalized Spatial Audio, compact folding, and rare dual Apple/Android Find My support"
 date: "2023-09-06"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 category: "headphones"
 author: "Verdict Hound Team"

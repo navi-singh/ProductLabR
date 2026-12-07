@@ -79,7 +79,6 @@ gallery:
     credit: "Jackery"
     source: "Jackery"
     license: "Manufacturer product image"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 bestFor:
   - "Home-backup buyers wanting 3,584Wh expandable up to 21.5kWh with 3,600W continuous / 7,200W surge output at frequent $1,699 sales"

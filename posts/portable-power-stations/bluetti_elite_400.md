@@ -73,7 +73,6 @@ gallery:
     credit: "BLUETTI"
     source: "BLUETTI"
     license: "Manufacturer product image"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 bestFor:
   - "Home-outage buyers prioritizing maximum stationary LiFePO4 watt-hours (3,840Wh) around $1,499 for fridges, CPAPs, and lights"

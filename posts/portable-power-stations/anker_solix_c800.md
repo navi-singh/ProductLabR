@@ -2,7 +2,6 @@
 title: "Anker SOLIX C800 Review: 768Wh of LiFePO4 for Weekend Trips and Short Outages"
 subtitle: "A 1,200W inverter and long-life battery at $399 — a lot of capable station for camping and small loads"
 date: "2024-01-04"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 capacityWh: 768
 features:

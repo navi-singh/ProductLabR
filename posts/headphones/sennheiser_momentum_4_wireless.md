@@ -2,7 +2,6 @@
 title: "Sennheiser Momentum 4 Wireless: 60 Hours of Audiophile Sound"
 subtitle: "Sennheiser's flagship wireless headphones deliver industry-leading 60-hour ANC battery life paired with audiophile-grade 42mm acoustics, aptX Adaptive, and USB-C digital audio"
 date: "2022-10-19"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 category: "headphones"
 author: "Verdict Hound Team"

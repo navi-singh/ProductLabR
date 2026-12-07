@@ -80,7 +80,6 @@ gallery:
     credit: "EcoFlow"
     source: "EcoFlow"
     license: "Manufacturer product image"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 bestFor:
   - "Homeowners wanting massive 12,000W 120V/240V whole-home power capable of running central AC, EV chargers, and heavy circuits"

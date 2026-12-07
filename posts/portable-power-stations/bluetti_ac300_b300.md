@@ -2,7 +2,6 @@
 title: "Bluetti AC300 + B300 Review: A Modular 3,072Wh System That Grows With You"
 subtitle: "A 3,000W inverter, a battery-less head unit, and real surge headroom for compressors — how the modular design pays off and where it costs you"
 date: "2021-11-03"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 capacityWh: 3072
 features:

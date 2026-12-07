@@ -2,7 +2,6 @@
 title: "Jabra Elite 10: The Call Quality Champion"
 subtitle: "Jabra's comfort-first flagship earbuds pair semi-open ComfortFit oval EarGels, 6-microphone call clarity, tactile physical buttons, IP57 durability, and Dolby Atmos head tracking"
 date: "2023-10-30"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 category: "headphones"
 author: "Verdict Hound Team"

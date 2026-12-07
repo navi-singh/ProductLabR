@@ -2,7 +2,6 @@
 title: "Google Pixel Buds 2: Brilliant Android Integration, Outdated Hardware"
 subtitle: "The 2020 Pixel Buds made Google Assistant and translation feel effortless, but short battery life and no active noise cancellation limit their value today"
 date: "2020-05-30"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 category: "headphones"
 author: "Verdict Hound Team"

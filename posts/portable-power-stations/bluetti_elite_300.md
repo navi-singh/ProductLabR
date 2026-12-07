@@ -78,7 +78,6 @@ gallery:
     credit: "BLUETTI"
     source: "BLUETTI"
     license: "Manufacturer product image"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 bestFor:
   - "RV owners and van-lifers wanting 3,014Wh LiFePO4 and a built-in 30A RV plug in a manageable 58 lb footprint"

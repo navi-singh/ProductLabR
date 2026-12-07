@@ -2,7 +2,6 @@
 title: "Samsung Galaxy Buds3 Pro: The Best Earbuds for Android"
 subtitle: "Samsung's redesigned flagship earbuds pair dual 2-way speakers, angled Blade stems with LED lights, IP57 durability, and Galaxy AI features tailored for Samsung phones"
 date: "2024-10-01"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 category: "headphones"
 author: "Verdict Hound Team"

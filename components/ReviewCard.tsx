@@ -64,7 +64,7 @@ export function ReviewCard({ post }: ReviewCardProps) {
           </p>
         )}
         <span className="mt-auto pt-3 text-[11px] font-medium text-neutral-500">
-          {post.lastReviewed ? `Updated ${post.lastReviewed}` : post.date}
+          {post.date}
         </span>
       </div>
     </Link>

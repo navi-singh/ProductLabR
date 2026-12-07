@@ -82,7 +82,6 @@ gallery:
     credit: "Anker"
     source: "Anker"
     license: "Manufacturer product image"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 bestFor:
   - "Homeowners wanting clean, cable-free wireless battery stacking up to 30.7kWh with 7,600W continuous (10,000W turbo) 240V output"

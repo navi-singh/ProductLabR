@@ -2,7 +2,6 @@
 title: "Sony WF-1000XM5: Smaller, Smarter, Better in Every Way"
 subtitle: "Sony's fifth-generation true wireless earbuds shrink the package dramatically while advancing ANC, sound, and call quality beyond any competitor in the category"
 date: "2023-09-30"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 category: "headphones"
 author: "Verdict Hound Team"

@@ -78,7 +78,6 @@ gallery:
     credit: "Anker"
     source: "Anker"
     license: "Manufacturer product image"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 bestFor:
   - "Homeowners and off-grid RV users wanting native 6,000W 120V/240V split-phase plus a massive 3,200W solar input"

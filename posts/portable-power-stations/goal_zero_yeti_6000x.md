@@ -2,7 +2,6 @@
 title: "Goal Zero Yeti 6000X Review: A Huge Battery Undone by Chemistry and Price"
 subtitle: "6,071Wh sounds like a lot until you weigh the 2,000W output, the 106-pound bulk, the short-life NMC cells and the $4,999 sticker against what rivals do for less"
 date: "2020-12-22"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 capacityWh: 6071
 features:

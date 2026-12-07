@@ -2,7 +2,6 @@
 title: "Apple AirPods 5: The Open-Ear AirPods Finally Get Serious ANC"
 subtitle: "Apple's fifth-generation standard AirPods add an H2 chip, Active Noise Cancellation, IP57 resistance, and a smarter charging-case choice—but the $129 model has a short ANC battery"
 date: "2026-10-19"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 category: "headphones"
 author: "Verdict Hound Team"

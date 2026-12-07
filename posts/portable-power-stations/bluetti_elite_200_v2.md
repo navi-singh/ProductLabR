@@ -77,7 +77,6 @@ gallery:
     credit: "BLUETTI"
     source: "BLUETTI"
     license: "Manufacturer product image"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 bestFor:
   - "Efficiency-minded campers and outage planners wanting 2,073Wh LiFePO4 with class-leading ~94% efficiency and tiny 9.5W idle draw"

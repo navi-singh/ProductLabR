@@ -164,9 +164,7 @@ export default function Home() {
                 )}
                 <div className="mt-4 flex items-center justify-between border-t border-neutral-100 pt-4">
                   <span className="text-xs font-medium text-neutral-500">
-                    {featured.lastReviewed
-                      ? `Updated ${featured.lastReviewed}`
-                      : featured.date}
+                    {featured.date}
                   </span>
                   <Link
                     href={`/articles/${featured.slug}`}

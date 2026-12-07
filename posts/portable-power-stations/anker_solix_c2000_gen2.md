@@ -78,7 +78,6 @@ gallery:
     credit: "Anker"
     source: "Anker"
     license: "Manufacturer product image"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 bestFor:
   - "Home outage and RV buyers wanting a 2,048Wh LiFePO4 all-rounder with 2,400W output (6,000W surge) and a built-in 30A RV plug"

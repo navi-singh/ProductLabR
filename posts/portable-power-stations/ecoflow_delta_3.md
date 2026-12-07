@@ -73,7 +73,6 @@ gallery:
     credit: "EcoFlow"
     source: "EcoFlow"
     license: "Manufacturer product image"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 bestFor:
   - "Everyday home-backup and camping buyers wanting 1,024Wh expandable LiFePO4, 1,800W output, and fast 10ms UPS in a 24.7 lb chassis"

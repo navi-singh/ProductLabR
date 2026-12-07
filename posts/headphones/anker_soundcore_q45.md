@@ -2,7 +2,6 @@
 title: "Anker Soundcore Space Q45: Budget ANC That Punches Far Above Its Price"
 subtitle: "Anker's value-packed ANC headphone delivers LDAC hi-res audio, 50-hour ANC battery life, multipoint, and a hard travel case — regularly found under $100"
 date: "2022-10-05"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 category: "headphones"
 author: "Verdict Hound Team"

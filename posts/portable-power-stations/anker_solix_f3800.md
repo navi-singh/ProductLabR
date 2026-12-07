@@ -4,7 +4,6 @@ subtitle: >-
   The rare portable station that can start a well pump and back up 240V circuits
   — what its surge and split-phase output mean for whole-home use
 date: '2024-02-26'
-lastReviewed: '2026-12-06'
 evidenceLevel: 'independent-source-synthesis'
 capacityWh: 3840
 features:

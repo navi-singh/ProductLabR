@@ -76,7 +76,6 @@ gallery:
     credit: "Anker"
     source: "Anker"
     license: "Manufacturer product image"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 bestFor:
   - "Campers, remote workers, and home-backup buyers wanting 1,056Wh LiFePO4 with sub-hour HyperFlash wall charging"

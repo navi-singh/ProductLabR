@@ -80,7 +80,6 @@ gallery:
     credit: "Jackery"
     source: "Jackery"
     license: "Manufacturer product image"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 bestFor:
   - "Contractors, overlanders, and wet-weather campers who need IP65 dust/water resistance and 1-meter drop toughness"

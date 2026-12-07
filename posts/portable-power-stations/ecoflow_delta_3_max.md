@@ -76,7 +76,6 @@ gallery:
     credit: "EcoFlow"
     source: "EcoFlow"
     license: "Manufacturer product image"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 bestFor:
   - "Budget-minded 2kWh buyers who charge mainly from wall AC outlets and want 68-minute recharge and 2,400W output around $999"

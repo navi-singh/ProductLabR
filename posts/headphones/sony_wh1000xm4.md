@@ -2,7 +2,6 @@
 title: "Sony WH-1000XM4: The Gold Standard, Still Relevant"
 subtitle: "Sony's fourth-generation flagship over-ears deliver multipoint Bluetooth, LDAC hi-res audio, and 30-hour battery in a compact folding design that still outpaces many newer competitors"
 date: "2020-09-30"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 category: "headphones"
 author: "Verdict Hound Team"

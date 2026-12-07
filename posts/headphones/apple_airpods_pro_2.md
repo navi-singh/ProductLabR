@@ -2,7 +2,6 @@
 title: "Apple AirPods Pro 2: The Best Earbuds for iPhone Users"
 subtitle: "Apple's second-generation AirPods Pro deliver best-in-class ANC, a transformative Transparency mode, and personalized spatial audio in a refined, more capable package"
 date: "2022-11-09"
-lastReviewed: "2026-12-06"
 evidenceLevel: "independent-source-synthesis"
 image: "/images/posts/headphones/apple_airpods_pro_2/apple_airpods_pro_2_main.jpg"
 productImage: "/images/posts/headphones/apple_airpods_pro_2/apple_airpods_pro_2_main.jpg"
