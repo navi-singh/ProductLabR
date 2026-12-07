@@ -8,11 +8,13 @@ import { RankedProductCard } from '@/components/RankedProductCard';
 import { Newsletter } from '@/components/Newsletter';
 import AdBanner from '@/components/ads/AdBanner';
 import { ADSENSE_CONFIG } from '@/lib/adsense-config';
+import { getPostBySlug } from '@/lib/Posts';
+import { articleScore } from '@/lib/articleUtils';
 
 const PATH = '/best/headphones';
 const TITLE = 'Best Headphones & Earbuds - Expert Reviews & Buying Guide';
 const DESCRIPTION =
-  'The best headphones and wireless earbuds for every listener. Expert tested noise-cancelling headphones, gaming headsets, and true wireless earbuds.';
+  'The best headphones and wireless earbuds for every listener. Independent evaluations of noise-cancelling headphones and true wireless earbuds.';
 
 export const metadata: Metadata = {
   alternates: { canonical: PATH },
@@ -32,14 +34,14 @@ interface HeadphoneEntry {
   specs?: Record<string, string>;
 }
 
-const headphones: HeadphoneEntry[] = [
+const rawHeadphones: HeadphoneEntry[] = [
   {
     rank: 1,
     name: 'Sony WH-1000XM5',
     href: '/articles/sony_wh1000xm5',
     summary:
       'Industry-leading active noise cancellation with exceptional sound quality, 30-hour battery, and premium comfort for all-day wear.',
-    score: 9.3,
+    score: 8.8,
     price: '$349',
     badge: 'best-overall' as const,
     specs: {
@@ -55,16 +57,16 @@ const headphones: HeadphoneEntry[] = [
     name: 'Sony WF-1000XM5',
     href: '/articles/sony_wf1000xm5',
     summary:
-      'The best true wireless earbuds with world-class ANC, hi-res audio support, and a dramatically improved compact design.',
-    score: 9.3,
+      'The best true wireless earbuds with world-class ANC, hi-res LDAC support, and a dramatically smaller, lighter design.',
+    score: 8.6,
     price: '$279',
     badge: 'best-value' as const,
     specs: {
       Driver: '8.4mm',
       ANC: 'Industry-leading',
-      Battery: '8hr + 24hr',
+      Battery: '8hr + 16hr',
       'Water Resistance': 'IPX4',
-      Codec: 'LDAC',
+      Codec: 'LDAC, AAC',
     },
   },
   {
@@ -72,14 +74,14 @@ const headphones: HeadphoneEntry[] = [
     name: 'Apple AirPods Pro 2',
     href: '/articles/apple_airpods_pro_2',
     summary:
-      "Apple's H2 chip delivers best-in-class ANC for iOS users, Personalized Spatial Audio, and seamless ecosystem integration.",
+      "Apple's H2 chip delivers best-in-class ANC for iOS users, Adaptive Audio, IP54 durability on the USB-C model, and seamless Apple switching.",
     score: 9.2,
     price: '$249',
     specs: {
       Chip: 'Apple H2',
-      ANC: 'Adaptive Transparency',
+      ANC: 'Adaptive Audio',
       Battery: '6hr + 24hr',
-      'Water Resistance': 'IPX4',
+      'Water Resistance': 'IP54 (USB-C)',
       Codec: 'AAC',
     },
   },
@@ -88,15 +90,15 @@ const headphones: HeadphoneEntry[] = [
     name: 'Bose QuietComfort Ultra Headphones',
     href: '/articles/bose_qc_ultra_headphones',
     summary:
-      'CustomTune personalized ANC, Immersive Audio spatial sound, and a hard-shell case with Qi wireless charging at $299.',
-    score: 9.2,
-    price: '$299',
+      'CustomTune personalized ANC, Immersive Audio spatial sound, and plush all-day travel comfort with 24-hour battery life.',
+    score: 9.0,
+    price: '$429',
     specs: {
       Driver: '35mm TriPort',
       ANC: 'CustomTune',
-      Battery: '24hr',
+      Battery: '24hr (18hr Immersive)',
       Weight: '254g',
-      Charging: 'USB-C + Qi',
+      Charging: 'USB-C',
     },
   },
   {
@@ -104,8 +106,8 @@ const headphones: HeadphoneEntry[] = [
     name: 'Apple AirPods Max',
     href: '/articles/apple_airpods_max',
     summary:
-      "Apple's over-ear flagship with computational audio, Personalized Spatial Audio, and premium aluminum build — the ultimate for Apple ecosystem users.",
-    score: 9.1,
+      "Apple's over-ear flagship with computational audio, Personalized Spatial Audio, and premium aluminum build for Apple ecosystem listeners.",
+    score: 8.6,
     price: '$549',
     specs: {
       Chip: 'Apple H1 x2',
@@ -120,15 +122,15 @@ const headphones: HeadphoneEntry[] = [
     name: 'Jabra Elite 10',
     href: '/articles/jabra_elite_10',
     summary:
-      'MultiSensor Voice technology delivers the best call quality of any earbud, with Dolby Atmos spatial audio and a comfortable open-canal ComfortFit design.',
-    score: 9.0,
+      'Semi-open ComfortFit earbuds with strong call pickup, Dolby Atmos head tracking, IP57 durability, and reliable Bluetooth multipoint.',
+    score: 8.6,
     price: '$249',
     specs: {
       Driver: '10mm',
-      ANC: 'Adjustable',
-      Battery: '6hr + 27hr',
+      ANC: 'Advanced ANC',
+      Battery: '6hr + 21hr',
       'Water Resistance': 'IP57',
-      Codec: 'LC3, AAC',
+      Codec: 'SBC, AAC',
     },
   },
   {
@@ -136,7 +138,7 @@ const headphones: HeadphoneEntry[] = [
     name: 'Sennheiser Momentum 4 Wireless',
     href: '/articles/sennheiser_momentum_4_wireless',
     summary:
-      '60-hour best-in-class battery life with audiophile-grade 42mm drivers, aptX Adaptive codec, and a built-in Tile tracker.',
+      '60-hour best-in-class battery life with audiophile-grade 42mm drivers, aptX Adaptive codec, and customizable Smart Control EQ.',
     score: 8.9,
     price: '$279',
     specs: {
@@ -152,8 +154,8 @@ const headphones: HeadphoneEntry[] = [
     name: 'Sony WH-1000XM4',
     href: '/articles/sony_wh1000xm4',
     summary:
-      "The XM5's predecessor remains competitive with wider codec support (LDAC + aptX HD), compact 3-axis fold, and excellent value at its current price.",
-    score: 8.9,
+      "The XM5's predecessor remains a travel favorite with a compact folding hinge, LDAC high-res wireless support, and strong discounted value.",
+    score: 8.6,
     price: '$248',
     specs: {
       Driver: '40mm',
@@ -266,27 +268,43 @@ const headphones: HeadphoneEntry[] = [
   },
 ];
 
+const headphones: HeadphoneEntry[] = rawHeadphones.map((entry) => {
+  const slug = entry.href.replace(/^\/articles\//, '');
+  const post = getPostBySlug(slug);
+  const liveScore = post ? articleScore(post.metadata) : null;
+  return {
+    ...entry,
+    image: post?.metadata.productImage ?? entry.image,
+    score: liveScore != null ? Number((liveScore / 10).toFixed(1)) : entry.score,
+  };
+});
+
+const pickByHref = new Map(headphones.map((hp) => [hp.href, hp]));
+
 const quickPicks = [
   {
     label: 'Best Overall',
-    name: 'Sony WH-1000XM5',
+    name: pickByHref.get('/articles/sony_wh1000xm5')?.name ?? 'Sony WH-1000XM5',
     href: '/articles/sony_wh1000xm5',
-    score: 9.3,
-    price: '$349',
+    score: pickByHref.get('/articles/sony_wh1000xm5')?.score ?? 8.8,
+    price: pickByHref.get('/articles/sony_wh1000xm5')?.price ?? '$349',
+    availabilityLabel: 'Check retailers',
   },
   {
     label: 'Best Earbuds',
-    name: 'Sony WF-1000XM5',
+    name: pickByHref.get('/articles/sony_wf1000xm5')?.name ?? 'Sony WF-1000XM5',
     href: '/articles/sony_wf1000xm5',
-    score: 9.3,
-    price: '$279',
+    score: pickByHref.get('/articles/sony_wf1000xm5')?.score ?? 8.6,
+    price: pickByHref.get('/articles/sony_wf1000xm5')?.price ?? '$279',
+    availabilityLabel: 'Check retailers',
   },
   {
     label: 'Budget Pick',
-    name: 'Anker Soundcore Q45',
+    name: pickByHref.get('/articles/anker_soundcore_q45')?.name ?? 'Anker Soundcore Q45',
     href: '/articles/anker_soundcore_q45',
-    score: 8.2,
-    price: '$79',
+    score: pickByHref.get('/articles/anker_soundcore_q45')?.score ?? 8.2,
+    price: pickByHref.get('/articles/anker_soundcore_q45')?.price ?? '$79',
+    availabilityLabel: 'Check retailers',
   },
 ];
 
@@ -318,36 +336,27 @@ export default function HeadphonesPage() {
       />
       <GuideJsonLd title={TITLE} description={DESCRIPTION} path={PATH} items={guideItems} />
 
-      {/* Header */}
-      <section className="overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-featured">
-        <div className="bg-gradient-to-br from-primary-lightest via-white to-neutral-50 px-6 py-10">
-          <div className="mx-auto max-w-content">
-            <div className="inline-flex items-center gap-2 rounded bg-white px-3 py-1 text-[11px] font-bold uppercase tracking-[0.08em] text-primary shadow-sm ring-1 ring-neutral-200">
-              <span className="h-2 w-2 rounded-full bg-accent" />
-              Buying Guide · Independent Benchmarks
-            </div>
-            <h1 className="mt-4 max-w-3xl font-display text-4xl font-semibold tracking-tight text-neutral-900 md:text-5xl">
-              Best Headphones & Earbuds
-            </h1>
-            <p className="mt-3 max-w-3xl text-base leading-relaxed text-neutral-600">
-              Expert-tested headphones and earbuds for audiophiles, commuters, gamers, and everyday
-              listeners. Find the perfect pair for your lifestyle.
-            </p>
-            <GuideUpdatedNote items={guideItems} className="mt-3 text-xs text-neutral-500" />
-            <div className="mt-5 flex flex-wrap gap-2">
-              {[
-                'ANC Performance Measured',
-                'Sound Quality Rated',
-                'Zero Sponsored Reviews',
-              ].map((tag) => (
-                <span
-                  key={tag}
-                  className="rounded-full border border-neutral-200 bg-white px-3 py-1 text-xs font-semibold text-neutral-700"
-                >
-                  {tag}
-                </span>
-              ))}
-            </div>
+      {/* Editorial Guide Masthead */}
+      <section className="border-b border-neutral-200 bg-white">
+        <div className="mx-auto max-w-content px-4 py-10 sm:px-6 lg:py-12">
+          <p className="type-label text-accent">Buying Guide · Independent Benchmarks</p>
+          <h1 className="mt-3 max-w-3xl font-display text-4xl font-semibold tracking-tight text-neutral-900 md:text-5xl">
+            Best Headphones &amp; Earbuds
+          </h1>
+          <p className="mt-3 max-w-2xl text-base leading-relaxed text-neutral-600">
+            Independently evaluated wireless headphones and earbuds for commuters, travelers,
+            audiophiles, and everyday listeners.
+          </p>
+          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-neutral-200 pt-4 text-xs text-neutral-500">
+            <GuideUpdatedNote items={guideItems} className="text-xs font-medium text-neutral-600" />
+            <span aria-hidden="true" className="text-neutral-300">
+              ·
+            </span>
+            <span>ANC &amp; Sound Evaluated</span>
+            <span aria-hidden="true" className="text-neutral-300">
+              ·
+            </span>
+            <span>Zero Sponsored Reviews</span>
           </div>
         </div>
       </section>
@@ -386,20 +395,22 @@ export default function HeadphonesPage() {
                   <Link
                     key={cat.href}
                     href={cat.href}
-                    className="flex items-center justify-between rounded-lg border border-neutral-200 bg-neutral-50 px-4 py-3 hover:border-primary hover:bg-primary-lightest"
+                    className="flex items-center justify-between rounded-lg border border-neutral-200 bg-neutral-50 px-4 py-3 transition-colors hover:border-neutral-900 hover:bg-white"
                   >
-                    <span className="text-sm font-semibold text-neutral-800">{cat.label}</span>
-                    <span className="text-xs text-neutral-400">View guide →</span>
+                    <span className="text-sm font-semibold text-neutral-900">{cat.label}</span>
+                    <span className="text-xs font-medium text-accent">View guide →</span>
                   </Link>
                 ))}
               </div>
             </div>
 
             {/* How We Evaluate */}
-            <div className="rounded-xl bg-gradient-to-br from-primary-lightest to-primary-light/20 p-6">
+            <div className="rounded-xl border border-neutral-200 bg-white p-6">
               <SectionLabel>Methodology</SectionLabel>
-              <h2 className="mb-4 text-lg font-bold text-neutral-900">How We Evaluate Headphones</h2>
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+              <h2 className="mb-4 font-display text-2xl font-semibold text-neutral-900">
+                How We Evaluate Headphones
+              </h2>
+              <div className="grid grid-cols-1 gap-5 sm:grid-cols-3">
                 {[
                   {
                     title: 'Sound Quality',
@@ -414,8 +425,8 @@ export default function HeadphonesPage() {
                     desc: 'Long-wear comfort assessment, build quality, eartip fit (earbuds), clamping force, and materials durability.',
                   },
                 ].map((item) => (
-                  <div key={item.title}>
-                    <h3 className="mb-1 text-sm font-semibold text-primary">{item.title}</h3>
+                  <div key={item.title} className="border-t border-neutral-200 pt-3">
+                    <h3 className="mb-1.5 text-sm font-semibold text-neutral-900">{item.title}</h3>
                     <p className="text-xs leading-relaxed text-neutral-600">{item.desc}</p>
                   </div>
                 ))}
@@ -425,8 +436,8 @@ export default function HeadphonesPage() {
 
           {/* Sidebar */}
           <aside className="space-y-5">
-            <div className="rounded-xl border border-neutral-200 bg-white p-4">
-              <h3 className="mb-3 text-xs font-semibold uppercase tracking-wider text-primary">
+            <div className="rounded-xl border border-neutral-200 bg-white p-5">
+              <h3 className="mb-3 border-b border-neutral-200 pb-2 text-[11px] font-bold uppercase tracking-[0.1em] text-neutral-500">
                 Jump To
               </h3>
               <ul className="space-y-2 text-sm">
@@ -434,18 +445,18 @@ export default function HeadphonesPage() {
                   <li key={`${hp.href}-${hp.rank}`}>
                     <Link
                       href={hp.href}
-                      className="flex items-center gap-2 text-neutral-600 hover:text-primary"
+                      className="flex items-center gap-2 text-neutral-700 transition-colors hover:text-accent"
                     >
-                      <span className="text-[10px] text-neutral-400">#{hp.rank}</span>
-                      {hp.name}
+                      <span className="w-5 font-mono text-[11px] text-neutral-400">#{hp.rank}</span>
+                      <span className="truncate">{hp.name}</span>
                     </Link>
                   </li>
                 ))}
               </ul>
             </div>
 
-            <div className="rounded-xl bg-gradient-to-br from-primary-lightest to-primary-light/20 p-4">
-              <h3 className="mb-2 text-xs font-semibold uppercase tracking-wider text-primary">
+            <div className="rounded-xl border border-neutral-200 bg-white p-5">
+              <h3 className="mb-3 border-b border-neutral-200 pb-2 text-[11px] font-bold uppercase tracking-[0.1em] text-neutral-500">
                 Related Guides
               </h3>
               <ul className="space-y-2 text-sm">
@@ -453,7 +464,7 @@ export default function HeadphonesPage() {
                   <li key={cat.href}>
                     <Link
                       href={cat.href}
-                      className="text-neutral-700 hover:text-primary hover:underline"
+                      className="text-neutral-700 transition-colors hover:text-accent hover:underline"
                     >
                       {cat.label}
                     </Link>

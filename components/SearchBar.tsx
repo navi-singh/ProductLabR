@@ -75,8 +75,8 @@ export function SearchBar({ posts, variant = 'header' }: SearchBarProps) {
         startIcon={<Search className="h-4 w-4" aria-hidden="true" />}
         controlClassName={
           isHeader
-            ? 'border-white/20 bg-white/10 text-white focus-within:bg-white/15'
-            : 'border-neutral-200 bg-neutral-100 text-neutral-700'
+            ? 'border-neutral-200 bg-neutral-50 text-neutral-900 focus-within:border-neutral-300 focus-within:bg-white'
+            : 'border-neutral-200 bg-neutral-50 text-neutral-900'
         }
       />
       {showResults && (

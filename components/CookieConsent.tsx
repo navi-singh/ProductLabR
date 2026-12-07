@@ -96,7 +96,7 @@ export function CookieConsent() {
       {isOpen && (
         <section
           aria-labelledby="cookie-consent-title"
-          className="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-3xl rounded-2xl border border-neutral-200 bg-white p-4 shadow-2xl sm:p-5"
+          className="fixed inset-x-4 bottom-20 z-50 mx-auto max-w-3xl rounded-xl border border-neutral-200 bg-white p-4 shadow-xl sm:p-5 lg:bottom-5"
         >
           <div className="gap-4 sm:flex sm:items-start sm:justify-between">
             <div>

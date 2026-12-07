@@ -54,37 +54,37 @@ const verdictIcon = (score: number): string => {
 const scoreTone = (score: number) => {
   if (score >= 7) {
     return {
-      panel: 'bg-green-900',
+      panel: 'bg-success',
       scoreText: 'text-white',
-      labelText: 'text-green-100',
-      pill: 'bg-white/15 text-green-100',
+      labelText: 'text-emerald-100',
+      pill: 'bg-white/15 text-emerald-50',
       starFilled: 'text-amber-300',
       starEmpty: 'text-white/25',
-      bar: 'bg-emerald-600',
-      valueText: 'text-emerald-700',
+      bar: 'bg-success',
+      valueText: 'text-success',
     };
   }
   if (score >= 5) {
     return {
-      panel: 'bg-amber-600',
+      panel: 'bg-amber-700',
       scoreText: 'text-white',
-      labelText: 'text-amber-50',
-      pill: 'bg-white/18 text-white',
+      labelText: 'text-amber-100',
+      pill: 'bg-white/15 text-white',
       starFilled: 'text-white',
       starEmpty: 'text-white/25',
-      bar: 'bg-amber-500',
+      bar: 'bg-amber-600',
       valueText: 'text-amber-700',
     };
   }
   return {
-    panel: 'bg-red-700',
+    panel: 'bg-error',
     scoreText: 'text-white',
-    labelText: 'text-red-50',
-    pill: 'bg-white/18 text-white',
+    labelText: 'text-red-100',
+    pill: 'bg-white/15 text-white',
     starFilled: 'text-white',
     starEmpty: 'text-white/25',
-    bar: 'bg-red-600',
-    valueText: 'text-red-700',
+    bar: 'bg-error',
+    valueText: 'text-error',
   };
 };
 
@@ -93,21 +93,21 @@ const MetricBar = ({ metric, index }: { metric: ScoreMetric; index: number }) =>
   const tone = scoreTone(metric.score);
 
   return (
-    <div className="grid grid-cols-[minmax(92px,150px)_1fr_42px] items-center gap-3 rounded-lg bg-neutral-50 px-3 py-1.5">
-      <div className="text-[11px] font-bold uppercase tracking-[0.06em] text-neutral-500">
+    <div className="grid grid-cols-[minmax(96px,155px)_1fr_40px] items-center gap-3 border-b border-neutral-100 py-2.5 last:border-b-0">
+      <div className="text-[11px] font-semibold uppercase tracking-[0.07em] text-neutral-500">
         {metric.name}
       </div>
       <AnimatedBar
         percent={metricWidth(metric.score)}
         delay={delay}
-        trackClassName="h-2 bg-neutral-200"
+        trackClassName="h-2 bg-neutral-100"
         className={tone.bar}
       />
       <CountUp
         value={metricStarScore(metric.score)}
         decimals={SCORE_DECIMAL_PLACES}
         delay={delay}
-        className={cn('block text-right text-sm font-extrabold', tone.valueText)}
+        className={cn('block text-right text-sm font-bold tabular-nums', tone.valueText)}
       />
     </div>
   );
@@ -122,21 +122,21 @@ const ScoreCard: React.FC<ScoreCardProps> = ({ calculatedOverallScore, metrics }
 
   return (
     <section
-      className="rounded-xl border border-neutral-200 bg-white p-4 shadow-featured"
+      className="rounded-xl border border-neutral-200 bg-white p-5"
       aria-label="Product score card"
     >
-      <div className="grid gap-4 md:grid-cols-[200px_1fr]">
-        <div className={cn('flex flex-col justify-center rounded-xl p-5 text-white', tone.panel)}>
-          <span className={cn('text-[11px] font-bold uppercase tracking-[0.1em]', tone.labelText)}>
+      <div className="grid gap-5 md:grid-cols-[205px_1fr]">
+        <div className={cn('flex flex-col justify-center rounded-lg p-5 text-white', tone.panel)}>
+          <span className={cn('text-[10px] font-bold uppercase tracking-[0.12em]', tone.labelText)}>
             Verdict Hound Rating
           </span>
           <CountUp
             value={starScore(calculatedOverallScore)}
             decimals={SCORE_DECIMAL_PLACES}
-            className={cn('mt-1 text-5xl font-extrabold leading-none', tone.scoreText)}
+            className={cn('mt-1.5 font-display text-5xl font-bold leading-none tabular-nums', tone.scoreText)}
           />
-          <span className={cn('mt-1 text-xs font-semibold', tone.labelText)}>out of 5</span>
-          <div className="mt-2">
+          <span className={cn('mt-1 text-xs font-medium', tone.labelText)}>out of 5</span>
+          <div className="mt-2.5">
             <AnimatedStarRow
               rating={starRating}
               filledClass={tone.starFilled}
@@ -145,23 +145,23 @@ const ScoreCard: React.FC<ScoreCardProps> = ({ calculatedOverallScore, metrics }
           </div>
           <span
             className={cn(
-              'mt-3 inline-flex w-fit items-center gap-2 rounded-lg px-3 py-2',
+              'mt-3.5 inline-flex w-fit items-center gap-2 rounded-md px-3 py-1.5',
               tone.pill,
             )}
           >
-            <span className="text-lg leading-none" aria-hidden="true">
+            <span className="text-base leading-none" aria-hidden="true">
               {verdictIcon(calculatedOverallScore)}
             </span>
             <span className="flex flex-col leading-tight">
-              <span className="text-sm font-bold">{verdictLabel(calculatedOverallScore)}</span>
-              <span className="text-[11px] font-semibold opacity-80">
+              <span className="text-xs font-bold">{verdictLabel(calculatedOverallScore)}</span>
+              <span className="text-[11px] font-medium opacity-85">
                 {verdictSubtext(calculatedOverallScore)}
               </span>
             </span>
           </span>
         </div>
 
-        <div className="space-y-1.5">
+        <div className="flex flex-col justify-center">
           {metrics.map((metric, index) => (
             <MetricBar key={metric.name} metric={metric} index={index} />
           ))}

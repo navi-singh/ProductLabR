@@ -112,21 +112,19 @@ export function ProductSpecHeroFallback({
   return (
     <section
       aria-label={`${productName} key specifications overview`}
-      className="mb-5 overflow-hidden rounded-xl border border-neutral-200 bg-gradient-to-br from-primary-lightest via-white to-neutral-50 p-5 shadow-featured"
+      className="mb-6 overflow-hidden rounded-xl border border-neutral-200 bg-white p-5"
     >
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="min-w-0 flex-1">
-          <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-white px-3 py-1">
+          <div className="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.1em] text-accent">
             <CategoryIcon category={metadata.category} />
-            <span className="text-[11px] font-bold uppercase tracking-[0.08em] text-primary">
-              {categoryName ? `${categoryName} · At a Glance` : 'Specs at a Glance'}
-            </span>
+            <span>{categoryName ? `${categoryName} · At a Glance` : 'Specs at a Glance'}</span>
           </div>
-          <h2 className="mt-2.5 font-display text-xl font-semibold text-neutral-900 md:text-2xl">
+          <h2 className="mt-2 font-display text-xl font-semibold text-neutral-900 md:text-2xl">
             {productName}
           </h2>
           {metadata.keyStrength && (
-            <p className="mt-1 max-w-3xl text-sm leading-relaxed text-neutral-600">
+            <p className="mt-1 max-w-3xl text-sm leading-relaxed text-neutral-500">
               {metadata.keyStrength}
             </p>
           )}
@@ -134,7 +132,7 @@ export function ProductSpecHeroFallback({
 
         <div className="flex items-center gap-2.5">
           {priceLabel && (
-            <span className="rounded-lg border border-neutral-200 bg-white px-3 py-1.5 text-sm font-bold text-neutral-900 shadow-sm">
+            <span className="rounded-md border border-neutral-200 bg-neutral-50 px-3 py-1.5 text-sm font-semibold text-neutral-900">
               {priceLabel}
             </span>
           )}
@@ -143,12 +141,9 @@ export function ProductSpecHeroFallback({
       </div>
 
       {keySpecs.length > 0 && (
-        <dl className="mt-4 grid grid-cols-2 gap-2.5 lg:grid-cols-4">
+        <dl className="mt-4 grid grid-cols-2 gap-2.5 border-t border-neutral-200 pt-4 lg:grid-cols-4">
           {keySpecs.map(([label, value]) => (
-            <div
-              key={label}
-              className="rounded-lg border border-neutral-200/80 bg-white/90 px-3.5 py-2.5"
-            >
+            <div key={label} className="rounded-lg border border-neutral-100 bg-neutral-50 px-3.5 py-2.5">
               <dt className="text-[10px] font-bold uppercase tracking-[0.08em] text-neutral-500">
                 {label}
               </dt>

@@ -10,8 +10,8 @@ export function TrendingReviews({ limit = 5 }: { limit?: number }) {
   }
 
   return (
-    <div className="rounded-xl border border-primary-light bg-gradient-to-b from-primary-lightest to-neutral-50 p-4">
-      <h3 className="mb-3 text-xs font-semibold uppercase tracking-widest text-primary">
+    <div className="rounded-xl border border-neutral-200 bg-white p-5">
+      <h3 className="mb-3 border-b border-neutral-200 pb-2 text-[11px] font-bold uppercase tracking-[0.1em] text-neutral-500">
         Trending
       </h3>
       <ol className="space-y-0">
@@ -20,12 +20,12 @@ export function TrendingReviews({ limit = 5 }: { limit?: number }) {
             as="li"
             key={entry.slug}
             delay={Math.min(i, 7) * 70}
-            className="flex gap-2 border-b border-primary/10 py-2 last:border-0"
+            className="flex gap-2.5 border-b border-neutral-100 py-2.5 last:border-0"
           >
-            <span className="text-sm font-bold text-accent">{i + 1}</span>
+            <span className="w-4 shrink-0 font-mono text-xs font-bold text-accent">{i + 1}</span>
             <Link
               href={`/articles/${entry.slug}`}
-              className="text-[13px] text-neutral-700 hover:text-primary"
+              className="text-[13px] leading-snug text-neutral-800 transition-colors hover:text-accent"
             >
               {entry.post.title}
             </Link>

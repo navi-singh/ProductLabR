@@ -16,19 +16,19 @@ export function ProsCons({ pros, cons }: ProsConsProps) {
   if (!pros?.length && !cons?.length) return null;
 
   return (
-    <section className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+    <section className="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
       {pros && pros.length > 0 && (
-        <div className="rounded-xl border border-green-200 bg-success-light p-4">
-          <h4 className="mb-3 text-[12px] font-bold uppercase tracking-[0.08em] text-success">
+        <div className="rounded-xl border border-neutral-200 border-t-[3px] border-t-success bg-white p-5">
+          <h4 className="mb-3 font-display text-lg font-semibold text-neutral-900">
             Strengths
           </h4>
-          <ul className="space-y-2">
+          <ul className="space-y-2.5">
             {pros.map((pro, i) => (
               <Reveal
                 as="li"
                 key={i}
                 delay={itemDelay(i)}
-                className="flex gap-2 text-[13px] leading-relaxed text-neutral-700"
+                className="flex gap-2.5 text-[14px] leading-relaxed text-neutral-700"
               >
                 <PopIcon
                   className="font-bold text-success"
@@ -43,17 +43,17 @@ export function ProsCons({ pros, cons }: ProsConsProps) {
         </div>
       )}
       {cons && cons.length > 0 && (
-        <div className="rounded-xl border border-red-200 bg-error-light p-4">
-          <h4 className="mb-3 text-[12px] font-bold uppercase tracking-[0.08em] text-error">
+        <div className="rounded-xl border border-neutral-200 border-t-[3px] border-t-error bg-white p-5">
+          <h4 className="mb-3 font-display text-lg font-semibold text-neutral-900">
             Trade-offs
           </h4>
-          <ul className="space-y-2">
+          <ul className="space-y-2.5">
             {cons.map((con, i) => (
               <Reveal
                 as="li"
                 key={i}
                 delay={itemDelay(i)}
-                className="flex gap-2 text-[13px] leading-relaxed text-neutral-700"
+                className="flex gap-2.5 text-[14px] leading-relaxed text-neutral-700"
               >
                 <PopIcon className="font-bold text-error" delay={itemDelay(i) + ICON_POP_OFFSET_MS}>
                   ×

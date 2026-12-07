@@ -55,7 +55,7 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="theme-color" content="#0A2540" />
+        <meta name="theme-color" content="#FAF8F5" />
         <link rel="apple-touch-icon" href={`${SITE_URL}/apple-touch-icon.png`} />
         <link rel="manifest" href={`${SITE_URL}/site.webmanifest`} />
         <link rel="alternate" type="application/rss+xml" title="Verdict Hound reviews" href={`${SITE_URL}/feed.xml`} />

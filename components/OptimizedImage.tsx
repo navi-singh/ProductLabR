@@ -31,7 +31,7 @@ export const OptimizedImage = ({
   height,
 }: OptimizedImageProps) => {
   const imgRef = useRef<HTMLImageElement | null>(null);
-  const [isLoading, setIsLoading] = useState(true);
+  const [isLoading, setIsLoading] = useState(!priority);
   const [hasError, setHasError] = useState(false);
 
   const imgSrc = src ? withBasePath(src) : null;
@@ -39,17 +39,18 @@ export const OptimizedImage = ({
   // Server-rendered images — especially `priority` ones — routinely finish
   // loading or failing before React hydrates, and a synthetic onLoad/onError
   // is never dispatched for an event that already fired, which stranded cached
-  // images at opacity-0. So reconcile against the element's settled state.
+  // images at opacity-0. Render priority images visibly from first paint and
+  // reconcile settled state after mount.
   useEffect(() => {
     setHasError(false);
-    setIsLoading(true);
+    setIsLoading(!priority);
 
     const img = imgRef.current;
     if (!img || !img.complete) return;
 
     if (img.naturalWidth === 0) setHasError(true);
     else setIsLoading(false);
-  }, [imgSrc]);
+  }, [imgSrc, priority]);
 
   // Reviews without a licensed product photo render no image at all. We
   // deliberately do not substitute a placeholder graphic: an empty space is
@@ -63,7 +64,7 @@ export const OptimizedImage = ({
       src={imgSrc}
       alt={alt}
       {...(fill ? { fill: true, sizes } : { width: width || 400, height: height || 300 })}
-      className={`${className} ${isLoading ? 'opacity-0' : 'opacity-100'} transition-opacity duration-500 ease-out`}
+      className={`${className} ${isLoading ? 'opacity-0' : 'opacity-100'} transition-opacity duration-300 ease-out`}
       priority={priority}
       onError={() => setHasError(true)}
       onLoad={() => setIsLoading(false)}

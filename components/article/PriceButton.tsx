@@ -95,10 +95,13 @@ export default function RetailerLinks({
     <section
       id="where-to-buy"
       aria-labelledby="where-to-buy-heading"
-      className="rounded-xl border border-neutral-200 bg-neutral-50 p-4 shadow-featured"
+      className="rounded-xl border border-neutral-200 bg-white p-5"
     >
       <p className="type-label text-accent">Where to Buy</p>
-      <h3 id="where-to-buy-heading" className="mt-1 text-[15px] font-bold text-neutral-900">
+      <h3
+        id="where-to-buy-heading"
+        className="mt-1 font-display text-lg font-semibold text-neutral-900"
+      >
         {retailers.length > 1
           ? `Compare prices at ${retailers.length} retailers`
           : 'Check the current price'}

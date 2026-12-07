@@ -24,6 +24,7 @@ import {
 } from '../../../components/article/ReviewTrustModules';
 import ProductImage from '../../../components/article/ProductImage';
 import { ProductSpecHeroFallback } from '../../../components/article/ProductSpecHeroFallback';
+import { ScoreBadge } from '../../../components/ScoreBadge';
 import RetailerLinks from '../../../components/article/PriceButton';
 import ArticleContent from '../../../components/article/ArticleContent';
 import { AuthorBio } from '../../../components/article/AuthorBio';
@@ -151,9 +152,13 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
   const { metadata, content } = post;
   const formattedDate = formatArticleDate(metadata.date);
+  const displayDate = metadata.lastReviewed
+    ? `Updated ${formatArticleDate(metadata.lastReviewed)}`
+    : formattedDate;
   const calculatedOverallScore = calculateOverallScore(metadata.ratingBreakdown);
   const starRating = scoreToStarRating(calculatedOverallScore);
   const showRating = hasRatingData(metadata);
+  const heroQuickSpecs = metadata.specs ? Object.entries(metadata.specs).slice(0, 4) : [];
 
   const processedContent = processMarkdownContent(content);
 
@@ -184,49 +189,93 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      {/* Hero Section */}
+      {/* Breadcrumb */}
       <Breadcrumb items={breadcrumbItems} />
 
-      <header className="mb-5 mt-4 overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-featured">
-        <div className="bg-gradient-to-br from-primary-lightest via-white to-neutral-50 p-5 md:p-7">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded bg-accent px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.08em] text-white">
-                Product Review
-              </span>
-              {category && (
+      {/* Editorial Authority Split Hero — keeps title, verdict score, key specs, and photo above the fold */}
+      <header className="mb-6 mt-4 border-b border-neutral-200 pb-7">
+        <div
+          className={`grid grid-cols-1 items-center gap-6 ${
+            metadata.productImage ? 'lg:grid-cols-12 lg:gap-8' : ''
+          }`}
+        >
+          <div className={metadata.productImage ? 'lg:col-span-7' : 'max-w-4xl'}>
+            <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
+              <div className="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-[0.12em]">
+                <span className="text-accent">Product Review</span>
+                {category && (
+                  <>
+                    <span className="text-neutral-300" aria-hidden="true">
+                      ·
+                    </span>
+                    <Link
+                      href={`/best/${category.slug}`}
+                      className="text-neutral-500 transition-colors hover:text-neutral-900"
+                    >
+                      {category.name}
+                    </Link>
+                  </>
+                )}
+              </div>
+              <span className="text-xs font-medium text-neutral-500">{displayDate}</span>
+            </div>
+
+            <h1 className="mt-3 font-display text-3xl font-semibold leading-[1.12] tracking-tight text-neutral-900 sm:text-4xl lg:text-[2.65rem]">
+              {metadata.title}
+            </h1>
+
+            {metadata.subtitle && (
+              <p className="mt-3 max-w-2xl text-base leading-relaxed text-neutral-500 sm:text-lg">
+                {metadata.subtitle}
+              </p>
+            )}
+
+            <div className="mt-5 flex flex-wrap items-center gap-3">
+              {showRating && (
+                <ScoreBadge score={calculatedOverallScore / 10} size="md" showLabel />
+              )}
+              {primaryRetailer && (
                 <a
-                  href={`/best/${category.slug}`}
-                  className="type-label text-primary hover:text-accent"
+                  href="#where-to-buy"
+                  className="inline-flex h-10 items-center justify-center rounded-lg bg-accent px-5 text-sm font-semibold text-white transition-colors hover:bg-accent/90"
                 >
-                  {category.name}
+                  Check price →
                 </a>
               )}
+              {metadata.keyStrength && (
+                <span className="text-xs font-medium text-neutral-500">{metadata.keyStrength}</span>
+              )}
             </div>
-            <span className="text-sm font-medium text-neutral-500">{formattedDate}</span>
+
+            {metadata.productImage && heroQuickSpecs.length > 0 && (
+              <dl className="mt-5 grid grid-cols-2 gap-x-4 gap-y-2 border-t border-neutral-200 pt-4 sm:grid-cols-4">
+                {heroQuickSpecs.map(([label, value]) => (
+                  <div key={label} className="min-w-0">
+                    <dt className="truncate text-[10px] font-bold uppercase tracking-[0.08em] text-neutral-500">
+                      {label}
+                    </dt>
+                    <dd className="mt-0.5 line-clamp-2 text-xs font-semibold text-neutral-900">
+                      {value}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            )}
           </div>
-          <h1 className="mt-3 max-w-4xl font-display text-4xl font-semibold leading-tight tracking-tight text-neutral-900 md:text-5xl">
-            {metadata.title}
-          </h1>
-          {metadata.subtitle && (
-            <p className="mt-3 max-w-3xl text-lg leading-relaxed text-neutral-600">
-              {metadata.subtitle}
-            </p>
+
+          {metadata.productImage && (
+            <div className="lg:col-span-5">
+              <ProductImage
+                src={metadata.productImage}
+                alt={metadata.imageAlt || metadata.title}
+              />
+            </div>
           )}
         </div>
       </header>
 
-      {/* TOP AD - High visibility */}
-      <AdBanner
-        adSlot={ADSENSE_CONFIG.adSlots.articleTop}
-        adFormat="rectangle"
-        className="mb-4 text-center"
-      />
-
-      {/* Product Image or Key Specs Hero Overview */}
-      {metadata.productImage ? (
-        <ProductImage src={metadata.productImage} alt={metadata.imageAlt || metadata.title} />
-      ) : (
+      {/* Key Specs Hero Overview for the 3 reviews without a local photo */}
+      {!metadata.productImage && (
         <ProductSpecHeroFallback
           metadata={metadata}
           categoryName={category?.name}
@@ -234,40 +283,36 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         />
       )}
 
+      {/* TOP AD - High visibility */}
+      <AdBanner
+        adSlot={ADSENSE_CONFIG.adSlots.articleTop}
+        adFormat="rectangle"
+        className="mb-5 text-center"
+      />
+
       {/* Main Content Grid */}
-      <div className="grid grid-cols-1 gap-6 lg:grid-cols-4">
+      <div className="grid grid-cols-1 gap-8 lg:grid-cols-4">
         {/* Main Content Area */}
         <div className="lg:col-span-3">
-          {/* Product Info Box */}
-          <aside className="mb-5 rounded-xl border border-neutral-200 bg-white p-4 shadow-featured">
-            <div className="w-full space-y-4">
-              {/* Rating Breakdown ScoreCard: single unified section with the
-                  overall Verdict Hound Rating (5-point scale) and metric bars,
-                  replacing the previously separate star-rating box. */}
-              {metadata.ratingBreakdown && (
-                <div className="rounded-xl">
-                  <ScoreCard
-                    calculatedOverallScore={calculatedOverallScore}
-                    metrics={metadata.ratingBreakdown.metrics}
-                  />
-                </div>
+          {/* Flattened Verdict, Retailer Links & Technical Specs (no outer nested card) */}
+          <div className="mb-6 space-y-5">
+            {metadata.ratingBreakdown && (
+              <ScoreCard
+                calculatedOverallScore={calculatedOverallScore}
+                metrics={metadata.ratingBreakdown.metrics}
+              />
+            )}
+
+            <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-[1fr_1.9fr]">
+              {metadata.retailerLinks && (
+                <RetailerLinks
+                  retailerLinks={metadata.retailerLinks}
+                  productName={metadata.title}
+                />
               )}
-
-              {/* Compact Price & Specs Side by Side on larger screens */}
-              <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_2fr]">
-                {/* Retailer Links */}
-                {metadata.retailerLinks && (
-                  <RetailerLinks
-                    retailerLinks={metadata.retailerLinks}
-                    productName={metadata.title}
-                  />
-                )}
-
-                {/* Specifications */}
-                <ProductSpecs specs={metadata.specs} />
-              </div>
+              <ProductSpecs specs={metadata.specs} />
             </div>
-          </aside>
+          </div>
 
           {/* Pros & Cons */}
           <ProsCons pros={metadata.pros} cons={metadata.cons} />

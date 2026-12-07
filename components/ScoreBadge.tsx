@@ -17,9 +17,9 @@ function getScoreLabel(score: number): string {
 }
 
 function getScoreBgClass(score: number): string {
-  if (score >= 7) return 'bg-emerald-700';
-  if (score >= 5) return 'bg-amber-500';
-  return 'bg-red-600';
+  if (score >= 7) return 'bg-success';
+  if (score >= 5) return 'bg-amber-600';
+  return 'bg-error';
 }
 
 export function ScoreBadge({ score, size = 'sm', showLabel = false, className }: ScoreBadgeProps) {

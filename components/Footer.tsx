@@ -30,14 +30,14 @@ export function Footer() {
       <div className="mx-auto max-w-content px-4 py-12 sm:px-6">
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
           <div>
-            <Link href="/" className="text-base font-bold tracking-wide">
+            <Link href="/" className="font-display text-lg font-bold tracking-[0.06em] text-white">
               VERDICT HOUND
             </Link>
-            <p className="mt-3 text-sm leading-relaxed text-neutral-400">
+            <p className="mt-3 text-sm leading-relaxed text-neutral-300">
               Independent product reviews scored against a fixed rubric, so you can tell which
               trade-off you are actually buying.
             </p>
-            <p className="mt-3 text-xs leading-relaxed text-neutral-500">
+            <p className="mt-3 text-xs leading-relaxed text-neutral-400">
               Reader-supported: we may earn a commission on purchases made through links on this
               site.
             </p>
