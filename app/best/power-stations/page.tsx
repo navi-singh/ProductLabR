@@ -18,6 +18,7 @@ import {
   type ComparisonRow,
   type GuideQuickPick,
 } from '@/lib/guide-data';
+import { getComparisonsByCategory } from '@/lib/comparisons';
 import {
   getAllPowerStations,
   parseStationAcOutputW,
@@ -541,29 +542,26 @@ export default function PowerStationsHub() {
                   </Link>
                 ))}
               </div>
-              <div className="mt-4 rounded-lg border border-neutral-200 bg-white p-4">
-                <h3 className="text-sm font-bold text-neutral-900">Head-to-head reviews</h3>
-                <ul className="mt-2 grid gap-2 text-sm sm:grid-cols-2">
-                  {[
-                    {
-                      label: 'EcoFlow Delta 3 Plus vs Anker SOLIX C1000',
-                      href: '/best/power-stations/compare/ecoflow-delta-3-plus-vs-anker-solix-c1000',
-                    },
-                    {
-                      label: 'BLUETTI Elite 200 V2 vs Anker SOLIX C2000 Gen 2',
-                      href: '/best/power-stations/compare/bluetti-elite-200-v2-vs-anker-solix-c2000-gen2',
-                    },
-                    {
-                      label: 'EcoFlow Delta Pro Ultra X vs Anker SOLIX E10',
-                      href: '/best/power-stations/compare/ecoflow-delta-pro-ultra-x-vs-anker-solix-e10',
-                    },
-                  ].map((comparison) => (
+              <div className="mt-4 rounded-xl border border-neutral-200 bg-white p-5">
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <h3 className="font-display text-xl font-semibold text-neutral-900">
+                    Head-to-head power station comparisons
+                  </h3>
+                  <Link
+                    href="/compare#compare-power-stations"
+                    className="text-xs font-semibold text-accent hover:underline"
+                  >
+                    Compare any two stations →
+                  </Link>
+                </div>
+                <ul className="mt-3 grid gap-2.5 text-sm sm:grid-cols-2">
+                  {getComparisonsByCategory('power-stations').map((comparison) => (
                     <li key={comparison.href}>
                       <Link
                         href={comparison.href}
-                        className="font-medium text-primary underline-offset-2 hover:underline"
+                        className="block rounded-lg border border-neutral-200 bg-neutral-50 px-3.5 py-2.5 font-medium text-neutral-900 transition-colors hover:border-neutral-900 hover:bg-white hover:text-accent"
                       >
-                        {comparison.label} →
+                        {comparison.title} →
                       </Link>
                     </li>
                   ))}

@@ -20,6 +20,7 @@ import {
   BestForSkipIf,
   ComparedAgainst,
   EvidenceSnapshot,
+  HeadToHeadLinks,
   WhatWeChecked,
 } from '../../../components/article/ReviewTrustModules';
 import ProductImage from '../../../components/article/ProductImage';
@@ -318,6 +319,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             <BestForSkipIf metadata={metadata} />
             <WhatWeChecked metadata={metadata} />
             <ComparedAgainst current={metadata} candidates={categoryPosts} />
+            <HeadToHeadLinks metadata={metadata} />
             <EvidenceSnapshot metadata={metadata} />
           </div>
 

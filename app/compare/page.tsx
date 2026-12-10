@@ -1,62 +1,157 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Breadcrumb } from '@/components/Breadcrumb';
-import { SectionLabel } from '@/components/SectionLabel';
-import { Newsletter } from '@/components/Newsletter';
 import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
+import { Breadcrumb } from '@/components/Breadcrumb';
+import { InteractiveCompareBuilder } from '@/components/InteractiveCompareBuilder';
+import { Newsletter } from '@/components/Newsletter';
+import { ScoreBadge } from '@/components/ScoreBadge';
+import { SectionLabel } from '@/components/SectionLabel';
 import { getComparisons, type Comparison } from '@/lib/comparisons';
+import { getAllComparableProducts } from '@/lib/head-to-head';
 import { canonicalUrl } from '@/lib/site-url';
+import { itemListJsonLd } from '@/lib/structured-data';
+import { PUBLISHED_CATEGORIES } from '@/lib/taxonomy';
 
 export const metadata: Metadata = {
-  title: 'Head-to-Head Comparisons',
+  title: 'Head-to-Head Product Comparisons',
   description:
-    'Side-by-side product comparisons from Verdict Hound. When two products are close, we put them directly against each other and pick one.',
-  alternates: { canonical: canonicalUrl(`/compare`) },
+    'Side-by-side product comparisons from Verdict Hound. Compare any two reviewed power stations, headphones, action cameras, or 360 cameras against the same rubric.',
+  alternates: { canonical: canonicalUrl('/compare') },
 };
 
 export default function ComparePage() {
   const comparisons = getComparisons();
-  const byCategory = comparisons.reduce<Record<string, Comparison[]>>((acc, comparison) => {
-    (acc[comparison.categoryName] ??= []).push(comparison);
-    return acc;
-  }, {});
+  const products = getAllComparableProducts();
+
+  const categorySummaries = PUBLISHED_CATEGORIES.map((cat) => ({
+    slug: cat.slug,
+    name: cat.shortName,
+    count: products.filter((p) => p.categorySlug === cat.slug).length,
+  })).filter((c) => c.count >= 2);
+
+  const byCategory = PUBLISHED_CATEGORIES.map((cat) => ({
+    slug: cat.slug,
+    name: cat.shortName,
+    href: `/best/${cat.slug}`,
+    items: comparisons.filter((c) => c.categorySlug === cat.slug),
+  })).filter((group) => group.items.length > 0);
+
+  // Include any uncategorized comparisons if ever added
+  const knownSlugs = new Set(byCategory.map((g) => g.slug));
+  const otherItems = comparisons.filter((c) => !knownSlugs.has(c.categorySlug));
+  if (otherItems.length > 0) {
+    byCategory.push({
+      slug: 'other',
+      name: 'More Comparisons',
+      href: '/best',
+      items: otherItems,
+    });
+  }
+
+  const listSchema = itemListJsonLd(
+    'Head-to-Head Product Comparisons',
+    '/compare',
+    comparisons.map((c) => ({ name: c.title, href: c.href })),
+  );
 
   return (
     <div className="min-h-screen bg-neutral-50">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(listSchema) }}
+      />
       <Breadcrumb items={[{ label: 'Home', href: '/' }, { label: 'Comparisons' }]} />
 
-      <div className="bg-gradient-to-br from-primary to-primary-dark px-6 py-10 text-white">
-        <div className="mx-auto max-w-content">
-          <SectionLabel className="text-white/70">Head to head</SectionLabel>
-          <h1 className="text-3xl font-extrabold tracking-tight md:text-4xl">Comparisons</h1>
-          <p className="mt-2 max-w-2xl text-base text-white/80">
-            Two products, one recommendation. When the specs are close enough that a ranking does
-            not settle it, we put them side by side and commit to an answer.
+      {/* Editorial Masthead */}
+      <header className="border-b border-neutral-200 bg-white">
+        <div className="mx-auto max-w-content px-4 py-10 sm:px-6 lg:py-12">
+          <p className="type-label text-accent">
+            Head to Head · {comparisons.length} Editorial Matchups
           </p>
+          <h1 className="mt-3 max-w-3xl font-display text-4xl font-semibold tracking-tight text-neutral-900 md:text-5xl">
+            Two Products, One Clear Recommendation.
+          </h1>
+          <p className="mt-3 max-w-2xl text-base leading-relaxed text-neutral-600">
+            When two models look close on a spec sheet, we put their rubric scores, trade-offs, and
+            real-world ownership limits side by side—or let you build your own matchup below.
+          </p>
+          <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-neutral-200 pt-4 text-xs">
+            <span className="font-semibold text-neutral-500">Jump to category:</span>
+            {byCategory.map((group) => (
+              <a
+                key={group.slug}
+                href={`#compare-${group.slug}`}
+                className="rounded-md border border-neutral-200 bg-neutral-50 px-2.5 py-1 font-semibold text-neutral-800 transition-colors hover:border-neutral-900 hover:bg-white"
+              >
+                {group.name} ({group.items.length})
+              </a>
+            ))}
+          </div>
         </div>
-      </div>
+      </header>
 
       <div className="mx-auto max-w-content px-4 py-8 sm:px-6">
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[7fr_3fr]">
-          <main className="space-y-8">
-            {Object.entries(byCategory).map(([categoryName, items]) => (
-              <section key={categoryName}>
-                <SectionLabel>{categoryName}</SectionLabel>
-                <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                  {items.map((comparison) => (
+        {/* Interactive Any-2-Product Compare Builder */}
+        <InteractiveCompareBuilder
+          products={products}
+          categories={categorySummaries}
+          publishedComparisons={comparisons.map((c) => ({
+            href: c.href,
+            title: c.title,
+            leftSlug: c.leftSlug,
+            rightSlug: c.rightSlug,
+          }))}
+        />
+
+        <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-[7fr_3fr]">
+          <main className="space-y-10">
+            {byCategory.map((group) => (
+              <section key={group.slug} id={`compare-${group.slug}`} className="scroll-mt-24">
+                <div className="mb-4 flex items-baseline justify-between gap-3">
+                  <SectionLabel className="mb-0 flex-1">{group.name} Matchups</SectionLabel>
+                  <Link
+                    href={group.href}
+                    className="shrink-0 text-xs font-semibold text-accent hover:underline"
+                  >
+                    Best {group.name} guide →
+                  </Link>
+                </div>
+                <ul className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
+                  {group.items.map((comparison: Comparison) => (
                     <li key={comparison.href}>
                       <Link
                         href={comparison.href}
-                        className="flex h-full flex-col rounded-xl border border-neutral-200 bg-white p-4 transition-shadow hover:border-primary/40 hover:shadow-md"
+                        className="group flex h-full flex-col justify-between rounded-xl border border-neutral-200 bg-white p-4 transition-all duration-150 hover:-translate-y-0.5 hover:border-neutral-900 hover:shadow-card-hover"
                       >
-                        <span className="text-[11px] font-semibold uppercase tracking-wide text-primary">
-                          Head to head
-                        </span>
-                        <span className="mt-1.5 text-sm font-semibold leading-snug text-neutral-900">
-                          {comparison.title}
-                        </span>
-                        <span className="mt-auto pt-3 text-xs font-semibold text-primary">
-                          Read the comparison →
+                        <div>
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="text-[10px] font-bold uppercase tracking-[0.1em] text-accent">
+                              Head to Head
+                            </span>
+                            {(comparison.leftScore10 != null ||
+                              comparison.rightScore10 != null) && (
+                              <div className="flex items-center gap-1.5">
+                                {comparison.leftScore10 != null && (
+                                  <ScoreBadge score={comparison.leftScore10} size="sm" />
+                                )}
+                                <span className="text-[10px] font-bold text-neutral-400">vs</span>
+                                {comparison.rightScore10 != null && (
+                                  <ScoreBadge score={comparison.rightScore10} size="sm" />
+                                )}
+                              </div>
+                            )}
+                          </div>
+                          <h2 className="mt-2 font-display text-lg font-semibold leading-snug text-neutral-900 group-hover:text-accent">
+                            {comparison.title}
+                          </h2>
+                          {comparison.summary && (
+                            <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-neutral-500">
+                              {comparison.summary}
+                            </p>
+                          )}
+                        </div>
+                        <span className="mt-3.5 border-t border-neutral-100 pt-2.5 text-xs font-semibold text-neutral-800 group-hover:text-accent">
+                          Read comparison →
                         </span>
                       </Link>
                     </li>
@@ -71,17 +166,19 @@ export default function ComparePage() {
               </p>
             )}
 
-            <div className="rounded-xl border border-neutral-200 bg-white p-5">
-              <h2 className="text-sm font-bold text-neutral-900">Not sure where to start?</h2>
+            <div className="rounded-xl border border-neutral-200 bg-white p-6">
+              <h2 className="font-display text-xl font-semibold text-neutral-900">
+                Not sure which two to narrow down yet?
+              </h2>
               <p className="mt-1.5 text-sm leading-relaxed text-neutral-600">
-                If you have not narrowed it to two products yet, the category guides rank everything
-                we have tested.
+                Start with our ranked category buying guides to see top overall, value, and
+                use-case picks first.
               </p>
               <Link
                 href="/best"
-                className="mt-3 inline-block text-xs font-semibold text-primary hover:underline"
+                className="mt-3 inline-block text-xs font-semibold text-accent hover:underline"
               >
-                Browse the buying guides →
+                Browse all buying guides →
               </Link>
             </div>
 
@@ -89,33 +186,43 @@ export default function ComparePage() {
           </main>
 
           <aside className="space-y-5">
-            <div className="rounded-xl border border-neutral-200 bg-white p-4">
-              <h3 className="mb-3 text-xs font-semibold uppercase tracking-wider text-primary">
+            <div className="rounded-xl border border-neutral-200 bg-white p-5">
+              <h3 className="mb-3 border-b border-neutral-200 pb-2 text-[11px] font-bold uppercase tracking-[0.1em] text-neutral-500">
+                Category Hubs
+              </h3>
+              <ul className="space-y-2 text-sm">
+                {PUBLISHED_CATEGORIES.map((cat) => (
+                  <li key={cat.slug}>
+                    <Link
+                      href={`/best/${cat.slug}`}
+                      className="flex items-center justify-between text-neutral-700 transition-colors hover:text-accent"
+                    >
+                      <span>Best {cat.shortName}</span>
+                      <span className="text-xs text-neutral-400">→</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="rounded-xl border border-neutral-200 bg-white p-5">
+              <h3 className="mb-3 border-b border-neutral-200 pb-2 text-[11px] font-bold uppercase tracking-[0.1em] text-neutral-500">
                 Explore
               </h3>
-              <ul className="space-y-1 text-sm">
+              <ul className="space-y-2 text-sm">
                 <li>
-                  <Link
-                    href="/reviews"
-                    className="block rounded-md px-3 py-2 text-neutral-700 hover:bg-primary-lightest"
-                  >
-                    All reviews
+                  <Link href="/reviews" className="text-neutral-700 hover:text-accent">
+                    All 106 product reviews →
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    href="/best"
-                    className="block rounded-md px-3 py-2 text-neutral-700 hover:bg-primary-lightest"
-                  >
-                    Buying guides
+                  <Link href="/best" className="text-neutral-700 hover:text-accent">
+                    Ranked buying guides →
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    href="/methodology"
-                    className="block rounded-md px-3 py-2 text-neutral-700 hover:bg-primary-lightest"
-                  >
-                    How we score
+                  <Link href="/methodology" className="text-neutral-700 hover:text-accent">
+                    How our 5-point rubric works →
                   </Link>
                 </li>
               </ul>

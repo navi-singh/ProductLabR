@@ -10,6 +10,8 @@ import {
   reviewDateLabel,
 } from '@/lib/guide-data';
 import { articleScore } from '@/lib/articleUtils';
+import { getComparisonsForProduct } from '@/lib/comparisons';
+import { getCategoryByContentDir } from '@/lib/taxonomy';
 
 interface BestForSkipIfProps {
   metadata: PostMetadata;
@@ -120,6 +122,59 @@ export function ComparedAgainst({ current, candidates }: ComparedAgainstProps) {
           );
         })}
       </div>
+    </section>
+  );
+}
+
+export function HeadToHeadLinks({ metadata }: { metadata: PostMetadata }) {
+  const matchups = getComparisonsForProduct(metadata.slug);
+  const category = metadata.category ? getCategoryByContentDir(metadata.category) : undefined;
+  if (matchups.length === 0 && !category) return null;
+
+  const compareToolHref = category
+    ? `/compare?cat=${category.slug}&a=${metadata.slug}`
+    : '/compare';
+
+  return (
+    <section className="rounded-xl border border-neutral-200 bg-white p-5">
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <div>
+          <p className="type-label text-accent">Head-to-Head</p>
+          <h2 className="mt-1 font-display text-xl font-semibold text-neutral-900">
+            {matchups.length > 0
+              ? `Direct matchups featuring ${productNameFromTitle(metadata.title)}`
+              : `Compare ${productNameFromTitle(metadata.title)} side by side`}
+          </h2>
+        </div>
+        <Link
+          href={compareToolHref}
+          className="text-xs font-semibold text-accent hover:underline"
+        >
+          Compare with any model →
+        </Link>
+      </div>
+
+      {matchups.length > 0 && (
+        <div className="mt-3 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+          {matchups.slice(0, 6).map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="group flex flex-col justify-between rounded-lg border border-neutral-200 bg-neutral-50 p-3.5 transition-colors hover:border-neutral-900 hover:bg-white"
+            >
+              <span className="text-sm font-semibold text-neutral-900 group-hover:text-accent">
+                {item.title}
+              </span>
+              {item.summary && (
+                <span className="mt-1 line-clamp-1 text-xs text-neutral-500">{item.summary}</span>
+              )}
+              <span className="mt-2 text-[11px] font-semibold text-neutral-700 group-hover:text-accent">
+                Side-by-side verdict →
+              </span>
+            </Link>
+          ))}
+        </div>
+      )}
     </section>
   );
 }

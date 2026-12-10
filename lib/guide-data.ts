@@ -29,10 +29,8 @@ export interface ComparisonRow {
 }
 
 export function productNameFromTitle(title: string): string {
-  return title
-    .replace(/\s+review\b.*$/i, '')
-    .replace(/\s+Review:.*$/i, '')
-    .trim();
+  const cleaned = title.split(/\s+review\b|:/i)[0]?.trim();
+  return cleaned || title.trim();
 }
 
 export function firstAvailableSpec(

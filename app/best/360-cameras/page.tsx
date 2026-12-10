@@ -11,6 +11,7 @@ import { HowWeTestedPanel } from '@/components/guides/HowWeTestedPanel';
 import { ProductComparisonTable } from '@/components/guides/ProductComparisonTable';
 import { getPostsByCategory } from '@/lib/Posts';
 import { articleScore } from '@/lib/articleUtils';
+import { getComparisonsByCategory } from '@/lib/comparisons';
 import { comparisonRowFromPost, productNameFromTitle } from '@/lib/guide-data';
 import { categoryHref, isCategoryPublished } from '@/lib/taxonomy';
 import { canonicalUrl } from '@/lib/site-url';
@@ -239,6 +240,18 @@ export default function Cameras360Page() {
           </main>
           <aside className="space-y-5">
             <GuideTrustPanel latestUpdate="November 2026" />
+            <section className="rounded-xl border border-neutral-200 bg-white p-5">
+              <h2 className="text-base font-bold text-neutral-900">Head-to-head matchups</h2>
+              <ul className="mt-3 space-y-2.5 text-sm">
+                {getComparisonsByCategory('360-cameras').map((item) => (
+                  <li key={item.href}>
+                    <Link href={item.href} className="text-neutral-700 hover:text-accent hover:underline">
+                      {item.title} →
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
             <section className="rounded-xl border border-neutral-200 bg-white p-5">
               <h2 className="text-base font-bold text-neutral-900">Keep exploring</h2>
               <ul className="mt-3 space-y-3 text-sm">

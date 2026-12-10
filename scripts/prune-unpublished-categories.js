@@ -13,8 +13,14 @@ function main() {
 
   // Static hosts cannot apply the 404 status from a category's layout.
   const bestDir = path.join(ROOT, 'out', 'best');
+  const compareDirs = fs.existsSync(bestDir)
+    ? fs
+        .readdirSync(bestDir, { withFileTypes: true })
+        .filter((e) => e.isDirectory())
+        .map((e) => path.join(bestDir, e.name, 'compare'))
+    : [];
   const removed = [];
-  for (const directory of [bestDir, path.join(ROOT, 'out', 'articles')]) {
+  for (const directory of [bestDir, path.join(ROOT, 'out', 'articles'), ...compareDirs]) {
     if (!fs.existsSync(directory)) continue;
     for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
       if (entry.name !== emptyRouteSlug && !entry.name.startsWith(`${emptyRouteSlug}.`)) continue;

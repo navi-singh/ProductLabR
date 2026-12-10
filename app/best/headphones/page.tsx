@@ -10,6 +10,7 @@ import AdBanner from '@/components/ads/AdBanner';
 import { ADSENSE_CONFIG } from '@/lib/adsense-config';
 import { getPostBySlug } from '@/lib/Posts';
 import { articleScore } from '@/lib/articleUtils';
+import { getComparisonsByCategory } from '@/lib/comparisons';
 
 const PATH = '/best/headphones';
 const TITLE = 'Best Headphones & Earbuds - Expert Reviews & Buying Guide';
@@ -399,6 +400,35 @@ export default function HeadphonesPage() {
                   >
                     <span className="text-sm font-semibold text-neutral-900">{cat.label}</span>
                     <span className="text-xs font-medium text-accent">View guide →</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+
+            {/* Head-to-Head Headphones Matchups */}
+            <div className="rounded-xl border border-neutral-200 bg-white p-6">
+              <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
+                <SectionLabel className="mb-0 flex-1">Head-to-Head Matchups</SectionLabel>
+                <Link
+                  href="/compare#compare-headphones"
+                  className="text-xs font-semibold text-accent hover:underline"
+                >
+                  View all or compare any two →
+                </Link>
+              </div>
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                {getComparisonsByCategory('headphones').map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="group flex flex-col justify-between rounded-lg border border-neutral-200 bg-neutral-50 px-4 py-3 transition-colors hover:border-neutral-900 hover:bg-white"
+                  >
+                    <span className="text-sm font-semibold text-neutral-900 group-hover:text-accent">
+                      {item.title}
+                    </span>
+                    <span className="mt-1.5 text-xs font-medium text-accent">
+                      Side-by-side verdict →
+                    </span>
                   </Link>
                 ))}
               </div>

@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { MetadataRoute } from 'next';
 import { getAllPostSlugs, getPostBySlug } from '../lib/Posts';
+import { getComparisons } from '../lib/comparisons';
 import { canonicalUrl } from '../lib/site-url';
 import { PUBLISHED_CATEGORIES, isPublishedGuidePath } from '../lib/taxonomy';
 
@@ -61,6 +62,10 @@ function getStaticRoutes(): string[] {
   // two routing paths renders it.
   for (const category of PUBLISHED_CATEGORIES) {
     routes.push(`/best/${category.slug}`);
+  }
+
+  for (const comparison of getComparisons()) {
+    routes.push(comparison.href);
   }
 
   return Array.from(new Set(routes))

@@ -13,6 +13,7 @@ export default defineConfig({
     '360-cameras-source.spec.ts',
     'category-publication-source.spec.ts',
     'image-pipeline.spec.ts',
+    'head-to-head-source.spec.ts',
   ],
   reporter: 'list',
 });

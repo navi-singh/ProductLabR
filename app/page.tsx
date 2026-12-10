@@ -247,24 +247,50 @@ export default function Home() {
 
           {comparisons.length > 0 && (
             <div className="mt-9">
-              <SectionLabel>Head To Head</SectionLabel>
+              <div className="mb-3.5 flex items-baseline justify-between gap-3">
+                <SectionLabel className="mb-0 flex-1">Head To Head</SectionLabel>
+                <Link
+                  href="/compare"
+                  className="shrink-0 text-xs font-semibold text-accent hover:underline"
+                >
+                  All {comparisons.length} matchups &amp; compare tool →
+                </Link>
+              </div>
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                {comparisons.slice(0, 4).map((comparison, i) => (
-                  <Reveal key={comparison.href} delay={staggerDelay(i)} className="grid">
-                    <Link
-                      href={comparison.href}
-                      className="group rounded-xl border border-neutral-200 bg-white p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-neutral-300 hover:shadow-card-hover"
-                    >
-                      <span className="type-label text-neutral-500">{comparison.categoryName}</span>
-                      <h3 className="mt-1.5 font-display text-lg font-semibold text-neutral-900 group-hover:text-accent">
-                        {comparison.title}
-                      </h3>
-                      <span className="mt-3 block text-xs font-semibold text-neutral-700 group-hover:text-accent">
-                        Compare side by side →
-                      </span>
-                    </Link>
-                  </Reveal>
-                ))}
+                {Array.from(
+                  new Map(
+                    [
+                      ...PUBLISHED_CATEGORIES.flatMap((cat) =>
+                        comparisons.filter((c) => c.categorySlug === cat.slug).slice(0, 2),
+                      ),
+                      ...comparisons,
+                    ].map((c) => [c.href, c]),
+                  ).values(),
+                )
+                  .slice(0, 6)
+                  .map((comparison, i) => (
+                    <Reveal key={comparison.href} delay={staggerDelay(i)} className="grid">
+                      <Link
+                        href={comparison.href}
+                        className="group flex flex-col justify-between rounded-xl border border-neutral-200 bg-white p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-neutral-300 hover:shadow-card-hover"
+                      >
+                        <div>
+                          <span className="type-label text-accent">{comparison.categoryName}</span>
+                          <h3 className="mt-1.5 font-display text-lg font-semibold text-neutral-900 group-hover:text-accent">
+                            {comparison.title}
+                          </h3>
+                          {comparison.summary && (
+                            <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-neutral-500">
+                              {comparison.summary}
+                            </p>
+                          )}
+                        </div>
+                        <span className="mt-3 block text-xs font-semibold text-neutral-700 group-hover:text-accent">
+                          Compare side by side →
+                        </span>
+                      </Link>
+                    </Reveal>
+                  ))}
               </div>
             </div>
           )}
