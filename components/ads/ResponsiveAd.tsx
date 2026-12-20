@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react';
 import AdBanner from './AdBanner';
 import { shouldShowAdSlot } from '@/lib/adsense-config';
-import { useGoogleConsent } from '@/components/CookieConsent';
+import { adsAllowed, useGoogleConsent } from '@/components/CookieConsent';
 
 interface ResponsiveAdProps {
   mobileAdSlot: string;
@@ -32,7 +32,7 @@ export default function ResponsiveAd({
 
   const adSlot = isMobile ? mobileAdSlot : desktopAdSlot;
 
-  if (consent !== 'accepted' || !shouldShowAdSlot(adSlot) || !mounted) {
+  if (!adsAllowed(consent) || !shouldShowAdSlot(adSlot) || !mounted) {
     return null;
   }
 

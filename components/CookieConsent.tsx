@@ -23,6 +23,18 @@ const deniedConsent = {
   ad_personalization: 'denied',
 } as const;
 
+// Visitors here get Google's certified consent message (AdSense Privacy & messaging)
+// instead of this banner; Google applies the region rules by IP regardless.
+const CONSENT_REGION_TIMEZONES = /^(Europe\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)|Arctic\/Longyearbyen)/;
+
+export function isConsentRegion() {
+  try {
+    return CONSENT_REGION_TIMEZONES.test(Intl.DateTimeFormat().resolvedOptions().timeZone);
+  } catch {
+    return false;
+  }
+}
+
 function readStoredConsent(): ConsentChoice | null {
   if (typeof window === 'undefined') return null;
   const value = window.localStorage.getItem(CONSENT_STORAGE_KEY);
@@ -32,6 +44,11 @@ function readStoredConsent(): ConsentChoice | null {
 function updateGoogleConsent(choice: ConsentChoice) {
   if (typeof window === 'undefined') return;
   window.gtag?.('consent', 'update', choice === 'accepted' ? grantedConsent : deniedConsent);
+}
+
+/** `undefined` until the stored choice has been read on the client. */
+export function adsAllowed(choice: ConsentChoice | null | undefined) {
+  return choice !== undefined && choice !== 'rejected';
 }
 
 function saveConsent(choice: ConsentChoice) {
@@ -47,7 +64,7 @@ declare global {
 }
 
 export function useGoogleConsent() {
-  const [choice, setChoice] = useState<ConsentChoice | null>(null);
+  const [choice, setChoice] = useState<ConsentChoice | null | undefined>(undefined);
 
   useEffect(() => {
     const syncChoice = () => setChoice(readStoredConsent());
@@ -68,9 +85,16 @@ export function CookieConsent() {
   const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
-    setIsOpen(readStoredConsent() === null);
+    setIsOpen(readStoredConsent() === null && !isConsentRegion());
 
-    const openSettings = () => setIsOpen(true);
+    const openSettings = () => {
+      const googlefc = (window as Window & { googlefc?: { callbackQueue?: unknown[]; showRevocationMessage?: () => void } }).googlefc;
+      if (isConsentRegion() && googlefc?.callbackQueue && googlefc.showRevocationMessage) {
+        googlefc.callbackQueue.push(googlefc.showRevocationMessage);
+        return;
+      }
+      setIsOpen(true);
+    };
     window.addEventListener('productlab-open-cookie-settings', openSettings);
     return () => window.removeEventListener('productlab-open-cookie-settings', openSettings);
   }, []);
@@ -80,7 +104,7 @@ export function CookieConsent() {
     setIsOpen(false);
   };
 
-  const canLoadAds = choice === 'accepted' && isAdSenseConfigured();
+  const canLoadAds = adsAllowed(choice) && isAdSenseConfigured();
 
   return (
     <>
@@ -104,8 +128,8 @@ export function CookieConsent() {
                 Cookie choices
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-neutral-600">
-                Verdict Hound uses Google Analytics and AdSense cookies to measure readership and fund
-                the site. You can accept or reject those cookies; content stays available either way.
+                Verdict Hound uses Google Analytics and AdSense cookies to measure readership and show
+                ads that fund the site. You can reject them at any time; content stays available either way.
               </p>
             </div>
             <div className="mt-4 flex shrink-0 flex-col gap-2 sm:mt-0 sm:w-36">

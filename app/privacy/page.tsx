@@ -25,19 +25,20 @@ export default function PrivacyPage() {
         <section className="mt-10">
           <h2 className="text-xl font-bold text-neutral-900">Cookie consent</h2>
           <p className="mt-2 text-sm leading-relaxed text-neutral-600">
-            Google analytics and advertising cookies are denied by default. When the cookie banner
-            appears, you can accept or reject those cookies. Your choice is stored in your browser so
-            we can respect it on later visits, and you can change it any time using Cookie settings
-            in the footer.
+            Visitors in the European Economic Area, the UK and Switzerland are asked for consent
+            through a Google-certified consent message, and Google analytics and advertising cookies
+            stay off until they agree. Elsewhere those cookies are on by default and you can reject
+            them in the cookie banner. Your choice is stored in your browser so we can respect it on
+            later visits, and you can change it any time using Cookie settings in the footer.
           </p>
         </section>
 
         <section className="mt-10">
           <h2 className="text-xl font-bold text-neutral-900">Advertising</h2>
           <p className="mt-2 text-sm leading-relaxed text-neutral-600">
-            If you accept cookies, we may use Google AdSense to display advertising. Third-party
-            vendors, including Google, may use cookies to serve and measure ads based on your visits
-            to this and other websites. If you reject cookies, we do not load the AdSense script.
+            We use Google AdSense to display advertising. Third-party vendors, including Google,
+            may use cookies to serve and measure ads based on your visits to this and other websites.
+            If you reject cookies, we do not load the AdSense script.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-neutral-600">
             You can also opt out of personalised advertising by visiting{' '}
@@ -84,10 +85,10 @@ export default function PrivacyPage() {
             operational purposes.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-            If you accept cookies, we use Google Analytics to understand which reviews people read
+            We use Google Analytics to understand which reviews people read
             and how they found them. It sets cookies to recognise returning visits and reports to us
             in aggregate &mdash; page views, referring sites, approximate region and device type. If
-            you reject cookies, analytics storage remains denied.
+            you reject cookies, analytics storage is denied.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-neutral-600">
             You can also prevent Google Analytics collection with the{' '}

@@ -1,7 +1,7 @@
 'use client';
 import { useEffect } from 'react';
 import { ADSENSE_CONFIG, shouldShowAdSlot } from '@/lib/adsense-config';
-import { useGoogleConsent } from '@/components/CookieConsent';
+import { adsAllowed, useGoogleConsent } from '@/components/CookieConsent';
 
 interface AdBannerProps {
   adSlot: string;
@@ -22,7 +22,7 @@ export default function AdBanner({
 
   useEffect(() => {
     try {
-      if (consent === 'accepted' && shouldShowAdSlot(adSlot)) {
+      if (adsAllowed(consent) && shouldShowAdSlot(adSlot)) {
         ((window as typeof window & { adsbygoogle?: unknown[] }).adsbygoogle =
           (window as typeof window & { adsbygoogle?: unknown[] }).adsbygoogle || []).push({});
       }
@@ -31,7 +31,7 @@ export default function AdBanner({
     }
   }, [adSlot, consent]);
 
-  if (consent !== 'accepted' || !shouldShowAdSlot(adSlot)) {
+  if (!adsAllowed(consent) || !shouldShowAdSlot(adSlot)) {
     return null;
   }
 

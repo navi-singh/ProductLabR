@@ -74,15 +74,24 @@ gtag('consent', 'default', {
   analytics_storage: 'denied',
   ad_user_data: 'denied',
   ad_personalization: 'denied',
+  region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
   wait_for_update: 500
 });
+gtag('consent', 'default', {
+  ad_storage: 'granted',
+  analytics_storage: 'granted',
+  ad_user_data: 'granted',
+  ad_personalization: 'granted'
+});
 try {
-  if (localStorage.getItem('productlab-cookie-consent') === 'accepted') {
+  var stored = localStorage.getItem('productlab-cookie-consent');
+  if (stored === 'accepted' || stored === 'rejected') {
+    var value = stored === 'accepted' ? 'granted' : 'denied';
     gtag('consent', 'update', {
-      ad_storage: 'granted',
-      analytics_storage: 'granted',
-      ad_user_data: 'granted',
-      ad_personalization: 'granted'
+      ad_storage: value,
+      analytics_storage: value,
+      ad_user_data: value,
+      ad_personalization: value
     });
   }
 } catch (e) {}`}
