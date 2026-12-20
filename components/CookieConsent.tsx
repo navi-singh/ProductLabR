@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import Script from 'next/script';
 import { useEffect, useState } from 'react';
 import { ADSENSE_CONFIG, isAdSenseConfigured } from '@/lib/adsense-config';
@@ -129,7 +130,11 @@ export function CookieConsent() {
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-neutral-600">
                 Verdict Hound uses Google Analytics and AdSense cookies to measure readership and show
-                ads that fund the site. You can reject them at any time; content stays available either way.
+                ads that fund the site. You can reject them at any time; content stays available either way.{' '}
+                <Link href="/privacy" className="font-medium text-primary hover:underline">
+                  Privacy policy
+                </Link>
+                .
               </p>
             </div>
             <div className="mt-4 flex shrink-0 flex-col gap-2 sm:mt-0 sm:w-36">
