@@ -88,12 +88,9 @@ jobs:
           # is how you would point a fork or a staging deploy at its own
           # property without touching this file.
           NEXT_PUBLIC_GA_ID: ${{ vars.NEXT_PUBLIC_GA_ID || 'G-B8E1RFCF6C' }}
-          # Without this the build falls back to the placeholder publisher ID,
-          # which is what production has been shipping: the AdSense script loads
-          # but can serve no ads, so every impression is lost. Set a
-          # NEXT_PUBLIC_GOOGLE_ADSENSE_ID repository variable to the ca-pub-...
-          # value from the AdSense dashboard.
-          NEXT_PUBLIC_GOOGLE_ADSENSE_ID: ${{ vars.NEXT_PUBLIC_GOOGLE_ADSENSE_ID }}
+          # Also drives /ads.txt; a NEXT_PUBLIC_GOOGLE_ADSENSE_ID repository
+          # variable overrides this default.
+          NEXT_PUBLIC_GOOGLE_ADSENSE_ID: ${{ vars.NEXT_PUBLIC_GOOGLE_ADSENSE_ID || 'ca-pub-7605405527005658' }}
           NEXT_PUBLIC_AMAZON_ASSOCIATES_TAG: ${{ vars.NEXT_PUBLIC_AMAZON_ASSOCIATES_TAG }}
           NEXT_PUBLIC_IMPACT_PUBLISHER_ID: ${{ vars.NEXT_PUBLIC_IMPACT_PUBLISHER_ID }}
           NEXT_PUBLIC_NEWSLETTER_ENDPOINT: ${{ vars.NEXT_PUBLIC_NEWSLETTER_ENDPOINT }}
